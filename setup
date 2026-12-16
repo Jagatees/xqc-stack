@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Link this checkout's skills into a local assistant, without replacing other skills."""
+import argparse
+import os
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--host", choices=["codex", "claude", "both"], required=True)
+parser.add_argument("--target", type=Path, help="Use this skills directory for a single host")
+parser.add_argument("--dry-run", action="store_true")
+parser.add_argument("--uninstall", action="store_true")
+args = parser.parse_args()
+homes = {
+    "codex": Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex") / "skills",
+    "claude": Path(os.environ.get("CLAUDE_CONFIG_DIR") or Path.home() / ".claude") / "skills",
+}
+if args.host == "both" and args.target:
+    parser.error("--target requires a single host")
+targets = set(homes.values()) if args.host == "both" else {args.target or homes[args.host]}
+skills = sorted(p.parent for p in (ROOT / "skills").glob("xqc-*/SKILL.md"))
+if not skills:
+    sys.exit("No skills found")
+changes = []
+for dest in sorted(targets):
+    dest = dest.expanduser().resolve()
+    if dest.exists() and not dest.is_dir():
+        sys.exit(f"Expected a directory at {dest}")
+    for source in skills:
+        link = dest / source.name
+        owned = link.is_symlink() and os.readlink(link) == str(source)
+        if args.uninstall:
+            if owned:
+                changes.append((source, link))
+        elif not owned:
+            if link.exists() or link.is_symlink():
+                sys.exit(f"Refusing to replace {link}")
+            changes.append((source, link))
+for source, link in changes:
+    print("unlink" if args.uninstall else "link", link)
+    if args.dry_run:
+        continue
+    if args.uninstall:
+        link.unlink()
+    else:
+        link.parent.mkdir(parents=True, exist_ok=True)
+        link.symlink_to(source, target_is_directory=True)
+if not changes:
+    print("No changes needed.")

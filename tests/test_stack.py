@@ -1,0 +1,70 @@
+import os
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILLS = {p.parent.name: p.parent for p in (ROOT / "skills").glob("*/SKILL.md")}
+
+
+class StackTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.home = Path(temp.name) / "home with spaces"
+        self.env = dict(os.environ, CODEX_HOME=str(self.home / "codex"),
+                        CLAUDE_CONFIG_DIR=str(self.home / "claude"))
+
+    def setup_command(self, *args, host="both", success=True):
+        result = subprocess.run([ROOT / "setup", "--host", host, *args],
+                                env=self.env, capture_output=True, text=True)
+        self.assertEqual(result.returncode == 0, success, result.stderr)
+        return result
+
+    def test_dry_run(self):
+        self.setup_command("--dry-run")
+        self.assertFalse(self.home.exists())
+
+    def test_installed_router_and_uninstall(self):
+        self.setup_command()
+        self.setup_command()
+        for host in ["codex", "claude"]:
+            dest = self.home / host / "skills"
+            self.assertEqual(set(p.name for p in dest.iterdir()), set(SKILLS))
+            router = dest / "xqc-stack"
+            links = re.findall(r'\]\((\.\./[^)]+)\)', (router / "SKILL.md").read_text())
+            self.assertEqual({(router / p).resolve() for p in links},
+                             {v / "SKILL.md" for k, v in SKILLS.items() if k != "xqc-stack"})
+            for name in SKILLS:
+                self.assertIn(f"\nname: {name}\n", (dest / name / "SKILL.md").read_text())
+        self.setup_command("--uninstall", host="claude")
+        self.assertTrue((self.home / "codex/skills/xqc-stack").is_dir())
+        self.setup_command("--uninstall")
+        self.setup_command("--uninstall")
+        self.assertEqual(list(self.home.glob("*/skills/*")), [])
+
+    def test_conflict_preflight(self):
+        owned = self.home / "codex/skills/xqc-swarm"
+        owned.mkdir(parents=True)
+        self.setup_command(success=False)
+        self.assertEqual(list(self.home.glob("*/skills/*")), [owned])
+        self.setup_command("--uninstall")
+        self.assertTrue(owned.is_dir())
+
+    def test_foreign_link(self):
+        target = self.home / "sandbox"
+        target.mkdir(parents=True)
+        other = target / "xqc-brief"
+        other.symlink_to(target / "missing")
+        self.setup_command("--target", target, host="claude", success=False)
+        self.setup_command("--target", target, "--uninstall", host="claude")
+        self.assertTrue(other.is_symlink())
+
+    def test_source_index(self):
+        rows = re.findall(r'^\| (\d+)–(\d+) \| [^|]+ \| (\S+) \|$',
+                          (ROOT / "docs/field-notes.md").read_text(), re.M)
+        self.assertEqual([i for a, b, _ in rows for i in range(int(a), int(b)+1)],
+                         list(range(1, 213)))
+        self.assertEqual({"xqc-" + name for _, _, name in rows}, set(SKILLS) - {"xqc-stack"})
