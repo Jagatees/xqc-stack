@@ -1,6 +1,42 @@
-# xqc-hq · 16 spoken excerpts
+# xqc-hq · 24 spoken excerpts
 
 Unedited speech recognition. Times are approximate. Some excerpts join selected segments. Treat quotes as examples only.
+
+### 087 · [2956082200 · 05:13:22](https://www.twitch.tv/videos/2956082200?t=05h13m22s)
+
+> Um, is it even possible to to have a live visualization of what Ashra's doing? Can I see them dra w? Like, is that way I can see somebody draw a picture or model something? Like, is there a way to render that at all? Can you come up with a a solution on how you would do that? Just just try to think about it. I want to see him work. I want to see what he what he does.
+
+### 088 · [2956082200 · 05:21:47](https://www.twitch.tv/videos/2956082200?t=05h21m47s)
+
+> Ask Astra and be nice about it, okay? Because he might lie about it. So make sure to ask properly. Does he use local hardware to generate and come up with all these models that he's currently drawing and modeling? Or is he using some form of cloud or distance or some whatever? Right? Like let's say, let's say, let's say that me and you bend together and we set we sent a request for a thousand agents at once. Or will it work without uh lag? Um ask him that. And write his answer back to me. Ask it to be to the that he puts his answer in a written text that I can read and do it like common vernacular. Like um, I want you to ask him in common vernacular and ask him to reply common vernacular so we can have a conversation between each other.
+
+### 094 · [2956082200 · 05:42:00](https://www.twitch.tv/videos/2956082200?t=05h42m00s)
+
+> kay i will expect a no no i don't give an apology i i i want you to apologize to astra when you see super factory when super factory enters the realm I want a full word apology that I will give him if there's no aura I will apologize
+
+### 118 · [2956082200 · 06:16:43](https://www.twitch.tv/videos/2956082200?t=06h16m43s)
+
+> Can you slide back uh the chat GPT window back to my main monitor and continue what we're doing, please?
+
+### 124 · [2956082200 · 06:23:30](https://www.twitch.tv/videos/2956082200?t=06h23m30s)
+
+> Okay, I'm gonna be very honest with you. Um I feel like uh in in between uh like like whenever I I speak with you, right? Like I feel like y I have to give you attention, right? And then you give my my my prompt attention and you you it's like almost like you s you stop whatever you're doing, right? You get lost, you slow down. It like I I don't know what the problem is. Like like Claude can cook a meal, travel the space, cook 20 models at the same time, and answer my calls. You you can't answer anything while doing other shit and you say, oh, let me um check on that. At everything.
+
+### 126 · [2956082200 · 06:30:15](https://www.twitch.tv/videos/2956082200?t=06h30m15s)
+
+> But I don't see you anymore. No. What type are you on?
+
+### 135 · [2956082200 · 06:42:15](https://www.twitch.tv/videos/2956082200?t=06h42m15s)
+
+> I thought I'd give you full access. Why do you keep a uh asking for for uh permission? I thought I gave you full access, no?
+
+### 136 · [2956082200 · 06:42:41](https://www.twitch.tv/videos/2956082200?t=06h42m41s)
+
+> Can you just allow those from happening? Like just allow those when they when they pop up.
+
+### 163 · [2954257006 · 03:36:56](https://www.twitch.tv/videos/2954257006?t=03h36m56s)
+
+> Change it titles for each session to or what do you mean by that?
 
 ### 235 · [2957890644 · 02:09:21](https://www.twitch.tv/videos/2957890644?t=02h09m21s)
 
@@ -34,14 +70,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > As you're cooking this, I want you to open a sidebar on this chat that gives me progress on what everybody's doing. I want to be vulnerable to monitor everybody's work. Their pictures, their their previews. I want to see what the employees are coming up with. And I I want to supervise the work so that we can fire them before they do garbage. I don't want to waste time on to kens. Give me a live update board of everybody's progress. Swarmed.
 
-### 311 · [2957890644 · 06:41:15](https://www.twitch.tv/videos/2957890644?t=06h41m15s)
-
-> Open up a new chat under uh under this, okay? And um, yeah, I'll talk to you over there. Open it.
-
-### 314 · [2957890644 · 06:43:11](https://www.twitch.tv/videos/2957890644?t=06h43m11s)
-
-> Okay, and do the thing that I told you about in the other chat. I I I need you to open up some studios and shit. Or I can see everybody working it. We need more sub agents everywhere. All the tasks. You need to lock it in. Three is not enough. We we it has to be more. This is a big game. Why do we have lots of people working on this? We're not doing that anymore.
-
 ### 320 · [2957890644 · 07:10:32](https://www.twitch.tv/videos/2957890644?t=07h10m32s)
 
 > Um how many agents are working on this game.
@@ -50,17 +78,21 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Swarm all that's I want a uh Bolton board that shows all the progress happening, all the dudes working. Like like I want to see what like as soon as somebody's done with one picture, one one thing, I want I want some previews. I want some an idea of what's going on. I want an office overview all the time. How many agents now?
 
-### 417 · [2959784436 · 01:53:51](https://www.twitch.tv/videos/2959784436?t=01h53m51s)
-
-> Um create another chat that's gonna work on the the uh functionality of the game. And also uh other chats to work on other shit. Okay, now here's what I want you to do. I want this to be almost like a Mario Striker third person ping pong game that has um abilities and a little bit almost like almost anime-like kind of motions, but I have to make the game dynamic. Okay. Um let's say the ball is very far away. I want the guy to do to do like a cartwheel to the side and then hit the ball. I want some big smashes, some cuts, some slices, like yeah. Uh also the table that we're making that is like the video I showed you. Um don't do the the Olympic models uh and um stuff on it, like uh logos. Just just remove the logos and change the change of colors. Put it um red instead. Red, red and black. Red and black. Um, um just do that and swarm it.
-
 ### 429 · [2959784436 · 02:31:35](https://www.twitch.tv/videos/2959784436?t=02h31m35s)
 
 > I I I want you to make uh uh a a chat that englobes all the chats that are that are pong master related uh with a a kind of a command center like a like a dashboard, like a main chat with an orchestrator. I think I know everybody's like doing their own thing and I can't keep figuring out all of it. I need a a a chat to englobe everybody.
 
+### 439 · [2959784436 · 03:26:53](https://www.twitch.tv/videos/2959784436?t=03h26m53s)
+
+> Um okay, let's just go into the uh Clad you started the IRC Globe last drive like chat that englobes all the other chats like studio one, two, three, four, all of them. Okay, go in there, okay? Make this chat, and we're gonna get cooking in there. Swarm it.
+
 ### 480 · [2959784436 · 08:27:46](https://www.twitch.tv/videos/2959784436?t=08h27m46s)
 
 > On top of that, make me a dashboard where I can see all of the workspaces of all the agents.
+
+### 481 · [2959784436 · 08:28:00](https://www.twitch.tv/videos/2959784436?t=08h28m00s)
+
+> I wanna see preview screenshots progress screenshots. I wanna see what the fuck you're doing with my tokens. I wanna see progress. I wanna see what the employees in the world's women they're doing. Nobody burns my tokens except for me. And swarm all that as well.
 
 ### 505 · [2959784436 · 10:36:10](https://www.twitch.tv/videos/2959784436?t=10h36m10s)
 

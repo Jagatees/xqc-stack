@@ -1,6 +1,8 @@
-# xqc-swarm · 70 spoken excerpts
+# xqc-swarm · 60 spoken excerpts
 
 Unedited speech recognition. Times are approximate. Some excerpts join selected segments. Treat quotes as examples only.
+
+Check the [audio review](../../../docs/prompt-review.md) before relying on 014, 026, 155, 219, 347, 479.
 
 ### 002 · [2955176565 · 05:19:17](https://www.twitch.tv/videos/2955176565?t=05h19m17s)
 
@@ -10,41 +12,17 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Okay, start mass swarming. Other chats for car designers.
 
-### 015 · [2955176565 · 06:11:48](https://www.twitch.tv/videos/2955176565?t=06h11m48s)
-
-> Okay, tell some of the biome guys and people that work on on uh on the cosmetics. Tell them that what I want, I want to reorganize some of the biomes. I want the biomes um to only have like one kind of special one. Like like ever so often at the beginning, eh? But really deep into the biomes, then you get like the cosmic, the crazy stuff. All the really fun biomes. Should be at the back, like the cosmic, the heavenly, the the um could code like a super magic, the inter uh the dimensional reality ones.
-
-### 016 · [2955176565 · 06:14:36](https://www.twitch.tv/videos/2955176565?t=06h14m36s)
-
-> I know this is early work, but I'm looking at some of your work on the cars, and there's a lot of like uh overlap slop um with the cars and then the crates. Make sure always that the crate spot is intact.
-
-### 017 · [2955176565 · 06:15:39](https://www.twitch.tv/videos/2955176565?t=06h15m39s)
-
-> Um also when it comes down to the writing and stuff like that, we don't want too much writing and stuff. I I don't want to write anything on the crates. There shouldn't be any writing on the crates. Also, let's say like the lifeguard towers and all of that. All the all the kind of like cosmetics. Um the context itself is enough, but we don't need to know lifeguard. Um to know it's a lifeguard tower, you know what I mean? Like just leave them as is. Like we don't we don't want to clutter the text. Text is um like people don't want to read it. Let's be honest. People don't like to read, they don't want to read it. If they have to read, it has to be very important information. The speed, they want to read that. Um lifeguard tower, they don't want to read all that. Remove those labels, man.
-
 ### 018 · [2955176565 · 06:17:35](https://www.twitch.tv/videos/2955176565?t=06h17m35s)
 
 > Okay, um a headler in the chat is saying that I should use multiple instances of studio. I want you to use a computer and use as many studios as needed. That I can handle on this computer. With a little bit of a margin up the top, because um I'm streaming, so I'm using OBS and all that. So you yeah, you are allowed to do that. Also when I say it tell the other guys, I mean tell the other chats communicate with them, you know what I mean? Like I think you know about now, but I just wanted to say the same way that when I say swarm this, I want me and you to be like um I'm the spell caster and you're the book. When I say do this spell what you're um like you know what the spell is and how to cast it, but I want you to be to be able to able to cast those spells lane when I say so, you know what I mean? Like to work in tandem like like the magician in its wend.
 
-### 019 · [2955176565 · 06:28:28](https://www.twitch.tv/videos/2955176565?t=06h28m28s)
+### 022 · [2955176565 · 06:39:03](https://www.twitch.tv/videos/2955176565?t=06h39m03s)
 
-> Yeah, we want to see a h igh hierarchy of size of crates. Right? We want crates that kinda fit their biome. That's the whole point of it. We want some crates that look like the jungle crate. And it changed the shape a little bit, but it's still a crate, you know what I mean? It's still a box, but maybe it has some the size a little bit trimmed. Maybe it's maybe it's if there's some vines on it. Maybe the the the steel crate is metallic, it has some ravets on it. Maybe that the frozen crates has little ice icles coming out of it. Maybe the cosmic crates has a little bit of planet on it or something like that. Right? And also we want modifiers for rarity. Let's say the basic crates don't have any any modifiers. The the the rare crates have um be maybe a color. We want maybe the um super rare ones or the epic ones to have uh a glow. We want the legendary ones to have a radiating effect. We want the ultra mega secret ones to have some element that spin and some animations around it. And also start randomizing the positions of the boxes. But always make sure that there's a RoboCop nearby to make the player know if you take this box, this robot's gonna come after you. Right? So don't always make the uh now because right now the crates are always um I think bottom left, upper right. Kind of move those around um and make it make sense in its own biome. And tell all the other guys to work on this, you know, like the correct departments, It also sworn all of it to swore the fuck out of it.
-
-### 025 · [2955176565 · 06:52:53](https://www.twitch.tv/videos/2955176565?t=06h52m53s)
-
-> Okay, so I'm gonna need you to tell the guys that work on the cars, right? All the car guys and all that. We need to be smart about the crescendo. Uh right the the increase in severity as you upgrade up the cars, right? Now what what I want is let's say the first car is like some metal plate with like some small wheels and some uh some some steering wheel, right? Like we want the progression to feel natural. Then the next card is some little like almost like a go-kart almost, right? Um then we want like an actual kind of a car. Then remember all this is about speed and carrying boxes. So then we want them to be like a like a golf car, maybe like a like you know what I mean? Like come up with a a nice progression for the cars at the end. We're talking like it. Let's keep it a mark. At the end, we want it like it. Um crazy dune bucky buggy like device
+> Okay, the other guys were not on fast mode. I'm not fucking pinching for pennies on my tokens. I want you to have them on fast mode and fucking swarm it. We want to be spending. Spend some tokens and get this shit done. They're working slow. Like they took a break that I never asked for.
 
 ### 026 · [2956082200 · 00:13:41](https://www.twitch.tv/videos/2956082200?t=00h13m41s)
 
 > Okay, start mass swarming other chats for car designers. I want these teams, these AI guys to start manga cooking on some cars. Now I want some cool sports cars, some sedan cars, pick up trucks, jeeps, um, and by the end you're gonna get like Lambles and stuff, and tanks and whatnot when you go crazy, right? Uh we want a bunch of cars. High quality shit. Now here's what I want you to do. You're going to go on the internet. You're gonna find real cars, you're gonna download and catalog blueprints, analyze the blueprints, and start rendering the blueprint into real parts into 3D into Blender. And then upload them with textures, with um uh uh with with with colors, paint styles, all that shit.
-
-### 027 · [2956082200 · 00:15:03](https://www.twitch.tv/videos/2956082200?t=00h15m03s)
-
-> Okay, about what I said about the blueprints. Forget all about that. Just just find some cool models and work on new models yourself. I don't want the cars to be too long either. Just enough space to drive and look around, right? Um almost like one of those um Grand Theft Auto. Oh like airport loaders. You know those like little cute cars? Like those Japanese cars like that. You know what I mean?
-
-### 028 · [2956082200 · 00:15:46](https://www.twitch.tv/videos/2956082200?t=00h15m46s)
-
-> Also start getting the functionality, guys. Working on the math, finding upgrades on the uh the engine speed on all of that.
 
 ### 029 · [2956082200 · 00:24:21](https://www.twitch.tv/videos/2956082200?t=00h24m21s)
 
@@ -53,10 +31,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 ### 035 · [2956082200 · 01:36:02](https://www.twitch.tv/videos/2956082200?t=01h36m02s)
 
 > uh no stop too many too many too many too many okay wait too many too many there's there's too many instances of the game running um I know I said to mega swarm I still am in line with them with that mega swarm but there's too many instances my computer I think will be won't be able to handle it for now just chill on the instances um use what you have and maybe remove a few of them and if that means it's gonna be a little bit slower that's all good
-
-### 036 · [2956082200 · 01:49:47](https://www.twitch.tv/videos/2956082200?t=01h49m47s)
-
-> Um, I don't like it. I don't like it. The buttons on the ground, which doesn't make sense. Like, uh it's not like you're gonna click on the ground. Um I it's just like a uh a prompted up type of button. You know what I mean? Um when I go home, I'm gonna click this. You know what I mean? And the buttons should just be even you look at it.
 
 ### 037 · [2956082200 · 01:50:48](https://www.twitch.tv/videos/2956082200?t=01h50m48s)
 
@@ -70,18 +44,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Uh uh Okay, listen, um is there a way that you can monitor my computer usage and make sure to open things that you need to cook your thing, kind of more gradually abruptly?
 
-### 040 · [2956082200 · 02:13:51](https://www.twitch.tv/videos/2956082200?t=02h13m51s)
-
-> Um resume work and increase load on a little bit and swarm it. And um keep going with all the models. And once you get a good amount of models, keep doing more, but at the same time, do a little bit of a checkpoint, load into the game, load the models in so I can see them. I want to go into the game and see them. You know, remember when we have a test room with all the new stuff. Add another small little plot of land with all the new stuff that is both from uh Magnific and both from Astra. Put them all in there and make me what just show me so I can walk through them and look at it, right? Also, um just do that for now, and I'll give you more tests in a minute and swarm it.
-
-### 041 · [2956082200 · 02:31:08](https://www.twitch.tv/videos/2956082200?t=02h31m08s)
-
-> Okay, alert. We have a problem. We have a problem. We are getting mobbed. I don't know if you know what that means, but we are currently getting mobbed. Another is looking better than us in certain ways, and we must do better. Widen the road a little bit. increase the length of each biome by at least double. Okay. I'll send you a screenshot of what they do there. Their walls are more contextualized and kind of thicker on how much they they embellished the biome. The walls have really a lot of detail and context. And it has like a vibe. You know what I mean? As like bubbles for if it's like a bubble thing. Also, when you get into a new biome, they have like a nice little smooth pop-up at the top that says, oh, um, snow with an emoji. We like that. Emojis are good. Uh so we should have a cosmic Ooh, you know, with an emoji.
-
-### 042 · [2956082200 · 02:32:18](https://www.twitch.tv/videos/2956082200?t=02h32m18s)
-
-> Start getting the functionality, guys. Now every every maybe 10 minutes, we should have a custom random event. Now those events will be like, let's say uh in the next few minutes, um it's gonna be the lightning storm event. Right? Oh, there's a little bit of a little bit of rain everywhere, and it it's gonna make some boxes special. Uh it increases rarity. Uh also not 10 minutes every 25 minutes. Um events should include night time um or daytime or maybe even an apocalypse or maybe even you know what I mean that affects the whole server. Um let's say it's snow, there's some snow on the ground all the obviously, right? So modifiers. Let's say it's um I don't know, uh the darkness event. And these should add mutations. Remember early when I said, oh, this is gonna be the super dark, uh snowy, uh uh unique. Like it should add a modifier to the crates that people find. Oh not the crate, but the the the reward. Um and it'll make those guys uh mutated. Do all that and swarm it. Yeah, like you have to swarm. You have to. Like a lot of the guys aren't working it. Like I'm looking at the guys, and a lot of them are not working it. Like I see eight chats that are working. Like, get him to work, uh gotta move smart, gotta move hard. Whatever.
-
 ### 043 · [2956082200 · 02:34:36](https://www.twitch.tv/videos/2956082200?t=02h34m36s)
 
 > Okay, listen to me very carefully. Okay. Listen, you keep saying sonnet. I never say sonnet. Remove sonnet out of my vocabulary. If you hear me say sonnet, I didn't say it. So put it in there. Okay. So sonnet doesn't happen. So whatever you're doing now with Sonnet that that I just sent you on to do with Sonnet. Don't do that shit. Okay? We're not doing that.
@@ -90,13 +52,21 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Now we have another heckler alertor saying that uh sonnet is what you use to swarm. Now do whatever you gotta do to swarm it. Um but if I say s if I say sonnet, I didn't mean it.
 
-### 094 · [2956082200 · 05:42:00](https://www.twitch.tv/videos/2956082200?t=05h42m00s)
+### 069 · [2956082200 · 04:00:44](https://www.twitch.tv/videos/2956082200?t=04h00m44s)
 
-> kay i will expect a no no i don't give an apology i i i want you to apologize to astra when you see super factory when super factory enters the realm I want a full word apology that I will give him if there's no aura I will apologize
+> Um let's limit test a little bit. Uh the sub agents and the limits. Let's um open up more lines of production. In other words, we are hard swarming more entities at the same time of subagents that we're gonna Astra. The models are backed up. My feedbacks are backed up. I'm out here waiting, and I'm seeing old updates that I don't even remember asking it. Like the robots are still on four wheels. I asked for tanks. I asked for fucking snowplowers and and and chain belt systems, and it's all I'm seeing is like whatever this is floatings and all that. Like, what are we doing ? Like I don't like and look chat Did I never send a message about these guys ramping up? Where where is where is their um their token? What where is the rarity? Where are they? They're old. So we're the new ones then. Make sure you keep updating, yeah. My main game again. My test realm.
 
-### 095 · [2956082200 · 05:43:42](https://www.twitch.tv/videos/2956082200?t=05h43m42s)
+### 072 · [2956082200 · 04:06:14](https://www.twitch.tv/videos/2956082200?t=04h06m14s)
 
-> Okay, Claude, I just received a heckler alert. Heckler alert. I will copy paste what the heckler said. And if Tell me maybe we can do this.
+> Launch five name writers. Ten areas each.
+
+### 086 · [2956082200 · 05:09:19](https://www.twitch.tv/videos/2956082200?t=05h09m19s)
+
+> I want you to get a squad get in there and start to getting those guys in. Expand at our workforce. Get more subagents and make them start working for us. Okay. Swarm the fuck out of Astra. Go to Astra and start yoinking. Swarm it. 6.3.
+
+### 092 · [2956082200 · 05:37:12](https://www.twitch.tv/videos/2956082200?t=05h37m12s)
+
+> I think it's time to mega token burn. We need to hyper token this full send the astras to cook full cook. Use the full power of Astra's Also we want different bottles not only like robots. We want something, yeah. Okay. Some of this stuff is good. But stop with the cardboard shit that we don't want the two the it almost looks like 2D like fake 3D.
 
 ### 096 · [2956082200 · 05:45:01](https://www.twitch.tv/videos/2956082200?t=05h45m01s)
 
@@ -106,10 +76,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Make the other chat do this and swarm it harder.
 
-### 098 · [2956082200 · 05:48:39](https://www.twitch.tv/videos/2956082200?t=05h48m39s)
-
-> Um just make them make him alive. But now they're very 2D. They're still very 2D from what I'm seeing. Um I want them to look very good on all sides. Idd'll animation, walking animation, and maybe like a sword or maybe like a like a punch animation. Like make them come alive. I want this to feel like they're vibrant, they're real. Like I want I want to be like I want to be the the um the shia buff to the top of the most prime, you know what I mean.
-
 ### 099 · [2956082200 · 05:51:18](https://www.twitch.tv/videos/2956082200?t=05h51m18s)
 
 > Okay, I low key have no idea what any of this means. Um if it means you can do a bunch of blender models of what I want um and send it back over here and put it in the game, then so be it. Um just just super swarm super mega ultra cook do like a like like a bunch.
@@ -118,45 +84,33 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > If this works with with uh over at Astra, then have him render a bunch of a bunch of bunch bunch of mega swarm. Like, have him do a bunch of it. As long as my pieces doesn't crash, just just have him do all that. Because I can't read uh this technical uh whatever. Like, I'm not I'm not pickless. Like I'm not I'm not a dev, I'm not a fucking I'm not a whiz. I'm not like an owner of AI, I'm not fucking Sam Altman or whatever the fuck who is these days, man? I'm not him. Like, you're talking to me. Like, I like I'm gonna I'm about to change your code. You need to execute the code. That's your job. My job is to write slop prompt. Do your job. I'll do my job. And all that makes it information swarmed. Super hard super swarm.
 
-### 101 · [2956082200 · 05:55:02](https://www.twitch.tv/videos/2956082200?t=05h55m02s)
+### 139 · [2956082200 · 06:47:17](https://www.twitch.tv/videos/2956082200?t=06h47m17s)
 
-> Whoever need to ask, Astra, uh, whatever GPT. I don't care who we gotta ask it. When some of these times are finished, start putting them into the main game. I want to see them work with them. When when they're finished, start start adding the ones. Because all I have is the old ones, and if you said it, the cardboard chocolate face, uh, chocolate arms, uh, super brick legs. I'm done with it. Give me the best you got.
+> When I say swarm, he hires the most sophisticated agents wherever he can find them. He assembles the disciples and he's cooks an entire meal. When I say swarm, he just gets to work with all of the boys. I need you to be able to do the same thing. When I say swarm it, it means subagents out the wazoo. Bang bang bang. Right. Everybody's in line. Don't speak when I'm speaking. I am asking you to listen. Um so when I say swarm, we're going cook mode. Understood?
 
-### 102 · [2956082200 · 05:57:40](https://www.twitch.tv/videos/2956082200?t=05h57m40s)
+### 144 · [2956082200 · 07:10:12](https://www.twitch.tv/videos/2956082200?t=07h10m12s)
 
-> Put it in the game. Put it in the game.
+> Okay, let's start doing working on medium. Um the the XR is it's just too hard. I don't think you can think this fast. It's just bad. Uh reverse fix. Okay. Um fix the fucking uh thing about the boxes and send it to life servers so I can use it right now. Like, swarm the fuck out of this . Swarm all of it. Everything swarmed. At this point, I've been live long enough, I don't give a fuck. If it crashes my PC, so be it then. Swarm everything to the maximum capacity. Swarm it until there's no more fucking water in the local pond.
 
-### 161 · [2954257006 · 03:33:53](https://www.twitch.tv/videos/2954257006?t=03h33m53s)
+### 155 · [2954257006 · 00:36:37](https://www.twitch.tv/videos/2954257006?t=00h36m37s)
 
-> Okay, as you're doing this, um I'd like for you to add kind of faces to the plants. Make them like personal. You know what I mean? Like the plant should be happy and have a face on it. Like, oh I'm happy I'm a happy plant, you know what I mean? Um the plants, all of them. Yeah, actually don't say it uh they're all happy. Let's just um they have emotions, you know what I mean? Like uh they they they have their own kind of grimaces and uh kind of faces, but overall kind of a positive outlook.
+> Fable 5.2, we need a a new sonic movie. Um and I want opus opus 5.5 as uh sub agents. Uh I I want I want uh horses and swarm swarm it.
 
 ### 162 · [2954257006 · 03:36:13](https://www.twitch.tv/videos/2954257006?t=03h36m13s)
 
 > I want you to open another chat that's gonna start working on the inner island. But don't do anything yet when it's tell it to stand by but he's gonna work on the island in the middle.
 
-### 163 · [2954257006 · 03:36:56](https://www.twitch.tv/videos/2954257006?t=03h36m56s)
+### 173 · [2954257006 · 04:31:51](https://www.twitch.tv/videos/2954257006?t=04h31m51s)
 
-> Change it titles for each session to or what do you mean by that?
+> The uh obviously the um the island guys are working on cooking the forest. So you cannot use playtest. So no plays for now. But once you uh are able to do it, then you can do it. So for now, only work on something new. I want you to work on weather patterns for the different bioles.
 
-### 164 · [2954257006 · 03:37:54](https://www.twitch.tv/videos/2954257006?t=03h37m54s)
+### 187 · [2954257006 · 05:34:21](https://www.twitch.tv/videos/2954257006?t=05h34m21s)
 
-> You in this chat, you're gonna work on the middle island. So listen. The main component of this game is that the players want to steal plants and components from the city and bring them back home. Now I want you to start working on a village in the middle that has a few streets. Right? A few streets. Um with different types of buildings. Like uh a store or but the middle middle though is gonna be like the police, but not the police though. It'll be like the gardeners, you know what I mean? Like just start with this and see what you uh come up with.
+> Also, make sure that all the chats and everybody is always mass swarming everything . I wanna see some resumes of the other guys that are working by themselves. I I don't care. Like get everybody in the kitchen and start cooking. I'm tired of seeing these slow prompts. Like get in there. Like uh buddy. Like swarm it.
 
-### 165 · [2954257006 · 03:49:40](https://www.twitch.tv/videos/2954257006?t=03h49m40s)
+### 190 · [2954257006 · 06:02:12](https://www.twitch.tv/videos/2954257006?t=06h02m12s)
 
-> Okay, I'm currently looking at your work, and it seems like um the plants are too homogenous uh from one rarity to the other. Uh the colors should change, and they should have something something more, but not like some some crown or whatever. I I I enjoyed the um the the one that spins and spits. The the the third one should be the second one. Remove the second one entirely. Um then the fifth one is good. The fourth one isn't really worth the evolution. Um and then add another one at the end. Uh so yeah, the hierarchy is all over the place. And do the same type of of feedback for all of them.
-
-### 166 · [2954257006 · 03:57:15](https://www.twitch.tv/videos/2954257006?t=03h57m15s)
-
-> Okay, functionality guys. You guys cooked earlier. I need you to cook again. Now here comes a lot of prompts here. Okay, there's gonna be some a lot of work, you need a lot of numbers. We have to start working on some of the plants. We have a lot of types of plants. We have to work on it on different type of damage for certain plants. Now we have the noble damage one, damage is one in front of it, right? One bip, bip. It just damages one in front of it, right? Then we want the pierce damage one. The AoE damage one. We want the lob damage one, like a sniper almost, right? Like a like a catapult. We want the fire on the ground type flower plant thing. We want maybe even some acid plant. Maybe a mortar plant. Um like an ice modifier. Like like we like we need that. Um start working on types of uh values and numbers on how those could work and how they work off the scale of the monster crescendo uh HP and damage um and all that.
-
-### 167 · [2954257006 · 03:58:36](https://www.twitch.tv/videos/2954257006?t=03h58m36s)
-
-> I also want you to um give the plants an idle animation. Not too wobbly, not too crazy. Just a little bit of motion so that the plants look alive. Plants are alive just like humans, just like trees, and not like you, because you're AI, of course. I mean an idle animation, like the wind is almost blowing into them. Like the leaves are going to the wind, you know what I mean? Something cute that that makes them more personable. And if they already do, then uh then good job. But I don't know. Just uh I don't know, yeah.
-
-### 168 · [2954257006 · 04:05:22](https://www.twitch.tv/videos/2954257006?t=04h05m22s)
-
-> Okay, functionality guy. Listen, I'm having an epiphany. Something has come across my desk, and I'm changing the entire gameplay. Okay. Now listen. All of the middle of the island is now gonna be more of a escalating dangerous forest. So when you get out of the base and you go to the island, it starts with like a uh normal little grass bushes, fields, right? Um not uh not very dangerous monsters, right? Like one damage, uh five HP like monsters, right? And they are in between the plants that you need to get to bring home, right? And as you go deeper, the monsters are protecting better plants worth more money, and that are I mean not worth more money, but that are um more valuable for your base with more dangerous monsters, and as you get into the thicker and thicker forest, right? It gets more and more dangerous, and in the middle of the island is extremely dark and foggy terrain with like vines and corruption, and like of course it'd be some some it'd be random, right? But every new lobby would have um different middle monsters. And you get very like um that's a flack of seagulls. Like bosses in the middle, like bosses that are gonna gate keep you from getting the flowers that you want. But recently there's been new mods that really need to be added to the game. Also caves also caves and hold on. Maybe to upscale ale the game. Now let me cook on this. Maybe to upscale the games. The players don't know this because the trees are gonna be blocking their view from their house in. But when you get the middle and you defeat like a boss, you are now going to level two and you go up a big ass vine, right? And then you go up the vine. Now you go to the to the escalated layers, just like the Hunter X hunter, like the battle like tears. Right? But for for now, uh don't cook the second level. Just uh make it to the end to the middle. Yeah. And swarm the absolute fuck out of this. Because we know it's gonna take a lot of problems. Get all the agents, agent smiths, whoever out there. Bring them all out. Work on the shit hard.
+> A heckler in my chat just told me I should be running the tests in an under instance of the game. While uh people work on the stuff. Um is that possible? If so, should we open the more instances? If so, uh then do that.
 
 ### 219 · [2957890644 · 01:13:11](https://www.twitch.tv/videos/2957890644?t=01h13m11s)
 
@@ -198,6 +152,10 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Okay, swarm it more. We want more swarming. I only have three just working it.
 
+### 314 · [2957890644 · 06:43:11](https://www.twitch.tv/videos/2957890644?t=06h43m11s)
+
+> Okay, and do the thing that I told you about in the other chat. I I I need you to open up some studios and shit. Or I can see everybody working it. We need more sub agents everywhere. All the tasks. You need to lock it in. Three is not enough. We we it has to be more. This is a big game. Why do we have lots of people working on this? We're not doing that anymore.
+
 ### 337 · [2957890644 · 07:45:37](https://www.twitch.tv/videos/2957890644?t=07h45m37s)
 
 > There has to be more sub agents. Like, okay. Okay, there has to be more agents working on this. Like, you like swore the fuck out of this.
@@ -214,6 +172,10 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Uh where do I go with the settings to uh increase the amount of agents per task Like like what is it doing?
 
+### 344 · [2957890644 · 08:05:30](https://www.twitch.tv/videos/2957890644?t=08h05m30s)
+
+> can you just do this for me please like just do this for me
+
 ### 346 · [2957890644 · 08:07:52](https://www.twitch.tv/videos/2957890644?t=08h07m52s)
 
 > Also, I think I increased the limits of agents. Uh swan the forget of it. Swan 15, swan 30, do whatever you gotta do. I I I fixed the command and. Now now use all agents to your disposal.
@@ -221,10 +183,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 ### 347 · [2957890644 · 08:09:48](https://www.twitch.tv/videos/2957890644?t=08h09m48s)
 
 > Okay, then swallow the fuck out of it then. Get sexy agents on this!
-
-### 355 · [2957890644 · 08:44:21](https://www.twitch.tv/videos/2957890644?t=08h44m21s)
-
-> Get every agent that we have at our disposal. All of them. And mega swarm this prompt, okay. I want a completely rehauled movement mechanic. The character feels stiff. He feels like he's stuck in his armor. He feels like a like he's not doing anything. I want it to be as smooth as Dark Souls combat. And the sides the the side roll should be an in should be a roll. He needs to roll like a dodge roll. Okay. Now dodge roll should give you uh a couple a couple iframes, right? But you should just go to the side. Um maybe a parry. Also, you know what? I'm gonna send you a video of what the roll should look like and you do that. Watch that shit.
 
 ### 365 · [2957890644 · 09:14:54](https://www.twitch.tv/videos/2957890644?t=09h14m54s)
 
@@ -274,10 +232,14 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Yeah, and make sure to swarm all of it. Make sure it's super swarmed. Uh agents working on all concepts, all part of it.
 
-### 478 · [2959784436 · 08:15:40](https://www.twitch.tv/videos/2959784436?t=08h15m40s)
+### 417 · [2959784436 · 01:53:51](https://www.twitch.tv/videos/2959784436?t=01h53m51s)
 
-> For this project, you can swarm with as many agents as you can as you want. Okay. I want you to research. Send researchers in to the Severance TV show office. I will g ive you reference material. I want you to model the room in blender. Photo realism. Photo realistic. I want you to gauntlet loop the fuck out of this until it looks one to one. And you can't even tell the difference. I want you to loop that into your maximum tokens until you don't even know if it's your work or if it's a reference. I want you to put it together where it's perfe . It's only a room with a few props. Every item in that room will be rendered and made and modeled in Blender with hyper photorealism. Zerg everything. Hyper super realistism.
+> Um create another chat that's gonna work on the the uh functionality of the game. And also uh other chats to work on other shit. Okay, now here's what I want you to do. I want this to be almost like a Mario Striker third person ping pong game that has um abilities and a little bit almost like almost anime-like kind of motions, but I have to make the game dynamic. Okay. Um let's say the ball is very far away. I want the guy to do to do like a cartwheel to the side and then hit the ball. I want some big smashes, some cuts, some slices, like yeah. Uh also the table that we're making that is like the video I showed you. Um don't do the the Olympic models uh and um stuff on it, like uh logos. Just just remove the logos and change the change of colors. Put it um red instead. Red, red and black. Red and black. Um, um just do that and swarm it.
 
-### 502 · [2959784436 · 10:24:34](https://www.twitch.tv/videos/2959784436?t=10h24m34s)
+### 444 · [2959784436 · 03:36:56](https://www.twitch.tv/videos/2959784436?t=03h36m56s)
 
-> Give me um a ultra cook swarm of ultra labs AI agents for five ominous songs that go from more om inous than now to very, very ominous in a crescendo. So I can change it with a debug menu. I like the wool texture for the carpets. Give me wool, but five new types of wool. Also, give me new ground textures and ten new shoes and shoes texture Zurgle that.
+> Tell the guys in the other chats. Um the visual guys, I want them to do all of that and mega swarmed all of it in the game.
+
+### 479 · [2959784436 · 08:26:27](https://www.twitch.tv/videos/2959784436?t=08h26m27s)
+
+> Unreal Engine 5 model this and loop it to make it good make it look good as good as the reference in Blender give me a debug menu that has a bunch of the visual stuff like the post processing and all that all the visual with sliders thank you XQC's open spots swarm okay not only swarm I want you to swarm and I want you to zerg it I told you last time Zerging is like swar warming full of agents, but times 10. Increase the limits of agents to 128 total for this project. I want you to full send swarm.

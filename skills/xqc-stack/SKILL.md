@@ -50,5 +50,5 @@ Use the live request to decide scope, permissions and budget. Keep examples inta
 
 ## More from the streams
 
-Use the [full xqc-stack collection](references/prompts.md) (7 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.
+Use the [full xqc-stack collection](references/prompts.md) (5 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.
 For requests spanning skills, search the relevant sibling collections. Each excerpt has one primary home. The 48 examples in the skill introductions are selections from the 515.

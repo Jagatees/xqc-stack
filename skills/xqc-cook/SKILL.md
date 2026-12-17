@@ -29,4 +29,4 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 ## More from the streams
 
-Use the [full xqc-cook collection](references/prompts.md) (71 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.
+Use the [full xqc-cook collection](references/prompts.md) (46 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

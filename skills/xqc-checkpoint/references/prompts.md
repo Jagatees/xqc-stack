@@ -1,4 +1,4 @@
-# xqc-checkpoint · 67 spoken excerpts
+# xqc-checkpoint · 69 spoken excerpts
 
 Unedited speech recognition. Times are approximate. Some excerpts join selected segments. Treat quotes as examples only.
 
@@ -10,10 +10,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > I don't think I want them to stop and you work. I just want them to um whatever they're finished with their current task. Just take a pause until we resume. There's a distinction.
 
-### 022 · [2955176565 · 06:39:03](https://www.twitch.tv/videos/2955176565?t=06h39m03s)
-
-> Okay, the other guys were not on fast mode. I'm not fucking pinching for pennies on my tokens. I want you to have them on fast mode and fucking swarm it. We want to be spending. Spend some tokens and get this shit done. They're working slow. Like they took a break that I never asked for.
-
 ### 023 · [2955176565 · 06:39:45](https://www.twitch.tv/videos/2955176565?t=06h39m45s)
 
 > Also, tell the dipshit fucking car guys to start uploading the fucking cars onto the testing area. Only the crazy guys did it. Also the core guys. Everything that we're adding new in terms of uh um functionality stuff, and like I said, put it in the testing area so I can see them. Upload this shit and and swarm all that.
@@ -22,21 +18,13 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Can you resume uploading all the all the stuff? Can we um can we get going with this um checkpoint? And uh after the upload, over done with the checkpoint? Can we resume work?
 
-### 045 · [2956082200 · 02:40:03](https://www.twitch.tv/videos/2956082200?t=02h40m03s)
+### 040 · [2956082200 · 02:13:51](https://www.twitch.tv/videos/2956082200?t=02h13m51s)
 
-> Also, when you open the crate, right? I forgot to tell you. Oh maybe I didn't, but we we haven't uploaded it yet. The robots are the reward. Remodel all of them, right? Every a crate should have a different uh like a loot pool of some robots of certain colors of certain models, like the actual transformers or what they want to open. But now they look like shit. Um make sure it's it's astral. Like in astra. No, no, no, asteroid, motherfucker. Astra. Make sure it's astro. When I say astra, no, not astrid. When I say no, not astrid. When I say astrad. Okay, I'm gonna get really mad at it. Astra with a D at the end. When I say that, it's Astra that I'm referencing. I want it to be done with Astra, you know what I mean? Like, I mean, I don't did I don't know what it was what's his problem.
+> Um resume work and increase load on a little bit and swarm it. And um keep going with all the models. And once you get a good amount of models, keep doing more, but at the same time, do a little bit of a checkpoint, load into the game, load the models in so I can see them. I want to go into the game and see them. You know, remember when we have a test room with all the new stuff. Add another small little plot of land with all the new stuff that is both from uh Magnific and both from Astra. Put them all in there and make me what just show me so I can walk through them and look at it, right? Also, um just do that for now, and I'll give you more tests in a minute and swarm it.
 
 ### 046 · [2956082200 · 02:41:29](https://www.twitch.tv/videos/2956082200?t=02h41m29s)
 
 > Now, whenever you you upload uh in the game, you upload the uh the new chests. I also want you to add their variants in um increased rarity to see if we're doing good on the path of um adding them with their their um ramp up, you know what I mean? Like I won't be able to see that. Like today I want to want me and you to work on visualization our work. Like sometimes you work for an hour, I haven't seen shit. Like, I need to be given a little bit a little bit of something to see if we're doing good . Like you're using some tokens. You're you're melting water as we speak it. I I want to be reassured that's being used properly. Like little updates. Show proof and swarm all that.
-
-### 047 · [2956082200 · 02:42:36](https://www.twitch.tv/videos/2956082200?t=02h42m36s)
-
-> Um, have some other guys are working on the hangers. Um the hangers look like shit uh compared to some of the new work that we've been putting in it. Now don't overcook, but I want it to look nicer. Um the hangar garbage things uh reminder so bright and not when I'm blind. Find an aesthetic that that that matches what we're doing it. Like like try to think about what we're doing it. What would look nice in here? And ask for this yeah, just make sure it's astral and make sure it's um swarmed.
-
-### 048 · [2956082200 · 02:43:41](https://www.twitch.tv/videos/2956082200?t=02h43m41s)
-
-> Also, start coding a cool event that also happens every let's say five minutes where a meteorite or a planet or whatever, like multiple sort of prompts happen where it something lands inside of one of the biomes. Like it lands on the ground and a crate appears, and it's a rare um meteorite crate, you know what I mean? Of course it's gonna it's gonna have a def uh a defender because we don't want people to get it for free. VFX particles and shit.
 
 ### 049 · [2956082200 · 02:44:53](https://www.twitch.tv/videos/2956082200?t=02h44m53s)
 
@@ -46,37 +34,49 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Okay, uh so all that. Um also we need to find a way to do work on audio. You better G UI? Also, I don't know how much we're using it now of power, but I think we need to swarm Astro more. Uh I think I asked for like so many things earlier. And I haven't seen much progress. Like I said earlier. I don't want to get too critical of your work. I haven't seen progress updates on either the cars, either the the transformers, either on the Robocops. Um I haven't seen shit. Um I know if you can hear my tone with the microphone, uh reader, but it was very elevated. We're talking about 10 times more tone than usual because I asked multiple times of progress reports as we progress. Add progress reports every like five models of any kind into the room and categorize them. I need to see something.
 
+### 052 · [2956082200 · 03:01:15](https://www.twitch.tv/videos/2956082200?t=03h01m15s)
+
+> Also, the um transformers are the reward, remember? Um I haven't seen those. We uploaded anywhere. So maybe I'm lagging, or maybe you're fucking lazy. You need to swarm it. Swarm it harder. Even more
+
+### 057 · [2956082200 · 03:23:22](https://www.twitch.tv/videos/2956082200?t=03h23m22s)
+
+> Make Ash up more swarmed. More people need to work on this. Like uh These are cool, Chadwick. I mean, these are nice. Also, I need to have an update on the uh cinematics for the box openings. Like um, can you show me a few? Surely we have a few of them, or at least one good one. Um do that on my test realm.
+
+### 070 · [2956082200 · 04:02:17](https://www.twitch.tv/videos/2956082200?t=04h02m17s)
+
+> Remember, um, I don't know if you did that yet, maybe check in, but the increased rarity of the prizes, the the the transformers that the player will get at home. Like these need to start getting cool and crazy because they're gonna be opened in a cinematic. They have to be grand. Oh wait, no, you sent me some earlier you sent me some evolutions. I haven't seen it yet. So where are they? You need to put up you need to upload those then if you already did them. Um the old like small boxes, old cars, old whatever, like all the things that we're not gonna use. Um that's like the old older prom pts, even before we had Astra. Um probably remove those. Uh they they clouded my game, they make me lag, make me angry. Remove all that. And make sure you swarm everything.
+
+### 073 · [2956082200 · 04:06:35](https://www.twitch.tv/videos/2956082200?t=04h06m35s)
+
+> 75% longer. I know it's only because of load a lot, but um we need to make the the biomes um 75% longer and start adding what I told you about the walls and shit. Like have you not done any work? Where is it? Where's the the the the wider uh biomes and the longer biomes? And um after the first stretch, I told you to start working on all of them. Like every biome needs to have the modifiers I asked from earlier. The update. If it's already here though uh yeah . If y'all if you already have done all this, then uh then uh I'm ready I'm ready for upload. You should upload it so I can see it. Please.
+
 ### 081 · [2956082200 · 04:42:33](https://www.twitch.tv/videos/2956082200?t=04h42m33s)
 
 > Um you can re- hijack the the main and uh uh push the updates. I wanna see all the new updates. Uh I don't know if we're still working on it or we ever had it or whatever, but the criticism I had about your um new robots we'll call them the Transformers, the one that makes money, right? Um they're currently not ramping up with the um agreed upon requested prompt about their um increase in size with um rarity like they need to go up in size and and evol evolutions earlier you sent me some screenshots of the evolutions. Oh yeah, uh you probably have them somewhere. Uh I guess I'll wait then. But swarm all of it and get it out faster. I want to see them.
 
-### 082 · [2956082200 · 04:49:42](https://www.twitch.tv/videos/2956082200?t=04h49m42s)
+### 101 · [2956082200 · 05:55:02](https://www.twitch.tv/videos/2956082200?t=05h55m02s)
 
-> Okay, I'm gonna put the textures in. I want you to start imagining some of these textures. Now, apparently the kids love the studded services. So maybe the grounds are a little bit more simple. Like like still the colors that we want, right? But it's studded, right? Like uh almost like Legos, right? Like the basic uh uh like uh Roblox studs. Yes, let's just try it. Let's just try with the studs and see how it looks. Just a studded, I think overall the texture should be studded.
+> Whoever need to ask, Astra, uh, whatever GPT. I don't care who we gotta ask it. When some of these times are finished, start putting them into the main game. I want to see them work with them. When when they're finished, start start adding the ones. Because all I have is the old ones, and if you said it, the cardboard chocolate face, uh, chocolate arms, uh, super brick legs. I'm done with it. Give me the best you got.
 
-### 083 · [2956082200 · 04:54:33](https://www.twitch.tv/videos/2956082200?t=04h54m33s)
+### 102 · [2956082200 · 05:57:40](https://www.twitch.tv/videos/2956082200?t=05h57m40s)
 
-> I think that um since we're using a circular uh spawn zone, maybe it should be larger on the sides, you know what I mean? Um like to populate the space around it, you know what I mean? Like um populate the in-between space. Uh also I can't I think I want the robots that they're gonna move around in there. Also, in between biomes, there should be no there should be separation. Chat do we want separation? I like it the way it is. Oh no, there should be at least slightly just because it t ells you about the lengths people like that. Yes, people like um blending is nice, but I'd like to okay. How about this? Come up with a certain type of separation in between the biomes on the ground, almost like a starting line, but make it kind of subtle and kind of blends in. You don't even notice that it's there, but you know that this is a new biome, it's a new increment. Just so that you you can get a feel for the amount of lengths and the amount of uh a segment that you're going through. Uh make it so subtle and cool. If not, get ready to reverse back to the old days. And swarm all of this
+> Put it in the game. Put it in the game.
 
-### 084 · [2956082200 · 04:56:52](https://www.twitch.tv/videos/2956082200?t=04h56m52s)
+### 143 · [2956082200 · 06:53:41](https://www.twitch.tv/videos/2956082200?t=06h53m41s)
 
-> Okay, in terms of the transformers themselves, it's time to upgrade. It is time for us to reach heights we've never seen before. I want you to stop thinking only about cars. How can you make like an animal car mix super duper? How can we make maybe a flying saucer? How can we make it um maybe a super pickle? How can you make maybe a porcupine mutant? Um let me show you uh example. And maybe unique auras like particle effects, smoke, whatever with the um models. And I want them if it's a max win, the size should be increased to heights that are insane. If you get a max, max, max win, right? It should go into the all the way to the skybox, like some super duper like as tall, way taller than the walls.
+> Um can you uh take my uh uh previous requests for the sizes uh and make sure you swarm that. Also, um make sure you s uh spawn me in right now into the test realm so I can start playing the game from scratch and just kinda get a feel for the game, see if it's playable, if it's it's not a piece of shit. Uh find some bugs and then you give you some feedback.
 
-### 085 · [2956082200 · 05:04:13](https://www.twitch.tv/videos/2956082200?t=05h04m13s)
+### 147 · [2956082200 · 07:23:22](https://www.twitch.tv/videos/2956082200?t=07h23m22s)
 
-> I need you to start mega swarming. Mega swarm the creation of really cool aura transformers that the players will have with the cinematics and they're gonna open it. They have to they have to have visual effects . Smoke modifiers. Uh maybe some sometimes some fire, sometimes some ice. Depending on what they have. They have some really cool VFX animations. And they need to be able to walk. I want one if they go home. They depart them down, right? They put them down and they can the transformers, they walk around. They're free. Not free to leave, of course. Free to be in the garage. I want the people that have these to go into a server. Everybody looks and they see aura. They see somebody loading in with some mega ultra transformer. That goes all the way to the skybox with a bunch of effects. Golly, I want that. That's what we're going after. We're going to have we're going for an experience. I understand. You're an AI. You don't you don't feel experiences. No way it's like to feel aura. But us as a player, we feel aura. I I want to get into a server and feel something. Give me that experience with the transformers that people are gonna unbox with the cosmetics, with the cinematic. And swarm it.
+> Now when is this gonna be when are these gonna be in the game?
 
-### 086 · [2956082200 · 05:09:19](https://www.twitch.tv/videos/2956082200?t=05h09m19s)
+### 148 · [2956082200 · 07:23:33](https://www.twitch.tv/videos/2956082200?t=07h23m33s)
 
-> I want you to get a squad get in there and start to getting those guys in. Expand at our workforce. Get more subagents and make them start working for us. Okay. Swarm the fuck out of Astra. Go to Astra and start yoinking. Swarm it. 6.3.
+> Everybody that's currently swarmed and swarmed even more. Push the updates that they're finished on. Push it up. Push it to live servers. Get the updates out there so we can start working on the other shit that where's all the things I've been asking for? All the things that I asked Claude. I thought that the handoff was over. Swarm everything, launch everything, patch main servers with all the fixes. I want to see the game. Like I want to see the work.
 
-### 087 · [2956082200 · 05:13:22](https://www.twitch.tv/videos/2956082200?t=05h13m22s)
+### 189 · [2954257006 · 06:02:00](https://www.twitch.tv/videos/2954257006?t=06h02m00s)
 
-> Um, is it even possible to to have a live visualization of what Ashra's doing? Can I see them dra w? Like, is that way I can see somebody draw a picture or model something? Like, is there a way to render that at all? Can you come up with a a solution on how you would do that? Just just try to think about it. I want to see him work. I want to see what he what he does.
-
-### 088 · [2956082200 · 05:21:47](https://www.twitch.tv/videos/2956082200?t=05h21m47s)
-
-> Ask Astra and be nice about it, okay? Because he might lie about it. So make sure to ask properly. Does he use local hardware to generate and come up with all these models that he's currently drawing and modeling? Or is he using some form of cloud or distance or some whatever? Right? Like let's say, let's say, let's say that me and you bend together and we set we sent a request for a thousand agents at once. Or will it work without uh lag? Um ask him that. And write his answer back to me. Ask it to be to the that he puts his answer in a written text that I can read and do it like common vernacular. Like um, I want you to ask him in common vernacular and ask him to reply common vernacular so we can have a conversation between each other.
+> Can you can you do a test instance?
 
 ### 246 · [2957890644 · 02:38:49](https://www.twitch.tv/videos/2957890644?t=02h38m49s)
 
@@ -174,13 +174,13 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Uh I'm ready to test the game whenever you're ready, sending me a test. Let me try it.
 
-### 376 · [2957890644 · 09:40:16](https://www.twitch.tv/videos/2957890644?t=09h40m16s)
-
-> Um can you run the test in a fully uh working project? No, forget what I just said. Can you run a t a full test that has a whole game in it? So I could go to the shop and buy the uh whirlwind thing so that I could see if the whirlwind works. If so, uh did you need any suggestions on what I should do uh action wise for it to be animated into the game. Like something that are miss ing that were not uh the uh in also um give me a debug panel in the game that has all the things like um acquire s acquire ability or uh spawn enemy and also the enemy should not be idle he he should also try to be um hostile and swan is the audio lettering bad yeah, me it is bad.
-
 ### 378 · [2957890644 · 10:04:07](https://www.twitch.tv/videos/2957890644?t=10h04m07s)
 
 > Can you open up a um uh game so I can play it? I want to try the my game.
+
+### 385 · [2957890644 · 10:18:33](https://www.twitch.tv/videos/2957890644?t=10h18m33s)
+
+> Um yeah, continue working on whatever you're doing.
 
 ### 387 · [2957890644 · 10:31:24](https://www.twitch.tv/videos/2957890644?t=10h31m24s)
 
@@ -198,6 +198,10 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Can I get a working prototype? I'm whenever you get a chance, please. And also, I think I have tokens on uh uh 11 Lab, so uh yeah, cook it.
 
+### 402 · [2959784436 · 00:06:46](https://www.twitch.tv/videos/2959784436?t=00h06m46s)
+
+> Okay, um, launch a playable version of the game uh in its entirety that starts at the garage so I could uh show everybody.
+
 ### 420 · [2959784436 · 02:05:40](https://www.twitch.tv/videos/2959784436?t=02h05m40s)
 
 > Um can we get uh a playtest of the um compiled version of uh the drive game? Open it.
@@ -209,10 +213,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 ### 433 · [2959784436 · 02:47:28](https://www.twitch.tv/videos/2959784436?t=02h47m28s)
 
 > Okay, whenever you're ready, uh, give me a test of this games. I wanna try.
-
-### 442 · [2959784436 · 03:33:07](https://www.twitch.tv/videos/2959784436?t=03h33m07s)
-
-> What does this all mean? Uh give me a photo of what of each and tell me if it's good to s put it all into a prompt when making visuals. ?
 
 ### 445 · [2959784436 · 03:44:53](https://www.twitch.tv/videos/2959784436?t=03h44m53s)
 
@@ -230,13 +230,17 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Uh one of it is ready, do a playtest. Um this is ready, give us the EV playtest and open it.
 
+### 469 · [2959784436 · 06:36:52](https://www.twitch.tv/videos/2959784436?t=06h36m52s)
+
+> If I said email, it was it was a mistake. It just don't fucking email. Like forget about that. Open the game.
+
 ### 472 · [2959784436 · 06:41:47](https://www.twitch.tv/videos/2959784436?t=06h41m47s)
 
 > I I go to the um Yeah, give me the test where uh you can do uh all the all the prompts so I could like navigate around like with the seeds and all that. Give me yeah, you give me that.
 
-### 481 · [2959784436 · 08:28:00](https://www.twitch.tv/videos/2959784436?t=08h28m00s)
+### 485 · [2959784436 · 08:47:14](https://www.twitch.tv/videos/2959784436?t=08h47m14s)
 
-> I wanna see preview screenshots progress screenshots. I wanna see what the fuck you're doing with my tokens. I wanna see progress. I wanna see what the employees in the world's women they're doing. Nobody burns my tokens except for me. And swarm all that as well.
+> Let's revert that. Do not do that notion that I just sent you. Don't do that. Do everything else though.
 
 ### 486 · [2959784436 · 08:52:02](https://www.twitch.tv/videos/2959784436?t=08h52m02s)
 
@@ -249,6 +253,10 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 ### 489 · [2959784436 · 09:18:44](https://www.twitch.tv/videos/2959784436?t=09h18m44s)
 
 > Um get that and give me a playable uh demo so I can try the game or try the room.
+
+### 491 · [2959784436 · 09:28:44](https://www.twitch.tv/videos/2959784436?t=09h28m44s)
+
+> Okay, here's what we're gonna do. Get the to p candidate for every aspect of the task of what they have. Let's get that we're at right now and submit the best that we got in every way and compile it, make it into a playable game, and launch it. And swarm all that.
 
 ### 495 · [2959784436 · 09:53:46](https://www.twitch.tv/videos/2959784436?t=09h53m46s)
 

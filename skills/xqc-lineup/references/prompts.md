@@ -1,6 +1,8 @@
-# xqc-lineup · 34 spoken excerpts
+# xqc-lineup · 27 spoken excerpts
 
 Unedited speech recognition. Times are approximate. Some excerpts join selected segments. Treat quotes as examples only.
+
+Check the [audio review](../../../docs/prompt-review.md) before relying on 066.
 
 ### 059 · [2956082200 · 03:37:48](https://www.twitch.tv/videos/2956082200?t=03h37m48s)
 
@@ -34,10 +36,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Listen, Claude. I'm tired of choosing. I'm a guy who likes to have it all. Get all the noises the four thunders four all good all four thunders are good. How about this? For most of the of those things, how about you keep it like this If it if it's like a ramp up in gas if it in um in rarity in importance, just use those and the other things. Speed increases a lot more within bioms, I agree.
 
-### 089 · [2956082200 · 05:29:29](https://www.twitch.tv/videos/2956082200?t=05h29m29s)
-
-> Stop it. Only make aura titans and super juicers. We want a hyper swarmed mega worms mega transformer boulder um wrecking ball slamming super caterpillar. We want things that change the world, not bunnies. And swarm extra
-
 ### 090 · [2956082200 · 05:31:18](https://www.twitch.tv/videos/2956082200?t=05h31m18s)
 
 > Okay, I want you to add another big slab of test of flooring onto the main instance of the game that I use for testing. And I want you to start displaying the Titans in their full glory . I understand. Some of them maybe are gonna be a little bit smaller because it's not like the ones that are super upgraded. I want some of them to be absolutely gigantic. And I have another model. Um probably Astra. Make me an arena behind everything. These are all temporary, by the way. These are all temporary like testing zones. And add the biggest titan you can. Two of them looking at each other. Almost battle. I want to see pure aura. If I don't see aura when I enter that arena in that test realm, I am terminating everybody's CPU. Blackmail chip, whatever you got. I don't care. Everybody's going down. And swarm all of it.
@@ -46,21 +44,9 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > I want you to add a different variant of those guys that fell from the sky. Let's say you get it was a meteorite super phoenix titan. These will be a modifier that changed the way he looks. Variants for all of them. I don't care what it costs. Variants for every single titan. Super alterations. Massive modifier. We want this mega heart swarmed. Do all of it now. Add more agents.
 
-### 092 · [2956082200 · 05:37:12](https://www.twitch.tv/videos/2956082200?t=05h37m12s)
-
-> I think it's time to mega token burn. We need to hyper token this full send the astras to cook full cook. Use the full power of Astra's Also we want different bottles not only like robots. We want something, yeah. Okay. Some of this stuff is good. But stop with the cardboard shit that we don't want the two the it almost looks like 2D like fake 3D.
-
-### 093 · [2956082200 · 05:41:22](https://www.twitch.tv/videos/2956082200?t=05h41m22s)
-
-> Um Claude, I need your helper. Um I know the other guys might not agree over on the astral side, right? Because they're like, oh my god, we we we did all this and you're removing it. I don't give a shit. Um the arena needs to be removed. It's making a server lag it. Um the bet the dudes that are in the arena with all the effects, remove those. Um yeah. Yeah. Yeah, remove those because it's starting to laggy. It's not like bad. And swarm it.
-
 ### 131 · [2956082200 · 06:35:18](https://www.twitch.tv/videos/2956082200?t=06h35m18s)
 
 > Is there a way that you can um push all of the Titans? All of them in a nice line in one of the studio um windows so I can see them in game. I want to see all the models. I want to see their aura. I want to see all of them lined up and have an overview of what's going on here.
-
-### 132 · [2956082200 · 06:36:44](https://www.twitch.tv/videos/2956082200?t=06h36m44s)
-
-> Go going back to what I had with Claude, which was the microphone option, where I give the prompts I give the prompts with the microphone, and you just execute whatever I say in there uh from my sound bites, right? Because whenever me and you speak, I think I'm wasting my time, and I feel you're stalling me out or trolling. It's hard to tell. It makes me severely angry. Oh, we're we're gonna have a lot of titans, huh? How many?
 
 ### 133 · [2956082200 · 06:38:36](https://www.twitch.tv/videos/2956082200?t=06h38m36s)
 
@@ -70,41 +56,29 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Next family, like the summarize, all bad. Dragons are like okay. Uh lamp guy. Uh, I I guess. And rocket guy, I yeah, pretty good. Um, but these we already had all these though. What about all the new ones?
 
-### 135 · [2956082200 · 06:42:15](https://www.twitch.tv/videos/2956082200?t=06h42m15s)
-
-> I thought I'd give you full access. Why do you keep a uh asking for for uh permission? I thought I gave you full access, no?
-
-### 136 · [2956082200 · 06:42:41](https://www.twitch.tv/videos/2956082200?t=06h42m41s)
-
-> Can you just allow those from happening? Like just allow those when they when they pop up.
-
 ### 137 · [2956082200 · 06:43:24](https://www.twitch.tv/videos/2956082200?t=06h43m24s)
 
 > Um Meteor Mauler is pretty good. Magma Golem K ing is pretty aura. Gravity Crusher is a go. Skyfall is good. Phoenix is good. Voidrift's good. Gillet is good. Now the main issue is that these are like the weapon that they have, they're not holding it. They just it's like wedged inside of their arm. Like I want you to pay attention to the their limbs and their like their body parts. The hand holds an object. If it's a spear and the hand is down, the spear is gonna be tilted. It cannot just be default stance uh through the hand. Um also um I like the newer models a lot better. So these are the ones that have modifiers like some aura, some VFX. Now we need to uh start animating them so they can walk around. Um we need to animate them so they they make noises, maybe. Um but let's just run out of just focus on movement and uh also idle animations. We want idle animations also the textures were still very blocky. I'd like for it to be kind of smoother instead of blocky. These need to be texturized and uh optimized. All that.
 
-### 138 · [2956082200 · 06:46:37](https://www.twitch.tv/videos/2956082200?t=06h46m37s)
+### 165 · [2954257006 · 03:49:40](https://www.twitch.tv/videos/2954257006?t=03h49m40s)
 
-> I think that the plan overall is gonna have um let's say there's the the rarity increases for the uh uh for these transformer robots, right? And then there's gonna have the event uh specials, right? Like the void rift, phoenix, all that. And then um also on top of that, there's also the other modifiers, I would assume they're gonna be like uh like either like the frost or the whatever, right? Right. Um so that they have like these different auras and DFX and uh particles, glow, stuff like that. If not, swarm the fuck out of it.
-
-### 139 · [2956082200 · 06:47:17](https://www.twitch.tv/videos/2956082200?t=06h47m17s)
-
-> When I say swarm, he hires the most sophisticated agents wherever he can find them. He assembles the disciples and he's cooks an entire meal. When I say swarm, he just gets to work with all of the boys. I need you to be able to do the same thing. When I say swarm it, it means subagents out the wazoo. Bang bang bang. Right. Everybody's in line. Don't speak when I'm speaking. I am asking you to listen. Um so when I say swarm, we're going cook mode. Understood?
+> Okay, I'm currently looking at your work, and it seems like um the plants are too homogenous uh from one rarity to the other. Uh the colors should change, and they should have something something more, but not like some some crown or whatever. I I I enjoyed the um the the one that spins and spits. The the the third one should be the second one. Remove the second one entirely. Um then the fifth one is good. The fourth one isn't really worth the evolution. Um and then add another one at the end. Uh so yeah, the hierarchy is all over the place. And do the same type of of feedback for all of them.
 
 ### 222 · [2957890644 · 01:51:14](https://www.twitch.tv/videos/2957890644?t=01h51m14s)
 
 > Uh no, go back and uh do option one.
 
-### 277 · [2957890644 · 04:29:47](https://www.twitch.tv/videos/2957890644?t=04h29m47s)
+### 293 · [2957890644 · 05:50:07](https://www.twitch.tv/videos/2957890644?t=05h50m07s)
 
-> Uh find me some images.
+> Also I I want you to change your graphics to a little bit more realistic. Um but come up come up come up with multiple prototypes. I I want you to redo the game visually, right? Four times. Um all different styles. Just change the style. Um one make it um cell shaded, make one um photorealistic, make one um cyberpunk, and make one clay animation. Do all that swarm all of them, and um find other cooler cars like mausotruck models. Do all that
 
 ### 297 · [2957890644 · 06:04:49](https://www.twitch.tv/videos/2957890644?t=06h04m49s)
 
 > And um swarm all the mechanics and offload all the tasks to different type of type of studios. Like I want you to spread out all the tasks and give me two iterations of it. Give me two prototypes. For now, let's just focus on round one. A few fish. Um some predators will come in here and there, right? Do that.
 
-### 319 · [2957890644 · 07:09:23](https://www.twitch.tv/videos/2957890644?t=07h09m23s)
+### 333 · [2957890644 · 07:37:31](https://www.twitch.tv/videos/2957890644?t=07h37m31s)
 
-> Okay, low key my boy. You cooked heavy on that music. I know what you're using. I know what you're doing. You did something that I didn't even know I wanted. That shit's hard, pal. Now then I want you to cook this again. I want all four of them. But since the game is called uh, well, you don't know what the reference is, but the whole point is that you have 60 seconds to get the items, right? So do those samples in a 60 second format. But at 30 seconds, you give it a little bit of a kick. More more noises, maybe maybe more uh high hats, because it's faster, right? I mean, there's only some time left. At 45 seconds, then you start to rewrap it up. Um ramp it up so that you you feel stress, you feel intense, you feel it's templed up. It's whoa, whoa, whoa. Um make the player feel scared. So do all that, swarm it .
+> So change that. earlier the visuals are lame. Like change the art style entirely. Make it like some hyper realism uh cool thing. Make it look like Demon Souls, the game. Demon Souls, fuck it. Um also, um I don't know what else. What else did I say Um Yeah, the scale of the objects are bad. Um I want you to do a small version of the whole game three times so that I get a feel for um like do three art styles three games like give me a slider that I can I can I can slide and change the game's visual style actually make it five times make the game five times visually and go to the slider and then play the game in all those styles and also scales up some of the items because a lot of them are not the correct the like the correct real life size yes .
 
 ### 369 · [2957890644 · 09:27:05](https://www.twitch.tv/videos/2957890644?t=09h27m05s)
 
@@ -126,14 +100,14 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > um can you start sending me the the file the the files like this so I could so I could compare them and kind of uh choose them? I feel like yeah, I swan this like I want to see some results man
 
-### 436 · [2959784436 · 03:05:17](https://www.twitch.tv/videos/2959784436?t=03h05m17s)
-
-> Can you just show me a picture, please?
-
-### 441 · [2959784436 · 03:29:36](https://www.twitch.tv/videos/2959784436?t=03h29m36s)
-
-> okay um give me like some Canada goose type shit um that's not bad okay um I want you to um create this in a loop gauntlet loop that's uh hyper realistic fabric dynamic blender generated models uh as skeletal models fucking D LSS Swarm super prompt this I I just make this look look like it's real life clothing
-
 ### 498 · [2959784436 · 10:00:33](https://www.twitch.tv/videos/2959784436?t=10h00m33s)
 
 > Give me a few options so I can walk through it. Have ten types of solid finish. and give me five options for shoes and five types of carpets in a um yeah, and I will give you feedback on them on which one we're gonna choose for the finish. Swarm and all of that. Add a dynamic camera tilt when you turn left or right to make the movement more smooth for the player. So it's not too jagged. Try adding DLAA, and I want you to add a 11 labs AI music that's ominous but not too scary. It's a suggestive type ominousness, uneasy feeling, uneasy in one of the rooms of your choice. I want you to try every minute in that room for fifteen seconds, the lights will turn off entirely and then flicker for five seconds and then turn it back on. I want to see the lighting effects of that. I want the rooms to have it some room reverb. High quality room respective reverb of the drum room sound like and swamp all that. Make sure that you get the previous version so that we don't lose track of possibly better older versions and audio rate tracing. Cook all that.
+
+### 499 · [2959784436 · 10:04:09](https://www.twitch.tv/videos/2959784436?t=10h04m09s)
+
+> Also, I believe that in the other chat I generated Mr. Milchick, which that's a false name. He is now called Hank. I want you to have multiple versions of Hank. The ones that are fully modeled, finished, and I've seen enough marvels to put him in an alleyway with multiple of his previous versions before he was finished. I want to see multiple iterations of him throughout development. I want to see if maybe one of them looks odd . Maybe I'll like it. And swamp all that.
+
+### 502 · [2959784436 · 10:24:34](https://www.twitch.tv/videos/2959784436?t=10h24m34s)
+
+> Give me um a ultra cook swarm of ultra labs AI agents for five ominous songs that go from more om inous than now to very, very ominous in a crescendo. So I can change it with a debug menu. I like the wool texture for the carpets. Give me wool, but five new types of wool. Also, give me new ground textures and ten new shoes and shoes texture Zurgle that.

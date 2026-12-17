@@ -1,4 +1,4 @@
-# xqc-stack · 7 spoken excerpts
+# xqc-stack · 5 spoken excerpts
 
 Unedited speech recognition. Times are approximate. Some excerpts join selected segments. Treat quotes as examples only.
 
@@ -6,13 +6,13 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Okay, now I'm going to narrate the general idea. So you know what we're doing. I'm gonna give you some context, okay? Now, the overall experience of the player will be they join in, right? They have they have a hanger assigned to them, they have a small car, a basic car, okay, and they will take the car and drive it down the road that you built, and then pull over, go to the side, and then steal a crate. They're gonna take a crate and they're going to put it in the back of the car in the trunk. Okay. Then they will attempt to run away from whatever um threat, maybe uh uh a monster or whatever, is gonna try to take the crate back. Okay, so they have to have to drive away and bring it back home, like a like a cargo box they're gonna bring back home, right? Um when they bring it home, they have to open it. And that will take uh time. When the crate is opened, they're gonna get like a small little transformer-looking thing, like a like a like a like a car transformed into a transformer. That's a complicated little transformer, right? And these will make money. The transformers will create and generate money for the player. Then the player will park the car at home, right? Um, and then with the money that the trans formers are making they're going to upgrade the car with various upgrades like the like the tires like the uh maybe it's HP Um Speed all of that and then some cars of course can only be upgraded to a certain amount so they they'll max it out and then of course they have to restart again by buying a new car now and then upgrading that one and the progression is upgrading a car to go better to be better and better to run away with the better and better crates that are further down the biomes faster so there's gonna be a crescendo of severity of a loot as you go down the biomes, and it's gonna be harder than the comeback to come back because the threats are gonna be faster as they go down the biomes. That's the context of the game.
 
+### 127 · [2956082200 · 06:31:01](https://www.twitch.tv/videos/2956082200?t=06h31m01s)
+
+> Is there a way for me to hard code some ground rules? Uh I have boundaries. I have boundaries, and one of them is no longer hearing you say, I'll check that. Every time I hear it, it makes me goddamn angry. So is there a way to I I can hard code like a rule that any prompt that we do, any conversation, any project that we work on, it doesn't matter what we do, you never say that.
+
 ### 226 · [2957890644 · 01:53:01](https://www.twitch.tv/videos/2957890644?t=01h53m01s)
 
 > So the game is gonna be simple. The game is uh initially going to be a TD. So tele defense game, okay. So we need to work on um we need to work on some enemy models first and uh a map. We can do it all at the same time because I know that we have a bunch of tokens, and I want to do a bunch at the same time. I'm gonna be dictating a few elements that they need to work on, right? And I'm gonna tell you these are models, these are maps, or these are mechanics, okay? So we're gonna divide this work into multiple departments. Now we' re in a studio. We're gonna work in multiple departments. We're gonna have the departments of functionality, we're gonna have the departments of uh visuals, the departments of models, the departments of uh of debugging. You're going to spread the work into multiple studios, okay? Me and you here where we're at now. This is the board of directors table. Okay, so here we decide, we do, and you spread the work out and swarm it to the other guys, okay?
-
-### 228 · [2957890644 · 01:57:07](https://www.twitch.tv/videos/2957890644?t=01h57m07s)
-
-> Now for the department of by the way, by the way. That was for the functionality guys. Now then the main players. I want you to model some young adult-looking guy, right? Arms, legs, all of that. Um just just go up with some models. A guy with a hat, with a backpack, stuff like that. Okay kay. I want you to work on models. I want a very nice, not aggressive, not too sharp looking cockroach, right? Not some big rat. It has to be kind of um like not disgusting. A cockroach is not disgusting, if that makes sense. I wanna I want a rat, not dirty, uh, maybe maybe a little scruffy hair rat with a nice little whiskers and all that, little tail, right? And the rats and the cockroaches, the the monsters, they do not have collisions, parameters. So they can overlap because sometimes they're gonna stack and all that, right? And I want you to start modeling some towers. Because people will put some towers. First, let me model the walls, which are which are gonna be just normal box crates and made out of wood. Okay. Then you're also gonna need some towers. Towers are gonna be simple, like a little cannon, a little like a little like uh crossbow. Come up with like some towers, five tower models, okay? So model all of that. Let's just start with this. Simple, simple. Do all of this.
 
 ### 244 · [2957890644 · 02:31:20](https://www.twitch.tv/videos/2957890644?t=02h31m20s)
 
@@ -21,11 +21,3 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 ### 260 · [2957890644 · 03:20:03](https://www.twitch.tv/videos/2957890644?t=03h20m03s)
 
 > Heckler alert just came in. Um the heckler in the chat says I forgot what he said. I can't find it. Uh the heckler said. I forgot. Just forget it.
-
-### 274 · [2957890644 · 04:12:24](https://www.twitch.tv/videos/2957890644?t=04h12m24s)
-
-> Also, heckler alert. There's something to use in that night. Uh what is a meg scan? What is a meg scan? Heckler alert says also to use a mega scan. Uh do all that. I don't even know what that is, just do that
-
-### 315 · [2957890644 · 06:44:18](https://www.twitch.tv/videos/2957890644?t=06h44m18s)
-
-> Okay, I wanna reboot um and start working on this game again. Okay. Um I want you to add a wave four, and wave four is special because it has bats. Now bats are an air unit. We want this T D to be 3D. There's gonna be ground units and air units. Air units just go straight through from the back to the front. No wall limitations. We need anti-air turrets. But you have to unlock it. Now the game, you start with only two towers. Okay, you start only with um meatball and pencil. And after each round, you can choose to buy a t a turret. If you haven't if you haven't bought the air turret as a round four, you pretty much lose automatically because the bats are gonna go through. Now do all that then.

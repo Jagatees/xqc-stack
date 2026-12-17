@@ -57,7 +57,7 @@
   },
   {
     "id": 9,
-    "skill": "cook",
+    "skill": "juice",
     "vod": "2955176565",
     "seconds": 21120,
     "sha256": "9226243aa64aee227443a5ca8f543cc731f5f9e9bc161935037cac9e60ddc166"
@@ -71,14 +71,14 @@
   },
   {
     "id": 11,
-    "skill": "cook",
+    "skill": "balance",
     "vod": "2955176565",
     "seconds": 21363,
     "sha256": "7161e53b6c022f2647c9a215516e2fd338157a915890eebe4a26709c7d21add5"
   },
   {
     "id": 12,
-    "skill": "cook",
+    "skill": "juice",
     "vod": "2955176565",
     "seconds": 21460,
     "sha256": "60cf40bb7f158665fab28b21fadeecd71392688d4b86b1051f24f3117660eedd"
@@ -99,21 +99,21 @@
   },
   {
     "id": 15,
-    "skill": "swarm",
+    "skill": "balance",
     "vod": "2955176565",
     "seconds": 22308,
     "sha256": "883ad744eb95bc2068d51cc7adf3c435c889d676a114f4523d84d4001876fa07"
   },
   {
     "id": 16,
-    "skill": "swarm",
+    "skill": "playtest",
     "vod": "2955176565",
     "seconds": 22476,
     "sha256": "4810f2724558fa8263a215ad8fdce02147fd3eef73a4c9e9874b2577ecbe1029"
   },
   {
     "id": 17,
-    "skill": "swarm",
+    "skill": "juice",
     "vod": "2955176565",
     "seconds": 22539,
     "sha256": "e8920914b2c277df47374b02474b4d013ce51d0c153e005faa1102693835455d"
@@ -127,7 +127,7 @@
   },
   {
     "id": 19,
-    "skill": "swarm",
+    "skill": "juice",
     "vod": "2955176565",
     "seconds": 23308,
     "sha256": "f92e38a234a4733796802f47a0af5993bf0ee542d0590a0871919058fd160a22"
@@ -148,7 +148,7 @@
   },
   {
     "id": 22,
-    "skill": "checkpoint",
+    "skill": "swarm",
     "vod": "2955176565",
     "seconds": 23943,
     "sha256": "1c8d0d69277d1da1c359716439fd14a419c9647af3298d58418248d5e434a677"
@@ -169,7 +169,7 @@
   },
   {
     "id": 25,
-    "skill": "swarm",
+    "skill": "balance",
     "vod": "2955176565",
     "seconds": 24773,
     "sha256": "58f89c870fd030f20661e143e1990b36f5c1bdfaaf7660d677a93fac59591bff"
@@ -183,14 +183,14 @@
   },
   {
     "id": 27,
-    "skill": "swarm",
+    "skill": "brief",
     "vod": "2956082200",
     "seconds": 903,
     "sha256": "788c5d531f8ef7075cf48016d6eb2fa3af070a7879a0a5a28c25cc69a1d3aff8"
   },
   {
     "id": 28,
-    "skill": "swarm",
+    "skill": "balance",
     "vod": "2956082200",
     "seconds": 946,
     "sha256": "b5488040076959e7f78089ac6895862b528d45dff8dc30f816415162005752a0"
@@ -211,7 +211,7 @@
   },
   {
     "id": 31,
-    "skill": "juice",
+    "skill": "cook",
     "vod": "2956082200",
     "seconds": 5446,
     "sha256": "2e417bca69d9fb4a470ba7407ce6e97621d55b68292f340426960338606a01e4"
@@ -246,7 +246,7 @@
   },
   {
     "id": 36,
-    "skill": "swarm",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 6587,
     "sha256": "3516c7e4714c0ebeb719d818110e952f665bdccdd704e6e9b9277b89403df75b"
@@ -274,21 +274,21 @@
   },
   {
     "id": 40,
-    "skill": "swarm",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 8031,
     "sha256": "24632cef2f9b67d6f624ce1bb2047f07a4bd306e7da59cd980ee8086a195ec3e"
   },
   {
     "id": 41,
-    "skill": "swarm",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 9068,
     "sha256": "d0ca7ec2c7200a45b0460ec141e9a97fdcf9d7ff895e63664db93ff5ee751b0c"
   },
   {
     "id": 42,
-    "skill": "swarm",
+    "skill": "board",
     "vod": "2956082200",
     "seconds": 9138,
     "sha256": "9405f09075263bf4b638e17bdfbfc07f4fe777357928b22a994a01cc05701bdb"
@@ -309,7 +309,7 @@
   },
   {
     "id": 45,
-    "skill": "checkpoint",
+    "skill": "cook",
     "vod": "2956082200",
     "seconds": 9603,
     "sha256": "9d8a432cfc82e6e210748ce885824ab34ee866648b60a93d92f440fb254fbc47"
@@ -323,14 +323,14 @@
   },
   {
     "id": 47,
-    "skill": "checkpoint",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 9756,
     "sha256": "fe07daea09ac9e6c10d52f86d0bfe3250e18026d7e94ffc245cfec6b0b681b05"
   },
   {
     "id": 48,
-    "skill": "checkpoint",
+    "skill": "cook",
     "vod": "2956082200",
     "seconds": 9821,
     "sha256": "d827d1533404a801c4aab3934034a42fc4e6c761b5fc7d2ea9798767f9e3151d"
@@ -358,7 +358,7 @@
   },
   {
     "id": 52,
-    "skill": "juice",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 10875,
     "sha256": "36328c54bf0938aa621a4bf1a9309c2a7afaf5b4d352702bc06e2620d9a8352b"
@@ -393,7 +393,7 @@
   },
   {
     "id": 57,
-    "skill": "juice",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 12202,
     "sha256": "51e6860df2827eb7659c140a439abfd526544fa1499a90a18bbdd30a4e1726e0"
@@ -470,42 +470,42 @@
   },
   {
     "id": 68,
-    "skill": "balance",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 14307,
     "sha256": "e61b010ba45b458c3b704041cb5b3506d8b261799758eee950e714b74daec9cc"
   },
   {
     "id": 69,
-    "skill": "balance",
+    "skill": "swarm",
     "vod": "2956082200",
     "seconds": 14444,
     "sha256": "d0d103159defe477c3898d8dc3be4b8c55f548075e626aafa7ddb67310539993"
   },
   {
     "id": 70,
-    "skill": "balance",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 14537,
     "sha256": "3e7868138946bfd537422f2a899ac8dca19e84c99d253420371553174c12ab3f"
   },
   {
     "id": 71,
-    "skill": "balance",
+    "skill": "brief",
     "vod": "2956082200",
     "seconds": 14670,
     "sha256": "12d9f932361b4fe801f992a789c67cbcfe8cfab3a5c495f21b2fd20ccbae721f"
   },
   {
     "id": 72,
-    "skill": "balance",
+    "skill": "swarm",
     "vod": "2956082200",
     "seconds": 14774,
     "sha256": "96ebdf04bc5b4e63dd53fadf0fc101238e02c0d01ffbea56aea43b4e56080191"
   },
   {
     "id": 73,
-    "skill": "balance",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 14795,
     "sha256": "18ee0bfaed96674181c591f870ae00f7edf13ac1229a2b5e9d81696a1f11c880"
@@ -519,14 +519,14 @@
   },
   {
     "id": 75,
-    "skill": "juice",
+    "skill": "balance",
     "vod": "2956082200",
     "seconds": 15652,
     "sha256": "4a4a9cd3b822c9c65e7d9c313f16c46f54f95b7788fa1b109ea1299a2b9ffad7"
   },
   {
     "id": 76,
-    "skill": "juice",
+    "skill": "balance",
     "vod": "2956082200",
     "seconds": 15728,
     "sha256": "643614e4d145e083d83fbb090c8e5c063e90d1376587ebcd0c472081d194c862"
@@ -540,7 +540,7 @@
   },
   {
     "id": 78,
-    "skill": "juice",
+    "skill": "cook",
     "vod": "2956082200",
     "seconds": 15967,
     "sha256": "2464a6a14696653ae7e0f02271230fdd5a916afd16acd5bf6f996108a5557d17"
@@ -554,7 +554,7 @@
   },
   {
     "id": 80,
-    "skill": "juice",
+    "skill": "cook",
     "vod": "2956082200",
     "seconds": 16776,
     "sha256": "a4ee5bb3d7a93682542eadc6b1079ac86dcee8cbadc00c7d5101a31bb3020323"
@@ -568,56 +568,56 @@
   },
   {
     "id": 82,
-    "skill": "checkpoint",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 17382,
     "sha256": "62e95a82e0c8ff698252e48de6b2b14fd610e39b94e33b59059a0bb7b757b4e3"
   },
   {
     "id": 83,
-    "skill": "checkpoint",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 17673,
     "sha256": "45a5b2b9fc697a8ef5bbf306fcd3dd7f8abae8dd0d89ff2dc62d38506f23842b"
   },
   {
     "id": 84,
-    "skill": "checkpoint",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 17812,
     "sha256": "4a39b3989ec756d19f7a4a254cb80d0d09bc8a567bca4c7fb43ff5f79a99fa03"
   },
   {
     "id": 85,
-    "skill": "checkpoint",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 18253,
     "sha256": "d28038bd551ae29021f1a9024a90868602f4c09d13fd070fbab2630c4052afcb"
   },
   {
     "id": 86,
-    "skill": "checkpoint",
+    "skill": "swarm",
     "vod": "2956082200",
     "seconds": 18559,
     "sha256": "8b927fdebe8f6253a33c9c653b10ad3fc5d14c5269ab848015c00b66d7b67d15"
   },
   {
     "id": 87,
-    "skill": "checkpoint",
+    "skill": "hq",
     "vod": "2956082200",
     "seconds": 18802,
     "sha256": "36c03603d46cdb631b4a8fe523c05d3755d54bb4ceaec29603da592a2d1b7e01"
   },
   {
     "id": 88,
-    "skill": "checkpoint",
+    "skill": "hq",
     "vod": "2956082200",
     "seconds": 19307,
     "sha256": "3ca81d33e7219542d45e2fd4a58ad355d06bab14c0106b7180aeabee094fd541"
   },
   {
     "id": 89,
-    "skill": "lineup",
+    "skill": "brief",
     "vod": "2956082200",
     "seconds": 19769,
     "sha256": "2001263c7d55ba458a256baeca7eb42e1021c2123f159891a0864fe6c2875427"
@@ -638,28 +638,28 @@
   },
   {
     "id": 92,
-    "skill": "lineup",
+    "skill": "swarm",
     "vod": "2956082200",
     "seconds": 20232,
     "sha256": "8c2cf7bfdee6131620fecece607ecc0dd0eac80376b2d975ef3d4a31adafffab"
   },
   {
     "id": 93,
-    "skill": "lineup",
+    "skill": "playtest",
     "vod": "2956082200",
     "seconds": 20482,
     "sha256": "7951eb4e23821da2e69c91749bf9d4abf1d86ae2e568c5c9dab884c4c7d277fe"
   },
   {
     "id": 94,
-    "skill": "swarm",
+    "skill": "hq",
     "vod": "2956082200",
     "seconds": 20520,
     "sha256": "bf25cedc8a407c41959f747abfd817600f8de82bc16235be8a195bee3ce6fef9"
   },
   {
     "id": 95,
-    "skill": "swarm",
+    "skill": "brief",
     "vod": "2956082200",
     "seconds": 20622,
     "sha256": "d3f131a164af117b485c4763ba69edadf572fdbd6a45e32750fc5762ac09271c"
@@ -680,7 +680,7 @@
   },
   {
     "id": 98,
-    "skill": "swarm",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 20919,
     "sha256": "d08466bc34ae89b5287d3d9aaef14d4004f0954d45410e67fb5de5d11bd9c992"
@@ -701,14 +701,14 @@
   },
   {
     "id": 101,
-    "skill": "swarm",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 21302,
     "sha256": "27cc8a7d3641dc28efd4e3f54aac2df92426a9f18c531884d822f93c48cfa298"
   },
   {
     "id": 102,
-    "skill": "swarm",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 21460,
     "sha256": "02726034f551b8ddc1ac1209e86441f3b911822fa040e60e55250c0dd5672c62"
@@ -757,21 +757,21 @@
   },
   {
     "id": 109,
-    "skill": "handoff",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 21830,
     "sha256": "09dd213d92f93d4f8b4361a3b0e2f31a14a7be10af2ffa71fccc22817254cb05"
   },
   {
     "id": 110,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 21945,
     "sha256": "1e7198e28c3a781a2abda692bead23e296e0f1f61fef7c9a46c36c6c88c5df9c"
   },
   {
     "id": 111,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 21966,
     "sha256": "df70e666729437ae4b63d529a757142154fee7d7558241c8d5e21783afac7c55"
@@ -799,35 +799,35 @@
   },
   {
     "id": 115,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 22383,
     "sha256": "fac04c9e45e44838e98798773ab2dd5d4c318b5f92d211191ce190d50e86ff1b"
   },
   {
     "id": 116,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 22435,
     "sha256": "128f6c411249aa9bbeea878676a1078c8c70114f3b4c3fe611c88af2b006b0d4"
   },
   {
     "id": 117,
-    "skill": "playtest",
+    "skill": "handoff",
     "vod": "2956082200",
     "seconds": 22481,
     "sha256": "6116debc6a3ad1b3459e005febf20d298c2bc9f42b5ee7b27f1f14a840596978"
   },
   {
     "id": 118,
-    "skill": "playtest",
+    "skill": "hq",
     "vod": "2956082200",
     "seconds": 22603,
     "sha256": "9ba739f3711b59e90307ac4f0a021159c86b8c8b7822fd3d32195763764f07c4"
   },
   {
     "id": 119,
-    "skill": "playtest",
+    "skill": "handoff",
     "vod": "2956082200",
     "seconds": 22629,
     "sha256": "24d45975f9198ca9c0e430ccea5fe63fa0de4334380a8913ed4934f9bccae6fe"
@@ -848,21 +848,21 @@
   },
   {
     "id": 122,
-    "skill": "playtest",
+    "skill": "handoff",
     "vod": "2956082200",
     "seconds": 22806,
     "sha256": "24446660407528ec675ea0bb050ae07ab99430fd371cc439b52d881257a4c713"
   },
   {
     "id": 123,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 22855,
     "sha256": "c51fc2975c7e69e6a486ba27937eeaeaac1871870c48c0505c9a04a8448b80e0"
   },
   {
     "id": 124,
-    "skill": "handoff",
+    "skill": "hq",
     "vod": "2956082200",
     "seconds": 23010,
     "sha256": "f67ce92b1ccdc20f490b86a3b0eb763d4c4d8f69e0d6ddcf7c176ad2b0351b5a"
@@ -876,14 +876,14 @@
   },
   {
     "id": 126,
-    "skill": "handoff",
+    "skill": "hq",
     "vod": "2956082200",
     "seconds": 23415,
     "sha256": "f0b4767acd11d4405c2f71332128d55589a979c9ac3cc3e61c842a4d954e01e7"
   },
   {
     "id": 127,
-    "skill": "handoff",
+    "skill": "stack",
     "vod": "2956082200",
     "seconds": 23461,
     "sha256": "bd25818328738b4de5d9a96db432fadc1e330d97a345e79d1270381babb05eee"
@@ -918,7 +918,7 @@
   },
   {
     "id": 132,
-    "skill": "lineup",
+    "skill": "handoff",
     "vod": "2956082200",
     "seconds": 23804,
     "sha256": "627fef5e53256266a313f7e9d4f39554c6c883d7c90ac560448ee4987d800af4"
@@ -939,14 +939,14 @@
   },
   {
     "id": 135,
-    "skill": "lineup",
+    "skill": "hq",
     "vod": "2956082200",
     "seconds": 24135,
     "sha256": "df97a7ea6deda8bb2eefbbe89a050868ac54fa019d9259183e33677fb80920ed"
   },
   {
     "id": 136,
-    "skill": "lineup",
+    "skill": "hq",
     "vod": "2956082200",
     "seconds": 24161,
     "sha256": "1c05fa8ebdc84532dc1a4d3ff238531148f9c52200ecdd37eb7187c43cd4c4d2"
@@ -960,14 +960,14 @@
   },
   {
     "id": 138,
-    "skill": "lineup",
+    "skill": "juice",
     "vod": "2956082200",
     "seconds": 24397,
     "sha256": "d979050fd4335268515ab5c2f1ba014dfb6ddebc5209b2819fa224966c661c31"
   },
   {
     "id": 139,
-    "skill": "lineup",
+    "skill": "swarm",
     "vod": "2956082200",
     "seconds": 24437,
     "sha256": "d864190f6df91b1d9f5978f523d9dfc072b09877aa6094c40b8434c9d8c4e422"
@@ -995,14 +995,14 @@
   },
   {
     "id": 143,
-    "skill": "balance",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 24821,
     "sha256": "ba428a06fc49bd0b2c0b95d352fc82e7cb85aea306b4418f8040842a04a70827"
   },
   {
     "id": 144,
-    "skill": "playtest",
+    "skill": "swarm",
     "vod": "2956082200",
     "seconds": 25812,
     "sha256": "d254d314df812a55b52cd9391bb2d6deb81de355196435d334bc1ae188d27214"
@@ -1023,14 +1023,14 @@
   },
   {
     "id": 147,
-    "skill": "playtest",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 26602,
     "sha256": "0b9ae1b040cb7cf13fceda11eb2835c842e4db800d7686a5990cfcc2f6584e0a"
   },
   {
     "id": 148,
-    "skill": "playtest",
+    "skill": "checkpoint",
     "vod": "2956082200",
     "seconds": 26613,
     "sha256": "b6e920fbaa5de0ee0f5595106b1b22ec39eed73b0a0500031673d89c56371708"
@@ -1051,7 +1051,7 @@
   },
   {
     "id": 151,
-    "skill": "playtest",
+    "skill": "balance",
     "vod": "2956082200",
     "seconds": 29931,
     "sha256": "f0ef4035ef0bd524d8daac6a2fdda2b75d0495d026b0a6609f2f27a4dd19d95b"
@@ -1065,21 +1065,21 @@
   },
   {
     "id": 153,
-    "skill": "playtest",
+    "skill": "balance",
     "vod": "2956082200",
     "seconds": 30155,
     "sha256": "ffbe6d8149f51e491353c735a256b412d2bf0d72de8811e3279c9911f3f70666"
   },
   {
     "id": 154,
-    "skill": "playtest",
+    "skill": "balance",
     "vod": "2956082200",
     "seconds": 30334,
     "sha256": "56b8a4647987d68d4cd60f366714fc3b838760a5b41021ea554dd0f85da8426e"
   },
   {
     "id": 155,
-    "skill": "brief",
+    "skill": "swarm",
     "vod": "2954257006",
     "seconds": 2197,
     "sha256": "0e898b68ec910cbda9a54490c46d6f5840131c5da50c1dc1bf45772ecd18e193"
@@ -1114,14 +1114,14 @@
   },
   {
     "id": 160,
-    "skill": "brief",
+    "skill": "cook",
     "vod": "2954257006",
     "seconds": 11510,
     "sha256": "3fffff1b8966a9abf675a19cd3aca23e14573329aa3361867db891f9b3985fd2"
   },
   {
     "id": 161,
-    "skill": "swarm",
+    "skill": "juice",
     "vod": "2954257006",
     "seconds": 12833,
     "sha256": "807834f4d1b10e1f4e731b613920ae8018f3d57210baeae4c6c000cfc1ec79f6"
@@ -1135,56 +1135,56 @@
   },
   {
     "id": 163,
-    "skill": "swarm",
+    "skill": "hq",
     "vod": "2954257006",
     "seconds": 13016,
     "sha256": "8dfc642f8ec7a283324f86b4b94685c47b317e4547ffd260c83d0218cea3e0d8"
   },
   {
     "id": 164,
-    "skill": "swarm",
+    "skill": "cook",
     "vod": "2954257006",
     "seconds": 13074,
     "sha256": "ecc74992561980654a49d95138c267c8f14bfe04bf4925c259fb1baf4e54ad9d"
   },
   {
     "id": 165,
-    "skill": "swarm",
+    "skill": "lineup",
     "vod": "2954257006",
     "seconds": 13780,
     "sha256": "61f19d537ffc4b00e8d62643274f0b32dbd5f6305c1c6cfd5a89f14adde7eadb"
   },
   {
     "id": 166,
-    "skill": "swarm",
+    "skill": "balance",
     "vod": "2954257006",
     "seconds": 14235,
     "sha256": "c0d7af668b3c878e6fbad84a957b77b04c335e802c5ec50d6900b7167589e4f0"
   },
   {
     "id": 167,
-    "skill": "swarm",
+    "skill": "juice",
     "vod": "2954257006",
     "seconds": 14316,
     "sha256": "48c5a054d71ad11fca603b2bf9c91c8775025d9cf0b6e6f939c2929f0de42ea6"
   },
   {
     "id": 168,
-    "skill": "swarm",
+    "skill": "brief",
     "vod": "2954257006",
     "seconds": 14722,
     "sha256": "905bcc68e7bfb1ae296759497751b4eeca4df6ee2c4de08f7447f7109cae3463"
   },
   {
     "id": 169,
-    "skill": "cook",
+    "skill": "juice",
     "vod": "2954257006",
     "seconds": 15742,
     "sha256": "44662f5c702049386834ff7a643e384fc156ceaa70b462b6dd726384a4431c14"
   },
   {
     "id": 170,
-    "skill": "cook",
+    "skill": "handoff",
     "vod": "2954257006",
     "seconds": 16080,
     "sha256": "6b2d9d297b539dce77585e14845f694ab0c8dae26feba0dbfe179c16cf690341"
@@ -1205,7 +1205,7 @@
   },
   {
     "id": 173,
-    "skill": "cook",
+    "skill": "swarm",
     "vod": "2954257006",
     "seconds": 16311,
     "sha256": "57de03bf90262348ec97711d954ae18882bc027926003d61bd81b60048792107"
@@ -1233,21 +1233,21 @@
   },
   {
     "id": 177,
-    "skill": "playtest",
+    "skill": "brief",
     "vod": "2954257006",
     "seconds": 16853,
     "sha256": "f65936895246ccf289eb6ee15cc461ca3aa5b4ea4736dd6780a647eb96b31dee"
   },
   {
     "id": 178,
-    "skill": "playtest",
+    "skill": "cook",
     "vod": "2954257006",
     "seconds": 17063,
     "sha256": "c71d943f188149117a4203c93361f6d2606801ff3b86f143719810905f9cd3bc"
   },
   {
     "id": 179,
-    "skill": "playtest",
+    "skill": "cook",
     "vod": "2954257006",
     "seconds": 17229,
     "sha256": "a616c94beadbca9bf9dfe67112a2011060e66be366182e37876c695426efc977"
@@ -1261,14 +1261,14 @@
   },
   {
     "id": 181,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2954257006",
     "seconds": 18111,
     "sha256": "9e80f2c4aa90fc14e2336feb65c150a7adac10697c9d535edbc3ba1cfd9130f0"
   },
   {
     "id": 182,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2954257006",
     "seconds": 18232,
     "sha256": "9ec265bd547fb8a65bdc6dd1726d0d837312dea52c9be073f3a8d51a96961a59"
@@ -1303,7 +1303,7 @@
   },
   {
     "id": 187,
-    "skill": "playtest",
+    "skill": "swarm",
     "vod": "2954257006",
     "seconds": 20061,
     "sha256": "af87258dd9b65b0a7bc11fa2dc6a9ffffda87108304fe47504d19c3dec5ccd6c"
@@ -1317,14 +1317,14 @@
   },
   {
     "id": 189,
-    "skill": "playtest",
+    "skill": "checkpoint",
     "vod": "2954257006",
     "seconds": 21720,
     "sha256": "ca7a442d4d43b4c8e9e89207370b4ab30590a6e50e83e642dbe30823bd5b054c"
   },
   {
     "id": 190,
-    "skill": "playtest",
+    "skill": "swarm",
     "vod": "2954257006",
     "seconds": 21732,
     "sha256": "c6e93f9b732eb012981f90f905674b96a2106e292c36df2621aaaf6db4e6ac6c"
@@ -1345,35 +1345,35 @@
   },
   {
     "id": 193,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2953199074",
     "seconds": 15019,
     "sha256": "626ae72e57cb74e836f0e2da770d62d57311f4620b149263f7e9c898dfd8c6c9"
   },
   {
     "id": 194,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2953199074",
     "seconds": 15125,
     "sha256": "509f0f66a650c2022af121bf0f0448b25eafab8892b6deea24d5899fcd2df0cf"
   },
   {
     "id": 195,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2953199074",
     "seconds": 15168,
     "sha256": "64d89db346f6dd38af5517f64944990bb6bd04d4468b36610454701634c12c7d"
   },
   {
     "id": 196,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2953199074",
     "seconds": 15601,
     "sha256": "e1f06fe8d62b49fd8015de712b99a27db99570b7501022d3a8bd8555ca340ea0"
   },
   {
     "id": 197,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2953199074",
     "seconds": 15622,
     "sha256": "acf8a3fa33026328b6c58f4fa10786b31411ea939bb39adf616965fdd8ec77f5"
@@ -1387,7 +1387,7 @@
   },
   {
     "id": 199,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2953199074",
     "seconds": 16367,
     "sha256": "885bf64b046a0e8aa3c70d9882f87db82be4945e1b75da5aa280ff00ccdc3242"
@@ -1457,7 +1457,7 @@
   },
   {
     "id": 209,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2953199074",
     "seconds": 20669,
     "sha256": "547423de6924f84cb3603aa25c7a44e4f12cd24d81606f8a7e7ca74e24c35656"
@@ -1478,7 +1478,7 @@
   },
   {
     "id": 212,
-    "skill": "cook",
+    "skill": "juice",
     "vod": "2953199074",
     "seconds": 24636,
     "sha256": "3a93ad96aa38ac6d1e21435d02a5bd48a93f1cda50bad0e009267717e6f94b7c"
@@ -1590,7 +1590,7 @@
   },
   {
     "id": 228,
-    "skill": "stack",
+    "skill": "cook",
     "vod": "2957890644",
     "seconds": 7027,
     "sha256": "b502a3a44dd83e061732d34dc5b01ccb7782aa85ef1af5b295ea9c35355af7d9"
@@ -1660,7 +1660,7 @@
   },
   {
     "id": 238,
-    "skill": "handoff",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 8008,
     "sha256": "7a6a75d1b0ab052d9a575d19968dd1d47a6f7937230ea7522d1abbc95871ec82"
@@ -1695,7 +1695,7 @@
   },
   {
     "id": 243,
-    "skill": "cook",
+    "skill": "playtest",
     "vod": "2957890644",
     "seconds": 9068,
     "sha256": "a0274d0f6ca21878fa9e6ed9fe6598e60970f83daa0c4cfcb30610497b05adde"
@@ -1709,7 +1709,7 @@
   },
   {
     "id": 245,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2957890644",
     "seconds": 9106,
     "sha256": "792e2c3fec0bc751a063978a5ff5f6d62b8f13138674af8cf2cfbf4900c9842c"
@@ -1723,7 +1723,7 @@
   },
   {
     "id": 247,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 9923,
     "sha256": "e244d2b7e7fbd0cd23fc4de015c2fd81dd1d39feea559a75ee83fef38bebdf1a"
@@ -1765,7 +1765,7 @@
   },
   {
     "id": 253,
-    "skill": "board",
+    "skill": "brief",
     "vod": "2957890644",
     "seconds": 11184,
     "sha256": "0c4c9e4d359f109bc27552e5c31a262432aa14048495e27ca8fe1d7c1c6b5c48"
@@ -1856,7 +1856,7 @@
   },
   {
     "id": 266,
-    "skill": "juice",
+    "skill": "cook",
     "vod": "2957890644",
     "seconds": 13541,
     "sha256": "743713bc57f26ee9e2b413ad37a1c7724283cc69f8298303c9fb75254c08b746"
@@ -1912,7 +1912,7 @@
   },
   {
     "id": 274,
-    "skill": "stack",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 15144,
     "sha256": "8d0b802c94951d5cfd99db8718df7824dc76dad4ec251aaddc376abec35a95e3"
@@ -1933,7 +1933,7 @@
   },
   {
     "id": 277,
-    "skill": "lineup",
+    "skill": "gauntlet",
     "vod": "2957890644",
     "seconds": 16187,
     "sha256": "a29f157688a866c6e3c027fe5922ad171fda0afe3b04b9cef788a3bea22ee947"
@@ -2017,7 +2017,7 @@
   },
   {
     "id": 289,
-    "skill": "juice",
+    "skill": "balance",
     "vod": "2957890644",
     "seconds": 18734,
     "sha256": "432cf8b7ce7e58d4ee187d00ac3e56b814e46368f3084f0294699cd26b87162a"
@@ -2045,7 +2045,7 @@
   },
   {
     "id": 293,
-    "skill": "juice",
+    "skill": "lineup",
     "vod": "2957890644",
     "seconds": 21007,
     "sha256": "c7dce46f82ae41ff963619376b6f430b802b5623ec5786d7f6cec24d9e58bbf3"
@@ -2122,7 +2122,7 @@
   },
   {
     "id": 304,
-    "skill": "cook",
+    "skill": "balance",
     "vod": "2957890644",
     "seconds": 23191,
     "sha256": "3da400fd5171290351d8c4998d2c0097088540a56f30570808ee35d7bcc875e5"
@@ -2164,14 +2164,14 @@
   },
   {
     "id": 310,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2957890644",
     "seconds": 24000,
     "sha256": "80770087b19b6af9abbfb05c7e63f28f364c3389ec479f8955e3fa1731ec697d"
   },
   {
     "id": 311,
-    "skill": "hq",
+    "skill": "handoff",
     "vod": "2957890644",
     "seconds": 24075,
     "sha256": "7e2a5f95aeb7fbc924098459426c8cdd739470a5194971c5f5516ec71f911d29"
@@ -2192,14 +2192,14 @@
   },
   {
     "id": 314,
-    "skill": "hq",
+    "skill": "swarm",
     "vod": "2957890644",
     "seconds": 24191,
     "sha256": "28b92fd5ee5e5775d35d036d3eb0123bb8303a0c36e2960264080e6e02ea3652"
   },
   {
     "id": 315,
-    "skill": "stack",
+    "skill": "balance",
     "vod": "2957890644",
     "seconds": 24258,
     "sha256": "e77241953876437a1f749af008de197508e7f6365e9a36e996bdad1c51f3929b"
@@ -2213,21 +2213,21 @@
   },
   {
     "id": 317,
-    "skill": "cook",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 25347,
     "sha256": "c040b7e1dcfba2506739123fa1909387893594251af31dd760b86af0aca69a20"
   },
   {
     "id": 318,
-    "skill": "cook",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 25445,
     "sha256": "d324a8ac0b571606f99dc5292e7f7d5c34fdfea3d04ee25ba6ec7302267571e6"
   },
   {
     "id": 319,
-    "skill": "lineup",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 25763,
     "sha256": "5b5a8d28ff784f8586cd565a3038ee7acaac8dcd6446abe70881afc6814afa72"
@@ -2262,7 +2262,7 @@
   },
   {
     "id": 324,
-    "skill": "cook",
+    "skill": "playtest",
     "vod": "2957890644",
     "seconds": 26431,
     "sha256": "04e90f31e3dae8a2903168fe628169e85077071bcfffd857e8cea8dfe7e7fb18"
@@ -2283,7 +2283,7 @@
   },
   {
     "id": 327,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2957890644",
     "seconds": 26953,
     "sha256": "ed1c67705d6e5a6fa1a281f2f83ac8ff55797ef3f2c9590d5df6da1bbecdd229"
@@ -2325,14 +2325,14 @@
   },
   {
     "id": 333,
-    "skill": "juice",
+    "skill": "lineup",
     "vod": "2957890644",
     "seconds": 27451,
     "sha256": "fe5ae624dc1015b8cf4522d38136b2cd6b89fba2f12051d5c8a5775741546ee2"
   },
   {
     "id": 334,
-    "skill": "cook",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 27719,
     "sha256": "8aa8244df2eb29f828f5b6b7fd2da4846174ea4be0c28e15f469254986f2f67a"
@@ -2367,7 +2367,7 @@
   },
   {
     "id": 339,
-    "skill": "playtest",
+    "skill": "balance",
     "vod": "2957890644",
     "seconds": 28648,
     "sha256": "b9f16fd8c589a24c6669ab0425e33d28d83d7574d0c1a61d1f374cd4e5a34f64"
@@ -2402,7 +2402,7 @@
   },
   {
     "id": 344,
-    "skill": "cook",
+    "skill": "swarm",
     "vod": "2957890644",
     "seconds": 29130,
     "sha256": "b128c3e264847a4fde7e34c5ac9f5043e953b4f804bca78dd74b35341a4fb4ae"
@@ -2479,21 +2479,21 @@
   },
   {
     "id": 355,
-    "skill": "swarm",
+    "skill": "gauntlet",
     "vod": "2957890644",
     "seconds": 31461,
     "sha256": "913ec62c234aa21102e52e615a744e248f56f72993f9571c67a644128e0c8b16"
   },
   {
     "id": 356,
-    "skill": "playtest",
+    "skill": "gauntlet",
     "vod": "2957890644",
     "seconds": 31537,
     "sha256": "71d9d0fdc350c97dbe243a89ccb340e31876d5be20dee9ae5903b4c79e287155"
   },
   {
     "id": 357,
-    "skill": "playtest",
+    "skill": "gauntlet",
     "vod": "2957890644",
     "seconds": 31604,
     "sha256": "970f729abe0689f198f5fa1a77f14bfc4fe99b572e51228f236015e09fd697f3"
@@ -2521,14 +2521,14 @@
   },
   {
     "id": 361,
-    "skill": "cook",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 32027,
     "sha256": "caa334e6a4c5a3eef507bf92dc1191f9811a80881c5c12707f152ebcaadecdf5"
   },
   {
     "id": 362,
-    "skill": "playtest",
+    "skill": "gauntlet",
     "vod": "2957890644",
     "seconds": 32108,
     "sha256": "e9783d439aa73764de2e580ba8bb5b81c641d524c023d35062e2e1e32e6751c5"
@@ -2626,7 +2626,7 @@
   },
   {
     "id": 376,
-    "skill": "checkpoint",
+    "skill": "playtest",
     "vod": "2957890644",
     "seconds": 34816,
     "sha256": "e9cdc4726590ae16ad210077ff1201b5a3ea5e65b1ac53691130908ef9e7321b"
@@ -2654,7 +2654,7 @@
   },
   {
     "id": 380,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 36555,
     "sha256": "76c9e969822fbdd9b8f62f40cb48136e02fc6cba26968f0bc079ca6f96b38efd"
@@ -2689,7 +2689,7 @@
   },
   {
     "id": 385,
-    "skill": "cook",
+    "skill": "checkpoint",
     "vod": "2957890644",
     "seconds": 37113,
     "sha256": "09a4307ef41f56f9264575e72430e8ee222a10300e2ad393821e108bff6816c3"
@@ -2766,21 +2766,21 @@
   },
   {
     "id": 396,
-    "skill": "gauntlet",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 39606,
     "sha256": "ed6c63780c2a2c9ca30df6415bfc317c6ff2d68089b2d8b383989b1301d6e04a"
   },
   {
     "id": 397,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2957890644",
     "seconds": 40797,
     "sha256": "af2930907d8e4dd449e5f6b63bb381b1e4127eeac6c79aa197c5b713ea719334"
   },
   {
     "id": 398,
-    "skill": "board",
+    "skill": "brief",
     "vod": "2957890644",
     "seconds": 40875,
     "sha256": "dbf3e6d5c9ca80c8d0927af995ddcc6edae73268d00a8d2f1271b48ea4c7a9e0"
@@ -2808,7 +2808,7 @@
   },
   {
     "id": 402,
-    "skill": "cook",
+    "skill": "checkpoint",
     "vod": "2959784436",
     "seconds": 406,
     "sha256": "53e1cfbb7c22b308e99a20d20e7c5e5ef626d958e7464910a7e9b2b1b75c8385"
@@ -2857,7 +2857,7 @@
   },
   {
     "id": 409,
-    "skill": "cook",
+    "skill": "playtest",
     "vod": "2959784436",
     "seconds": 5918,
     "sha256": "28de90edf23539b30711ae190211f70ad4b11d0cb369a2ece651f6e4e31e78b2"
@@ -2899,7 +2899,7 @@
   },
   {
     "id": 415,
-    "skill": "gauntlet",
+    "skill": "juice",
     "vod": "2959784436",
     "seconds": 6727,
     "sha256": "1dbde0806df1616f80c9d74553a6142eea77d6d2fd80d51b238b0b1891d331fd"
@@ -2913,7 +2913,7 @@
   },
   {
     "id": 417,
-    "skill": "hq",
+    "skill": "swarm",
     "vod": "2959784436",
     "seconds": 6831,
     "sha256": "f736ad5ace71985e1212d2e3e86e0d2dc068822b2da59203586e207fd13ad379"
@@ -2962,7 +2962,7 @@
   },
   {
     "id": 424,
-    "skill": "cook",
+    "skill": "playtest",
     "vod": "2959784436",
     "seconds": 7869,
     "sha256": "45aeb016915ac1f921d2f577d07ac9e9acbadd6c10dfa56b891d64f9a0b84ed2"
@@ -3039,14 +3039,14 @@
   },
   {
     "id": 435,
-    "skill": "playtest",
+    "skill": "brief",
     "vod": "2959784436",
     "seconds": 11073,
     "sha256": "cb542100f37e907fd9ed4fff63a6bcac2a4149619e651699601457acaf9a4648"
   },
   {
     "id": 436,
-    "skill": "lineup",
+    "skill": "brief",
     "vod": "2959784436",
     "seconds": 11117,
     "sha256": "6e13e9a1e1b3b15e94eb043800d66271593847f58c62b679d972783e7875d6f8"
@@ -3067,7 +3067,7 @@
   },
   {
     "id": 439,
-    "skill": "handoff",
+    "skill": "hq",
     "vod": "2959784436",
     "seconds": 12413,
     "sha256": "0f08aebf160978fcf7853ab826a7912ca346b53bb8f1bce570692640bd646ebe"
@@ -3081,14 +3081,14 @@
   },
   {
     "id": 441,
-    "skill": "lineup",
+    "skill": "gauntlet",
     "vod": "2959784436",
     "seconds": 12576,
     "sha256": "f70ab281890258e943baa133caabd8387a420065c15ecccbaa5be666de6e1a8a"
   },
   {
     "id": 442,
-    "skill": "checkpoint",
+    "skill": "brief",
     "vod": "2959784436",
     "seconds": 12787,
     "sha256": "4c671f804b09f48bdfbd6720e7f2b4ab63964c8814c9b142f550dc11b77a91d5"
@@ -3102,7 +3102,7 @@
   },
   {
     "id": 444,
-    "skill": "handoff",
+    "skill": "swarm",
     "vod": "2959784436",
     "seconds": 13016,
     "sha256": "0220b821b559232e2913fd68675acb9223ba24c3b624063b8599f781e5bc0c1d"
@@ -3116,14 +3116,14 @@
   },
   {
     "id": 446,
-    "skill": "playtest",
+    "skill": "balance",
     "vod": "2959784436",
     "seconds": 15384,
     "sha256": "011fb94a4e566a47d3e94508580865bf02318e7d1d503d67e18394b3de8fb791"
   },
   {
     "id": 447,
-    "skill": "balance",
+    "skill": "juice",
     "vod": "2959784436",
     "seconds": 15532,
     "sha256": "4df08bb74bcb2e7d05f9d3013b87df6b5044e583d58be1c7beeeee2ef9073785"
@@ -3137,14 +3137,14 @@
   },
   {
     "id": 449,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2959784436",
     "seconds": 16080,
     "sha256": "994f56380e384d00f7e449f95986f8a29ffa5096e3e034936f00ac14f44d889d"
   },
   {
     "id": 450,
-    "skill": "juice",
+    "skill": "playtest",
     "vod": "2959784436",
     "seconds": 16107,
     "sha256": "f683fa7ba6c8e7a72e50763dc4be3feec517795b1c4bfc42a827d222da36152c"
@@ -3221,7 +3221,7 @@
   },
   {
     "id": 461,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2959784436",
     "seconds": 20803,
     "sha256": "5e4057dff219ff1b2c7e3620e87b1df2408a88827c175a7d5d518f7be89055a8"
@@ -3235,7 +3235,7 @@
   },
   {
     "id": 463,
-    "skill": "cook",
+    "skill": "brief",
     "vod": "2959784436",
     "seconds": 21425,
     "sha256": "3d6b23c98d679e512d7e0050eb4de045017bbe5238f805d84500cef0083f2a2f"
@@ -3249,7 +3249,7 @@
   },
   {
     "id": 465,
-    "skill": "brief",
+    "skill": "gauntlet",
     "vod": "2959784436",
     "seconds": 22074,
     "sha256": "dfd3095b4837053d52ae2590b91733a8c862768e92cf4d5a4c79b5ff7c3c1d50"
@@ -3263,7 +3263,7 @@
   },
   {
     "id": 467,
-    "skill": "juice",
+    "skill": "brief",
     "vod": "2959784436",
     "seconds": 22944,
     "sha256": "7e1fa33f58df20d27e4cf5230722e19f286d90d81f6c0d4e6d943d6060e639ca"
@@ -3277,21 +3277,21 @@
   },
   {
     "id": 469,
-    "skill": "handoff",
+    "skill": "checkpoint",
     "vod": "2959784436",
     "seconds": 23812,
     "sha256": "eaa67a735832eb78b3514ad42023334542d8d8a121ff4bfae1b1bf5072f098dd"
   },
   {
     "id": 470,
-    "skill": "balance",
+    "skill": "playtest",
     "vod": "2959784436",
     "seconds": 23929,
     "sha256": "dcd01d32f330f38b2e26000cc2cc5d4d28a8118fa54b0730da1089d6b519e5a1"
   },
   {
     "id": 471,
-    "skill": "cook",
+    "skill": "playtest",
     "vod": "2959784436",
     "seconds": 23952,
     "sha256": "72cd0e2e288fb479541c4fef31afe4019ccbefb8d88e1deb72af85b20242cdd9"
@@ -3305,14 +3305,14 @@
   },
   {
     "id": 473,
-    "skill": "juice",
+    "skill": "brief",
     "vod": "2959784436",
     "seconds": 25440,
     "sha256": "02c941dc43930ff0b22e180d83abd9885a22d19863726280f26c3e990e5e5ea9"
   },
   {
     "id": 474,
-    "skill": "juice",
+    "skill": "brief",
     "vod": "2959784436",
     "seconds": 25786,
     "sha256": "ce3531ccad716e70789972bd3b81bab13228f300d9d2587f177ae07cd62ca79a"
@@ -3340,14 +3340,14 @@
   },
   {
     "id": 478,
-    "skill": "swarm",
+    "skill": "gauntlet",
     "vod": "2959784436",
     "seconds": 29740,
     "sha256": "aa889d8ec086cc76cff966a8239cafdcafb3295ed371a6470633e75773464801"
   },
   {
     "id": 479,
-    "skill": "cook",
+    "skill": "swarm",
     "vod": "2959784436",
     "seconds": 30387,
     "sha256": "2c3733953cc2f53207c922e00d358efcc1b570c791ece07118dcc0a27084d9f0"
@@ -3361,7 +3361,7 @@
   },
   {
     "id": 481,
-    "skill": "checkpoint",
+    "skill": "hq",
     "vod": "2959784436",
     "seconds": 30480,
     "sha256": "c8f82c9642928a154f84f037df0112878e7bbc90ee0d12d9a37a3f797b077901"
@@ -3389,7 +3389,7 @@
   },
   {
     "id": 485,
-    "skill": "cook",
+    "skill": "checkpoint",
     "vod": "2959784436",
     "seconds": 31634,
     "sha256": "ed05915af508afd5e993f845967c3b0c608615e0c2832d7aa787d2adf0b3c59d"
@@ -3431,7 +3431,7 @@
   },
   {
     "id": 491,
-    "skill": "brief",
+    "skill": "checkpoint",
     "vod": "2959784436",
     "seconds": 34124,
     "sha256": "c4b1ed5013c342c19d77cc99bffb5321f0d1cc9e4698b83ed202e8c196691ec4"
@@ -3487,7 +3487,7 @@
   },
   {
     "id": 499,
-    "skill": "handoff",
+    "skill": "lineup",
     "vod": "2959784436",
     "seconds": 36249,
     "sha256": "bc18b2cb9bf24518205296c43dc2c8af5652f2e05f74f2ffd08e68dedbe3b3e4"
@@ -3508,7 +3508,7 @@
   },
   {
     "id": 502,
-    "skill": "swarm",
+    "skill": "lineup",
     "vod": "2959784436",
     "seconds": 37474,
     "sha256": "509a0759008a083450f7f2d417eb92aa822bcc9199b095d2810967df245eeb54"
@@ -3536,7 +3536,7 @@
   },
   {
     "id": 506,
-    "skill": "playtest",
+    "skill": "juice",
     "vod": "2959784436",
     "seconds": 38832,
     "sha256": "c6000ef8ec2bbbf407ab0d0e4203636aff4497c094feb7c5d42a795f83b1275c"
@@ -3550,7 +3550,7 @@
   },
   {
     "id": 508,
-    "skill": "cook",
+    "skill": "gauntlet",
     "vod": "2959784436",
     "seconds": 39343,
     "sha256": "0b28e79d404e4266f07cd98ec01de36323d8877905cfe2886f9a5a378ca78324"
@@ -3571,7 +3571,7 @@
   },
   {
     "id": 511,
-    "skill": "playtest",
+    "skill": "gauntlet",
     "vod": "2959784436",
     "seconds": 40006,
     "sha256": "d921ef780f3f23c03256672c7070e5344343dab10e4760da9048811001da4084"

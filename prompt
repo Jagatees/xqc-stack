@@ -23,8 +23,17 @@ if args.all or args.id is not None or args.search is not None:
     if args.number is not None:
         parser.error("Use --id for library excerpts and a positional number for highlights")
     library = json.loads((root / "docs/library.json").read_text())
-    if [row["id"] for row in library] != list(range(1, 516)):
-        parser.error("Expected library IDs 001 through 515")
+    locations = set()
+    for expected_id, row in enumerate(library, 1):
+        if type(row["id"]) is not int or row["id"] != expected_id:
+            parser.error(f"Expected library ID {expected_id:03} at position {expected_id}")
+        vod, seconds = row["vod"], row["seconds"]
+        if (not isinstance(vod, str) or not re.fullmatch(r"[0-9]+", vod)
+                or type(seconds) is not int or seconds < 0):
+            parser.error(f"Invalid VOD or timestamp for excerpt {expected_id}")
+        if (vod, seconds) in locations:
+            parser.error(f"Duplicate source location for excerpt {expected_id}")
+        locations.add((vod, seconds))
     entries = {}
     for skill in sources:
         path = root / "skills" / ("xqc-" + skill) / "references/prompts.md"
@@ -39,7 +48,8 @@ if args.all or args.id is not None or args.search is not None:
             url = f"https://www.twitch.tv/videos/{vod}?t={hours:02}h{minutes:02}m{seconds:02}s"
             header, _, quote = block.rstrip("\n").partition("\n\n> ")
             expected = f"{number:03} · [{vod} · {hours:02}:{minutes:02}:{seconds:02}]({url})"
-            if header != expected or hashlib.sha256(quote.encode()).hexdigest() != row["sha256"]:
+            if (header != expected or not quote.strip() or "\n" in quote
+                    or hashlib.sha256(quote.encode()).hexdigest() != row["sha256"]):
                 parser.error(f"Check the original source for excerpt {number}")
             entries[number] = (skill, url, quote)
     if len(entries) != len(library):

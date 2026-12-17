@@ -1,6 +1,9 @@
+import hashlib
+import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import tempfile
 import unittest
@@ -22,6 +25,14 @@ class StackTests(unittest.TestCase):
                                 env=self.env, capture_output=True, text=True)
         self.assertEqual(result.returncode == 0, success, result.stderr)
         return result
+
+    def copy_library(self):
+        (self.home / "docs").mkdir(parents=True)
+        for index in ("library.json", "sources.json"):
+            shutil.copy2(ROOT / "docs" / index, self.home / "docs")
+        shutil.copytree(ROOT / "skills", self.home / "skills")
+        shutil.copy2(ROOT / "prompt", self.home)
+        return self.home / "docs/library.json"
 
     def test_dry_run(self):
         self.setup_command("--dry-run")
@@ -75,7 +86,8 @@ class StackTests(unittest.TestCase):
         self.assertEqual({"xqc-" + row.split()[0] for row in results.splitlines()}, set(SKILLS))
         result = subprocess.check_output([ROOT / "prompt", "xqc-juice", "4"], text=True)
         self.assertEqual(result, "A gunshot as it would sound in an office. High reverb, high powered, loud ass bang.\n")
-        for number in ("0", "-1", "999"):
+        hq_count = sum(row.startswith("hq ") for row in results.splitlines())
+        for number in ("0", "-1", str(hq_count + 1)):
             bad = subprocess.run([ROOT / "prompt", "hq", number], capture_output=True)
             self.assertNotEqual(bad.returncode, 0)
             self.assertFalse(bad.stdout)
@@ -83,25 +95,62 @@ class StackTests(unittest.TestCase):
     def test_full_library(self):
         output = subprocess.check_output([ROOT / "prompt", "--all", "--list"], text=True)
         entries = [line.split() for line in output.splitlines()]
-        self.assertEqual([int(row[0]) for row in entries], list(range(1, 516)))
+        self.assertGreaterEqual(len(entries), 515, "Keep all original IDs 001–515")
+        self.assertEqual([int(row[0]) for row in entries], list(range(1, len(entries) + 1)))
         self.assertEqual({"xqc-" + row[1] for row in entries}, set(SKILLS))
-        self.assertEqual(len({row[2] for row in entries}), 515)
+        self.assertEqual(len({row[2] for row in entries}), len(entries))
         excerpt = subprocess.check_output([ROOT / "prompt", "--id", "230"], text=True)
         self.assertIn("when I say when I say", excerpt)
+        skill = next(row[1] for row in entries if row[0] == "230")
         matches = subprocess.check_output(
-            [ROOT / "prompt", "swarm", "--search", "ZERG", "--list"], text=True)
-        self.assertIn("230 swarm ", matches)
-        self.assertTrue(all(line.split()[1] == "swarm" for line in matches.splitlines()))
+            [ROOT / "prompt", skill, "--search", "ZERG", "--list"], text=True)
+        self.assertIn(f"230 {skill} ", matches)
+        self.assertTrue(all(line.split()[1] == skill for line in matches.splitlines()))
         for name, folder in SKILLS.items():
             self.assertIn("](references/prompts.md)", (folder / "SKILL.md").read_text())
 
+    def test_append_vod(self):
+        index = self.copy_library()
+        library = json.loads(index.read_text())
+        number = len(library) + 1
+        vod = str(max(int(row["vod"]) for row in library) + 1)
+        quote = "Start, start with a café."
+        library.append({"id": number, "skill": "brief", "vod": vod, "seconds": 3723,
+                        "sha256": hashlib.sha256(quote.encode()).hexdigest()})
+        index.write_text(json.dumps(library))
+        path = self.home / "skills/xqc-brief/references/prompts.md"
+        with path.open("a") as collection:
+            collection.write(f"\n### {number:03} · [{vod} · 01:02:03]"
+                             f"(https://www.twitch.tv/videos/{vod}?t=01h02m03s)\n\n> {quote}\n")
+        result = subprocess.check_output([self.home / "prompt", "--id", str(number)], text=True)
+        self.assertEqual(result, quote + "\n")
+
+    def test_invalid_library_index(self):
+        index = self.copy_library()
+        library = json.loads(index.read_text())
+        first = library[0]
+        for change, message in [
+            ({"id": len(library) + 1}, "library ID"),
+            ({"id": len(library) - 1}, "library ID"),
+            ({"vod": first["vod"], "seconds": first["seconds"]}, "Duplicate source"),
+            ({"seconds": -1}, "Invalid VOD or timestamp"),
+            ({"seconds": 1.5}, "Invalid VOD or timestamp"),
+            ({"vod": "unknown"}, "Invalid VOD or timestamp"),
+        ]:
+            with self.subTest(change=change):
+                index.write_text(json.dumps(library[:-1] + [dict(library[-1], **change)]))
+                result = subprocess.run([self.home / "prompt", "--id", "1"],
+                                        capture_output=True, text=True)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertFalse(result.stdout)
+                self.assertIn(message, result.stderr)
+
     def test_library_tampering(self):
-        import shutil
-        for part in ["docs", "skills"]:
-            shutil.copytree(ROOT / part, self.home / part)
-        shutil.copy2(ROOT / "prompt", self.home)
-        path = self.home / "skills/xqc-swarm/references/prompts.md"
-        path.write_text(path.read_text().replace("when I say when I say", "when I say"))
+        index = self.copy_library()
+        skill = next(row["skill"] for row in json.loads(index.read_text()) if row["id"] == 230)
+        path = self.home / f"skills/xqc-{skill}/references/prompts.md"
+        before, heading, after = path.read_text().partition("### 230 · ")
+        path.write_text(before + heading + after.replace("when I say when I say", "when I say", 1))
         result = subprocess.run([self.home / "prompt", "--all"], capture_output=True)
         self.assertNotEqual(result.returncode, 0)
         self.assertFalse(result.stdout)
@@ -118,10 +167,7 @@ class StackTests(unittest.TestCase):
                 self.assertEqual(sources[int(number)-1], (stamp, url), name)
 
     def test_changed_quote_rejected(self):
-        import shutil
-        for part in ["docs", "skills"]:
-            shutil.copytree(ROOT / part, self.home / part)
-        shutil.copy2(ROOT / "prompt", self.home)
+        self.copy_library()
         skill = self.home / "skills/xqc-swarm/SKILL.md"
         skill.write_text(skill.read_text().replace("mega swarm this", "swarm this"))
         result = subprocess.run([self.home / "prompt", "swarm", "--list"], capture_output=True)

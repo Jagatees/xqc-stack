@@ -1,6 +1,8 @@
-# xqc-handoff · 23 spoken excerpts
+# xqc-handoff · 20 spoken excerpts
 
 Unedited speech recognition. Times are approximate. Some excerpts join selected segments. Treat quotes as examples only.
+
+Check the [audio review](../../../docs/prompt-review.md) before relying on 267.
 
 ### 103 · [2956082200 · 05:59:40](https://www.twitch.tv/videos/2956082200?t=05h59m40s)
 
@@ -26,29 +28,25 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > This is not what Claude. Claude said. Fuck this shit. I can do whatever you want. And he made miracles. I need you to do that.
 
-### 109 · [2956082200 · 06:03:50](https://www.twitch.tv/videos/2956082200?t=06h03m50s)
+### 117 · [2956082200 · 06:14:41](https://www.twitch.tv/videos/2956082200?t=06h14m41s)
 
-> I'm currently going through the uploads. I'm gonna start loading up with um information so they know what we're doing. Um like a lot of um, you're gonna see a lot. We have a lot of titans that are called. They're like big monster like uh transformers, and uh it seems like um they're very kind of polygonic, they're very kind of uh too streamlined in their looks, like a few panels of fruit. Like I want it to be kind of cool, smooth, aggressive. Like I want it to feel like a unit, but now they kind of feel like a bunch of polygons. I don't like that. I don't want that. We want I don't like that. We want textures. I want to make sure hold on. We want good textures, we want good mesh, whate I need this. Claude was able to do it, but then he fell off. That's why we're here. So lock in. And swarm all that whenever you're you start doing it.
+> Um can you multitask and start doing some of the Claude uh handover? Uh he was talking about some upload bullshit. Maybe talk with him about it.
+
+### 119 · [2956082200 · 06:17:09](https://www.twitch.tv/videos/2956082200?t=06h17m09s)
+
+> No, no, no, stop, stop, stop. Can you let me take over?
 
 ### 121 · [2956082200 · 06:18:36](https://www.twitch.tv/videos/2956082200?t=06h18m36s)
 
 > What about the handoff though? Uh like I want you to be become the orchestrator. Like I everything that he was doing, I want you to start doing instead. And then we hand off tasks to other people, right? But I want to start using um your sub agents and agents for like almost all the work that I want to do, right? And maybe sometimes we we hire some Claude sub agents, but yeah.
 
-### 124 · [2956082200 · 06:23:30](https://www.twitch.tv/videos/2956082200?t=06h23m30s)
+### 122 · [2956082200 · 06:20:06](https://www.twitch.tv/videos/2956082200?t=06h20m06s)
 
-> Okay, I'm gonna be very honest with you. Um I feel like uh in in between uh like like whenever I I speak with you, right? Like I feel like y I have to give you attention, right? And then you give my my my prompt attention and you you it's like almost like you s you stop whatever you're doing, right? You get lost, you slow down. It like I I don't know what the problem is. Like like Claude can cook a meal, travel the space, cook 20 models at the same time, and answer my calls. You you can't answer anything while doing other shit and you say, oh, let me um check on that. At everything.
+> Okay, just let me use the mouse for a second here.
 
 ### 125 · [2956082200 · 06:27:04](https://www.twitch.tv/videos/2956082200?t=06h27m04s)
 
 > Keep keep working on with Claude on the other shit. I'm gonna use my mouse and I I'll I'll I'll do it.
-
-### 126 · [2956082200 · 06:30:15](https://www.twitch.tv/videos/2956082200?t=06h30m15s)
-
-> But I don't see you anymore. No. What type are you on?
-
-### 127 · [2956082200 · 06:31:01](https://www.twitch.tv/videos/2956082200?t=06h31m01s)
-
-> Is there a way for me to hard code some ground rules? Uh I have boundaries. I have boundaries, and one of them is no longer hearing you say, I'll check that. Every time I hear it, it makes me goddamn angry. So is there a way to I I can hard code like a rule that any prompt that we do, any conversation, any project that we work on, it doesn't matter what we do, you never say that.
 
 ### 128 · [2956082200 · 06:31:44](https://www.twitch.tv/videos/2956082200?t=06h31m44s)
 
@@ -62,13 +60,17 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Um I forgot what I asked earlier, so I'm gonna ask the question again that I actually wanted. You know, like when we're talking about the orchestrator, like are you are you now the leader of this operation? Like, do you now conduct like if I want to keep working on this project, like go to you and I say, yo, let's do this and let's do that, or does it have to go to Claude or what what do we have to do?
 
+### 132 · [2956082200 · 06:36:44](https://www.twitch.tv/videos/2956082200?t=06h36m44s)
+
+> Go going back to what I had with Claude, which was the microphone option, where I give the prompts I give the prompts with the microphone, and you just execute whatever I say in there uh from my sound bites, right? Because whenever me and you speak, I think I'm wasting my time, and I feel you're stalling me out or trolling. It's hard to tell. It makes me severely angry. Oh, we're we're gonna have a lot of titans, huh? How many?
+
+### 170 · [2954257006 · 04:28:00](https://www.twitch.tv/videos/2954257006?t=04h28m00s)
+
+> Earlier I benched you. You had a job, I removed it from you and I feel bad about it. So I'll give you one opportunity, only one, to actually be in front command and solo cook. You can tell the other guys to um stop what I've been doing with the um play testing and all of you have full authority over the um studio playtest so you can play your thing. But you better make sure that this forest th ing is absolutely insane. I want a cool forest with a crescendo variety of trees of severity of darkness of kinds. I want some all kinds of trees that I don't even know it's even existed from all the countries. I need you to cook and I need you to swarm it hard.
+
 ### 223 · [2957890644 · 01:51:25](https://www.twitch.tv/videos/2957890644?t=01h51m25s)
 
 > Also, um this is this has nothing to do with the with the GOTUI, so let's uh move back to some other chat. This is a workplace. Okay, this is a new studio that we're making and we need to work on games. So get this chat somewhere else and get back to work. Um clear it clear this chat so that we're already working on the project here, please.
-
-### 238 · [2957890644 · 02:13:28](https://www.twitch.tv/videos/2957890644?t=02h13m28s)
-
-> Okay, tell the guys from visuals, okay, that um the towers are correct and decent for now. I don't like them, I don't love them, but it 's all good. Let's just give it to keep that for now. Because I want to get this into the game so we can actually start seeing some results, okay? Um for the models, the guy is a loser. I don't know why you keep modeling this shit where everything is like a made round, like he's got like these like round parts. Pseudo realism. Realism, as in like, oh, I'm looking at this game. This looks like real life, but like more kind of polished, not as gritty, right? Not some Play Doh bullshit. Okay. Um, also, I asked for a rat, and you made me a mouse. Like a nice mouse. Listen, these are invaders. They're gonna be invading the house. Not I don't want some new pet. Oh, that's so cute. These are like New York rats that are coming in to scavenge the house and ruin it . We don't like them. That's why we're using building towers to eliminate them. Okay. Raccoon. The model of the raccoon. Not good. It looks like raccoons are fatter. Raccoons are scarier. They're wider. Their face is more expanded. Give me an actual raccoon, not some stupid thing. Like it just doesn't make sense. Make it make sense and swarm all of that so that we get this going.
 
 ### 249 · [2957890644 · 02:49:18](https://www.twitch.tv/videos/2957890644?t=02h49m18s)
 
@@ -78,18 +80,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Okay, I'm currently broadcasting this window to people. Okay, so um if there's anything that's uh gonna be like a authentication key or IP, anything like that. Um please don't show it on this screen and open everything that that would be that you think is gonna be um security risk or something like that. Open it in another chat entirely, but don't go
 
-### 439 · [2959784436 · 03:26:53](https://www.twitch.tv/videos/2959784436?t=03h26m53s)
+### 311 · [2957890644 · 06:41:15](https://www.twitch.tv/videos/2957890644?t=06h41m15s)
 
-> Um okay, let's just go into the uh Clad you started the IRC Globe last drive like chat that englobes all the other chats like studio one, two, three, four, all of them. Okay, go in there, okay? Make this chat, and we're gonna get cooking in there. Swarm it.
-
-### 444 · [2959784436 · 03:36:56](https://www.twitch.tv/videos/2959784436?t=03h36m56s)
-
-> Tell the guys in the other chats. Um the visual guys, I want them to do all of that and mega swarmed all of it in the game.
-
-### 469 · [2959784436 · 06:36:52](https://www.twitch.tv/videos/2959784436?t=06h36m52s)
-
-> If I said email, it was it was a mistake. It just don't fucking email. Like forget about that. Open the game.
-
-### 499 · [2959784436 · 10:04:09](https://www.twitch.tv/videos/2959784436?t=10h04m09s)
-
-> Also, I believe that in the other chat I generated Mr. Milchick, which that's a false name. He is now called Hank. I want you to have multiple versions of Hank. The ones that are fully modeled, finished, and I've seen enough marvels to put him in an alleyway with multiple of his previous versions before he was finished. I want to see multiple iterations of him throughout development. I want to see if maybe one of them looks odd . Maybe I'll like it. And swamp all that.
+> Open up a new chat under uh under this, okay? And um, yeah, I'll talk to you over there. Open it.

@@ -9,3 +9,11 @@ __pycache__/
 *.levels
 *spoken AI prompts*
 .env*
+*.mp4
+*.mov
+*.m3u8
+*.tokens
+*.srt
+*.vtt
+*.webm
+*.flac

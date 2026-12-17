@@ -1,6 +1,8 @@
-# xqc-brief · 46 spoken excerpts
+# xqc-brief · 69 spoken excerpts
 
 Unedited speech recognition. Times are approximate. Some excerpts join selected segments. Treat quotes as examples only.
+
+Check the [audio review](../../../docs/prompt-review.md) before relying on 158, 193, 214, 245, 398, 473, 474.
 
 ### 001 · [2955176565 · 05:13:43](https://www.twitch.tv/videos/2955176565?t=05h13m43s)
 
@@ -18,9 +20,21 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Now ask the other guys and everybody else to start working on even more biomes. Okay. Um way smaller. And it should add um the recommended speed at which you should be able to have with your car to loot that that area. Just like a little little little like announcement type thing. Um and each section should be the same size. Also, maybe you even add a little bit of more texturing and context of the biomes. Like let's say it's the frost biome, but maybe a little bit of fog, may be a little frost, uh uh some mist. Um maybe sometimes some of them it's raining. Jump rain jungle biome, and it's raining a little bit, and there's little snakes and stuff like that. Okay. Also, we want wall borders on each side of the of the of the b of the biomes. We want to have flat walls that go to the top. Not too high, but yeah, you know what I mean. We'll do events later. And remember to keep swarming. Remember to keep swarm. Swarm. Swarm everything.
 
-### 155 · [2954257006 · 00:36:37](https://www.twitch.tv/videos/2954257006?t=00h36m37s)
+### 027 · [2956082200 · 00:15:03](https://www.twitch.tv/videos/2956082200?t=00h15m03s)
 
-> Fable 5.2, we need a a new sonic movie. Um and I want opus opus 5.5 as uh sub agents. Uh I I want I want uh horses and swarm swarm it.
+> Okay, about what I said about the blueprints. Forget all about that. Just just find some cool models and work on new models yourself. I don't want the cars to be too long either. Just enough space to drive and look around, right? Um almost like one of those um Grand Theft Auto. Oh like airport loaders. You know those like little cute cars? Like those Japanese cars like that. You know what I mean?
+
+### 071 · [2956082200 · 04:04:30](https://www.twitch.tv/videos/2956082200?t=04h04m30s)
+
+> we should start to generate names so that there's not too many like modifier weirds or whatever right so that we have let's say um just be creative with the names like come up with some cool names uh you know like uh you know there was like uh Tong Tong Tung Saho not like that but like a little bit like uh a name that kind of envelops who they are where they're from like let's say you you found one in the in the leaf realm it's it's uh it's uh Leafini or uh Leaferoni or or um tremog gy. You know what I mean?
+
+### 089 · [2956082200 · 05:29:29](https://www.twitch.tv/videos/2956082200?t=05h29m29s)
+
+> Stop it. Only make aura titans and super juicers. We want a hyper swarmed mega worms mega transformer boulder um wrecking ball slamming super caterpillar. We want things that change the world, not bunnies. And swarm extra
+
+### 095 · [2956082200 · 05:43:42](https://www.twitch.tv/videos/2956082200?t=05h43m42s)
+
+> Okay, Claude, I just received a heckler alert. Heckler alert. I will copy paste what the heckler said. And if Tell me maybe we can do this.
 
 ### 156 · [2954257006 · 02:00:23](https://www.twitch.tv/videos/2954257006?t=02h00m23s)
 
@@ -38,13 +52,41 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Now I think what I want is nine players around. So nine plots instead of eight. We currently have eight, right? Um I want you to expand the scale uh the middle uh and the whole middle gameplay area because that's where we're really gonna be doing stuff. Most of the time is it you're gonna be going to the middle to lose some stuff. So it has to be almost not like big city scale, but kind of city. So we're talking about the middle is gonna be at least at least eight times the scale. So eight times to work enough right now, and we'll see how it goes.
 
-### 160 · [2954257006 · 03:11:50](https://www.twitch.tv/videos/2954257006?t=03h11m50s)
+### 168 · [2954257006 · 04:05:22](https://www.twitch.tv/videos/2954257006?t=04h05m22s)
 
-> Okay, just so that we get a sense of scale and a sense of uh resource management for lag. I want you to add um the same house set I wanna see all the houses already live there. Maybe like uh first it's like I don't know.
+> Okay, functionality guy. Listen, I'm having an epiphany. Something has come across my desk, and I'm changing the entire gameplay. Okay. Now listen. All of the middle of the island is now gonna be more of a escalating dangerous forest. So when you get out of the base and you go to the island, it starts with like a uh normal little grass bushes, fields, right? Um not uh not very dangerous monsters, right? Like one damage, uh five HP like monsters, right? And they are in between the plants that you need to get to bring home, right? And as you go deeper, the monsters are protecting better plants worth more money, and that are I mean not worth more money, but that are um more valuable for your base with more dangerous monsters, and as you get into the thicker and thicker forest, right? It gets more and more dangerous, and in the middle of the island is extremely dark and foggy terrain with like vines and corruption, and like of course it'd be some some it'd be random, right? But every new lobby would have um different middle monsters. And you get very like um that's a flack of seagulls. Like bosses in the middle, like bosses that are gonna gate keep you from getting the flowers that you want. But recently there's been new mods that really need to be added to the game. Also caves also caves and hold on. Maybe to upscale ale the game. Now let me cook on this. Maybe to upscale the games. The players don't know this because the trees are gonna be blocking their view from their house in. But when you get the middle and you defeat like a boss, you are now going to level two and you go up a big ass vine, right? And then you go up the vine. Now you go to the to the escalated layers, just like the Hunter X hunter, like the battle like tears. Right? But for for now, uh don't cook the second level. Just uh make it to the end to the middle. Yeah. And swarm the absolute fuck out of this. Because we know it's gonna take a lot of problems. Get all the agents, agent smiths, whoever out there. Bring them all out. Work on the shit hard.
+
+### 177 · [2954257006 · 04:40:53](https://www.twitch.tv/videos/2954257006?t=04h40m53s)
+
+> Also, island guys. I want the trees, most of them, to be able to be able to walk under them. Like it'd be cool that, like by the end, it's like big trunks, right? Big trunks. And they go really high, right? And the and the leaves start really high up, but there's so many of them that it makes a fully a full shadow. Because you there's no more light. Like you can't even see the light of the sun anymore because they're so deep into the forest, right? Um but yeah, make sure you don't hit your head on on the leaves. So that you're you like a like a like a trichonope, like a trickinopey. Also, try to leave some space, space it out a little bit more. More size in between stuff, right? Um, and we want to start adding some trails. Add some trails that can work with the biome because people are gonna want to have to drive in and out. So pathways of trails that lead to the middle and lead back home, right? That makes sense. But make it the pathway of those trails match the biome that it's in. Let's say you're in a rock biome. It's a more um like rock, like puzzle, like Roman road, you know what I mean? From the Roman Empire. Maybe um if it's a grassland, it's like a nice little mud trail. Maybe it's in deep inside of the forest. It's this weird, like dark, compacted mud uh trail. Maybe sometimes the trails go off the main road, and even though they're still going out to the middle, they're a little bit more rough. Uh but yeah, uh also I wanna get um more sort of terrain, mountains, heights, um, cliffs with bridges. Um I wanna have I wanna have caves underwater under the ground, kind of cave systems that lead back to main uh rivers, like that, but make it make sense in its own biome. Tailor the experience for what biome you're in, because you want the player to be like, yeah , I'm in a mountainous area. Maybe there's gonna be this weird cave path or a cliff, right? Um, yeah.
+
+### 193 · [2953199074 · 04:10:19](https://www.twitch.tv/videos/2953199074?t=04h10m19s)
+
+> How do I start making a c vibe? Coded slop Roblox game. Ste p by step, maybe pick a simple idea.
+
+### 194 · [2953199074 · 04:12:05](https://www.twitch.tv/videos/2953199074?t=04h12m05s)
+
+> I want to make a Rob Run copy. A extraction shooter type game.
+
+### 195 · [2953199074 · 04:12:48](https://www.twitch.tv/videos/2953199074?t=04h12m48s)
+
+> Um I want the map to be a suburb cool town linked with a very vibrant downtown skyscraper, cops and robbers, GTA lack uh uh a little bit like that, yeah.
+
+### 196 · [2953199074 · 04:20:01](https://www.twitch.tv/videos/2953199074?t=04h20m01s)
+
+> Um to give you a model to work with that. I want you to reshape the city with this.
+
+### 197 · [2953199074 · 04:20:22](https://www.twitch.tv/videos/2953199074?t=04h20m22s)
+
+> I am going to give you a model to make the city around that model. Please stand by.
 
 ### 198 · [2953199074 · 04:21:26](https://www.twitch.tv/videos/2953199074?t=04h21m26s)
 
 > I want the streets to feel like real life streets. I want nice curved long lines like a palm tree. Roundabouts, big boulevards, smaller roads, little alleyways, stuff like that. Nothing like it looks like a spreadsheet, please. Stop thinking and start doing, man.
+
+### 199 · [2953199074 · 04:32:47](https://www.twitch.tv/videos/2953199074?t=04h32m47s)
+
+> I want to make a Roblox game. Extraction shooter a little bit like Rob Run with a nice vibrant city.
 
 ### 201 · [2953199074 · 04:53:08](https://www.twitch.tv/videos/2953199074?t=04h53m08s)
 
@@ -70,6 +112,10 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Yeah, and remember, like I want to have more heights, more little mountain, little kind of uh down slope, upslope, like maybe this is the more maybe some trees, maybe and maybe some areas have more trees, like we did the suburbs have a like nike like nice little conifers, maybe nice little uh furnished app le trees. Maybe a little um maybe a little like uh construction site. Maybe we could rob the the the some of the equipment in the constructions. Um also the streets are too uniform. Some of the streets should be double sided, single-sided. I I want you to start making it more alive. I d it's too robloxy right now, if you know what I mean, right?
 
+### 209 · [2953199074 · 05:44:29](https://www.twitch.tv/videos/2953199074?t=05h44m29s)
+
+> We're gonna need a little bit less skyscrapers, a little bit less. We want maybe a little bit bigger alleyways, nicer distinct sidewalks, some some street signs. Um, I want to have um nicer quality trees, the ones that are in the game are dog shit. Um, also, we don't wanna have too many useless areas, but we want to leave some space for some future additions for some loot. So um again, maybe a little bit less buildings in the middle of the town. And maybe um two less fields at the farm. And um the streets look like complete dog shit. Nicer streets, nicer street lights, and keep in mind for the whole map. Think about I'm a player. I'm walking around. I have a gun. I I'm gonna be playing and walking around these areas. So I don't wanna have some bullshit where like the roof is directly above my head, and I'm hitting my head. I want it to feel like a playable space. You can do better, Claude. Lock it in. Send agents to swarm.
+
 ### 213 · [2957890644 · 00:21:56](https://www.twitch.tv/videos/2957890644?t=00h21m56s)
 
 > Also, make it so that I can do this um without being prompted inside of the codex. I want to be able to do all of this, but when I'm out of it, you know what I mean? Like, let's say I'm watching YouTube and I think I have an idea, right? I just are spontaneous. They come into you they come into your head and they're about to leave. So I need to be able to keep a lize on that. So whenever I um click the pedal, but I'm not on the app, you should still be able to be able to record and send it and do all that. You know what I mean? Can you code that in?
@@ -90,9 +136,17 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Okay, so first things first, I want the main room to be um a living room. Okay . The living room goes from the front of the house, then living room, then a door at the back, right? And that door leads to a bedroom. The concept of the game is going to be to defend the back room from the rats entering in. Okay. So the rats will spawn in outside the house. Go to the first door, then walk through the living room, and all they want is to be line directly into this into the bedroom. That's all they want to do. If they too many enter the main room, you lose the game. Okay. N ow then the first wave of mobs will be rats. Nope. Special. The first type of monster is gonna be cockroaches. Then rats, then raccoons. We're gonna keep it simple. Only three waves. Only three waves are happening. Okay. The player will be playing in third person. Third person. Okay. And um the players will be miniaturized just like the game uh grounded. So the player is small, right? The player is small. And they're about tall enough to to wer over the rats, but the rats are still pretty big, right? So then, so then what we want, I want the main room to look a little bit uh the living room to be a little bit like a chessboard, right? Just initially, not not at the end project, but initially, because we want the player to understand he needs to put some stuff on the ground, okay? So, what is he gonna put on the ground? I want this TV to be like the old school Warcraft 50Ds, and I know you don't have no idea what that is, okay? Maybe you do check your memory, check your internet, whatever. What they're gonna do, they're gonna place walls, and with enough walls, they can guide the rats to go inside of those wall parameters, right? If the player locks it up where the rats have nowhere to go, they will break the wall, the first one that they can see, in order to beeline towards the room. Okay. So closing down the walls, not allowed. Not allowed. Okay.
 
+### 245 · [2957890644 · 02:31:46](https://www.twitch.tv/videos/2957890644?t=02h31m46s)
+
+> Heckler alert. Uh a comment from the chat box has come in and it's a good idea, okay. Since they're at home, right, and they're defending the house, I want the guys to be able, uh the player that is , to use household objects, right, as the tower mechanisms. So let's say um, let's say, oh, he's gonna use um the let's say he's gonna use the the pencil, right? It's like a catapult with a pencil, right? And it throws a pencil from the from the catapult, not a catapult, but more of a um of a big crossbow, you know, those big ass crossbows, the the ballistas, right? A ballista with a pencil. Bang, bang, you know what I mean? Also, other tower idea uh a catapult made with a metal spoon, and it launches meatballs for AoE dam age. Right? That's AoE. Then um a toaster, and it launches um toasts that are burnt. And those cause the uh models coming in to catch on fire, dealing damage over time. So ticking damage. Okay. Um then I want an ice maker tower Get the working one now.
+
 ### 250 · [2957890644 · 02:57:53](https://www.twitch.tv/videos/2957890644?t=02h57m53s)
 
 > Here's the premise, okay? Here's the premise. It's it's a college guy, okay, that works, that that that studies um computer engineering, okay? And he just he just goes to school every day, right? Goes to school and studies. And some of his some of his uh uh appears, some of his students, start to go missing. But the player won't realize this at first, right? You're just gonna notice that every day that he goes to school, right? A guy is miss ing. A guy. People start missing it. People start to go there, but you don't really realize that, right? And at one point the player realizes this, right? And whatever's happening to the others is now happening to him. And what that is, you say, right? He walks home from school, right? And then um he hears a little bit of a rustle or a crack from a little trees or a branch, right? And then there's a small like 8-8 vibrating audio, like br bum, like a bram. No, no, like like brrrrr. Yeah, like a like a rumbling sound, right? Um , and it's a van with kidnappers that try to kidnap them because the press of the game, right, is that AI isn't run on servers and computers, is that they kidnapped all of the computer science guys from from all the colleges and they have them working in a sweatshop in some basement, and the whole point is that the guy gets kidnapped into that sweatshop and trying to escape the server farm, which is actually just workers like him, and then we're gonna have to figure out a way to to make it some new code and to hack and crack that room that they're stuck in.
+
+### 253 · [2957890644 · 03:06:24](https://www.twitch.tv/videos/2957890644?t=03h06m24s)
+
+> were zoning out and you you you blink your eyes open and oh my god I'm at school. How boring, right? And um the gameplay loop will be like um you're gonna be learning kind of like mini games. You're gonna learn uh basic, basic mini games, right? That you're gonna use later on to hack out of the room that you're gonna be stuck in with the other guys, right? Um so you do a couple tasks, right? It's gonna be its own game. So it's a game within the game. You do this, you do this game while you're at school with everybody, and then uh then you walk home. Maybe some dialogue with some guys. Hey, how's it going? Uh Danny. Uh I didn't get much sleep yesterday. Um I was working on this bullshit uh computer code thing, and I fell asleep at the keyboard, right? Stuff like that, right? Then you go home. Then you go home, right? So every day there's a loop doing mini game go home for like two, three days, right? And the player thinks that's the game. Wow. This is the game is kind of boring. No, it's not, but they don't know that it's boring yet. Then it is not boring yet, right? Um, and every day Danny goes missing. And let's say uh Eric says, yo, um, have you seen Danny? And then uh you go no. He said, Oh, I think he's uh I think he's sick or something like that, because he hasn't been uh you know like you know what I mean with this. Like come up with something, okay? Next day, Eric is also missing. Then the teachers like it. I mean, what's going on? Is my class boring? Um where is everybody going, right? U p to the point where you go to school uh one day and nobody shows up. Eric isn't there, uh, nobody's there. The teacher himself is not even there, right? And he's gonna be a very important character later on because he's gonna teach you how to do a very important hack to get out of the sweatshop room.
 
 ### 256 · [2957890644 · 03:16:30](https://www.twitch.tv/videos/2957890644?t=03h16m30s)
 
@@ -130,9 +184,17 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Okay. We're gonna make a game in UE5. Okay. It's a game that's gonna be 3D. And it's gonna be a bit of a mix of the long drive and 60 seconds. It's gonna be called the Last Drive. Now you start the game in a big ass garage. Okay, like it's more like an industrial an industrial garage. And we want items everywhere. Like you the character has to walk around. Okay, and find items such as spare tire, tire iron, rim, uh lug nuts, rear view mirror, um things like glue, tape, gasoline, um, and family members. So a big point of this, okay, is that every item needs to have a weight value, not in actual weight, but in what I call block. The human can only carry up to four blocks. A human is four blocks. Once he picks up a human, he cannot pick anything up because the capacity is four blocks. Smaller items like tape is one block.
 
+### 310 · [2957890644 · 06:40:00](https://www.twitch.tv/videos/2957890644?t=06h40m00s)
+
+> game is third person view um but behind the character right like um almost like Fortnite it's not like a locked camera thing uh so we have to kind of redo it yeah I I'm a bad uh make sure you swarm it uh swarm it hard so that yeah okay
+
 ### 326 · [2957890644 · 07:27:33](https://www.twitch.tv/videos/2957890644?t=07h27m33s)
 
 > Okay, I want you to make a um unreal engine five game three Dnowboarding game with advanced phys ics and movement and make it fun. Um give me some tricks and some combos uh and get go to the internet and find out all the possible moves that you can do on a slowboard and code them all to the game backflip, front flip, cork, rodeos, mech twist, whatever it is. Find all the tricks and slam them into the game. Now the player comes in and it chooses a character and then a board and then a map. For now, though, we only have one board, one map, one character. Okay. Uh then you get into the map. The map is gonna be um. I don't care. Make it fun. Like like you're you're snowboarding, like let's say there's there was a okay, there's a big snowstorm in the middle of New York.
+
+### 327 · [2957890644 · 07:29:13](https://www.twitch.tv/videos/2957890644?t=07h29m13s)
+
+> Okay, and all the way to the top of the Empire State building, there's snow from the all the way to the top, and it makes a big mountain that was all the way down, and the player is snowboarding down, down the mountain around the skyscrapers, doing big ass tricks from the top of the scissors with with rails and and and ledges. , and when he gets down to the ground floor, you think, oh, this is the end. Uh what's the ground? Wrong. He goes into the subway, down the stairs, does tricks, and then he can uh uh loop inside, get into the tubes, and start doing some crazy shit. The subway tubes are now going downwards. Because there I don't know, maybe they maybe in this story there was uh uh uh earthquake and it broke the subway system and it it's falling into the ground. So now the subway is now angled downwards, right? Now you're snowboarding down the subway, right? Doing some rails on the on on the on the on the uh train tracks, doing tricks onto the trains themselves, right? Then it opens up again. Oh, is this the end of the subway? No. It's actually it's like a big ravine. It's a big ravine. And now you're um snowboarding down the sewer system. Like just do all that. See what you came up with. Cook something. Make the make the controls um interesting. Just do all that swarm it's like like me and you we need to be we need it to be in tandem and we need to work together. Like like you know exactly what I mean by that. Like swarm all of it, go dank and uh chat what's uh uh use blender for uh the models
 
 ### 367 · [2957890644 · 09:22:54](https://www.twitch.tv/videos/2957890644?t=09h22m54s)
 
@@ -141,6 +203,10 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 ### 386 · [2957890644 · 10:20:27](https://www.twitch.tv/videos/2957890644?t=10h20m27s)
 
 > Uh I drew in red on the map. Um what should be filled by castle walls. Um full of concrete. Okay. Now the outer part of the red should all be concreted. All of the concrete. All that should be uh castle concrete walls. The inside stays the way it is, outside concrete walls. Do it and swarm it. Take works
+
+### 398 · [2957890644 · 11:21:15](https://www.twitch.tv/videos/2957890644?t=11h21m15s)
+
+> Also, the game needs to have storylines. I want to start with an ending, okay, which is the um actually no, don't not don't end things yet. Fuck it. Um the UI still needs some work. Menu I, bad. Um bad. I don't even know. No. Let's just let's under the UI for now.
 
 ### 403 · [2959784436 · 01:18:10](https://www.twitch.tv/videos/2959784436?t=01h18m10s)
 
@@ -158,29 +224,57 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Um I'm currently wearing a mo cap like suit and I have the stickers for the dots. I don't know where to put them. Can you show me an example of a professional using a mocap suit with the dots stickers so I can know where to put them? To do uh mocap like kind of uh scuffed.
 
+### 435 · [2959784436 · 03:04:33](https://www.twitch.tv/videos/2959784436?t=03h04m33s)
+
+> Buddy, buddy, I I I'm not a pro. Like this is like some some scuffed shit. I'm using like stickers. Like just give me um simplified thing
+
+### 436 · [2959784436 · 03:05:17](https://www.twitch.tv/videos/2959784436?t=03h05m17s)
+
+> Can you just show me a picture, please?
+
 ### 437 · [2959784436 · 03:12:36](https://www.twitch.tv/videos/2959784436?t=03h12m36s)
 
 > Okay, AI. This is me. I'm gonna be the charac ter. I'm gonna say motions, and those are the motions that I'm doing next. This is walking.
+
+### 442 · [2959784436 · 03:33:07](https://www.twitch.tv/videos/2959784436?t=03h33m07s)
+
+> What does this all mean? Uh give me a photo of what of each and tell me if it's good to s put it all into a prompt when making visuals. ?
+
+### 449 · [2959784436 · 04:28:00](https://www.twitch.tv/videos/2959784436?t=04h28m00s)
+
+> , let's put all the visuals aside. Fuck the visuals. We will only cook on game functionality. Now you give me some feedback first, okay?
 
 ### 460 · [2959784436 · 05:38:45](https://www.twitch.tv/videos/2959784436?t=05h38m45s)
 
 > The first one is I want you to get cooking on a Kling four point five ten eighty p anime with references linked under. Now this anime is about Do the devil man cry baby art style and sir kids. Hold it is about chess. Chess. Yep. Okay. Now in this pilot episode, okay, I want to have a uh thirty-second cli p, okay. 1080p. Where there's a crowd of people, okay. Then both players are seat are seating at the table. The clock is on the right, okay. The players are making moves. I am a villager one at a time, okay, and then they hit the clock with the hand, right? The clock starts at uh 20, but then it gets closer and closer to zero. So the players have to accelerate their moves and smack the uh clock with more vigorously. Now they smack the clock really hard, and as we get closer closer to zero, they hit harder and harder. And I want the camera to do some cool zoom ins and some some pause impact frames on very close up of the piece being used. Camera swaps to the top down to see the players. I wanted to start sweating close ups, impact frames, slow downs, and then the player, uh one of them uh wearing a uh black suit with a burg undy tie with a very cool uh lush hairstyle. I want him to deliver a checkmate with the horse that squeezes the king where he's stuck, right? And then I want him to you could you can see the camera super zoom in on the horse, and it's it's going along the muzzle and then its mane and its body, right? And then it has like a little sharp noise, zoom out, and then the piece goes flying down with the camera, b ang like a missile predator strike onto the ground. And then the guy says, Mate. And then a second of silence. And everybody jumps into uh cheerful cheering. And then the other player smacks the table where all the pieces go flying. And swarm all of that. Okay. Um and I'm gonna link some um ref erence to a type of dynamic thing we got.
 
+### 461 · [2959784436 · 05:46:43](https://www.twitch.tv/videos/2959784436?t=05h46m43s)
+
+> Okay, I want a new anime. Tened P. I will put the references linked at the bottom. Now then this particular anime is about Gambling. Now, what I want is a one minute clip. Okay. Of a uh of a poker table. Okay. Now , there's eight players at the table. But in his current hand, only four players are still in. Okay. Then a player looks at his card, big smirk, right? Pauses, says, I'm all in, puts his hand back, winds back, pushes thousands of chips into the middle like a maniac. Now hold on. Second player pauses, thinks for a bit, puts his hand on the table, says, call. Call, pushes all of his chips in. Third player puts both his hands to the side and instantly shoves all in. Okay. Other player was everybody calls. Now in the middle, the pile of chips is so high, it's falling apart. Okay? It's falling apart. Now the first player has top two pairs. Second player has a full house. Third player has um a straight. The last player has quads. Wait, I don't think that's impossible. Hold on . No, it is hold on. It is. Um. Uh well, not really, actually, it's not possible. In this anime, it is possible. Because the man, the man that wins, swaps a card. There's a trick where he's sleight of hand, sucks a card from under the table, swaps it into his hand, and he slams it down the table. And he says, quads! He says, quads in an elongated way. Yells it out. Players on the cross table. Says, but that's impossible . Um the crowd puts their their heads their hands on their heads. Um and then player with the quads his glasses you can see the reflection of the other players and it does this like little um little effect on the glasses. He adjusts the glasses with his hand and he says it is for me Um and then uh the crowd goes roaring in celebration and the dealer uh slides all the cash to the winner and um he does a flourishing pose slash or walk away and put that in um ye ah, yeah. Actually, scrap scrap the one minute, put it make it a two minute clip. Two minutes, two minutes, so that it all fits in, and really take the time to build a cinematography with the black bars, with the with the uh uh jump cut to the to the audience, split screenslash whatever the man says, um, whenever the man slams the ground when he says squad, I want to have a split screen reaction of all the other players with impact frames of the cards going down like like uh like a meteorite land on the ground. Something grandiose that is that's what I want. And I'll give you the references and swarm all that really hard .
+
+### 463 · [2959784436 · 05:57:05](https://www.twitch.tv/videos/2959784436?t=05h57m05s)
+
+> Okay, I want you to make a ten eighty p two minute clip anime with this reference of an intense one v one martial arts fight of these two individuals.
+
 ### 464 · [2959784436 · 05:57:53](https://www.twitch.tv/videos/2959784436?t=05h57m53s)
 
 > Hold hold hold hold hold it's two individuals, but they both are going to have interjecting allies slash co-op entry. Just like in um Naruto with the frog guy. But it's Asmund Gold with the King Cockroach and Hassan with the guardian dog Kaya coming out . Now, they're both going to fight one another, right? But as as um as Asmund goes down, right, he says, impossible. And then he says, Roach, come to um, come to my aid. And this big monster cockroach comes out of the back in the background like it's a towering monstrosity. Puts both legs forward and roars. Right? It lands on the ground so hard, the ground breaks. The rocks explode. Hassan gets launched back, lands on his back, and he says, um he says it Kaya, and as the zap comes out, electricity manifests from the ground from the crater of the rocks. The zaps come out, and a lot of electricity noises or whatever. The dog lands above him, all four legs around his body like a protector, right? And then the fight continues, and it's Roach against dog in a furious fight. And nobody wins. Both both of them are injured. And they have a emotional discussion. That violence doesn't solve any problems. And they just wish that they went back to who they were before. And had an amicable discussion instead. And then both of them pass out and it just fade to black. And then the credits happen. I want the credits to be some random bullshit. Japanese text, I don't even know who. Make up some names, or I we don't care. Just fill filler text. Bullshit. And swarm all of that.
 
-### 465 · [2959784436 · 06:07:54](https://www.twitch.tv/videos/2959784436?t=06h07m54s)
+### 467 · [2959784436 · 06:22:24](https://www.twitch.tv/videos/2959784436?t=06h22m24s)
 
-> When it comes down to the to the size of the monsters, right? Which is the dog and the cock roach. I want it to be uh inspired from this. Uh use that as reference. And then for the art style, um I want you to use this as a reference.
+> um cling four point five okay, and this one is gonna be about fishing, okay. So they're on a big boat in the middle of a storm, deep sea fishing, okay. Um the boat is rocking back and forth. There's lightning that keeps happening, the waves are huge, and you keep rocking back and forth, and they're having a hard time holding on to the rod and then the boat, right? And they're and they're fighting just to keep balance, okay. And there's four guys on the side of a boat. Right? And it's it's a little bit of a competition of who gets the best biggest fish. Now, the first guy reels his fish. Okay. After a pulling vigorously, he pulls out a uh a massive trout, right? Holds it uh on his chest with both his arms, and it's still kind of flapping around, and um he brags to the others about his fish. Okay. Then the second guy um says something along the lines of uh not bad, but then watch this. Pulls his rod, right? But uh he has a um a standard boot instead. He has no fish, only a boot, and the boot lands on his head. Um and then the other guy laughs. Third guy says, Oh, I think I got this, and then he pulls massive, and he gets a massive blue fin tuna that's so big when it lands at the back of the boat, it rocks the boat. Okay, but then there's a little bit of a silence, and then the boat starts to tip down, and everybody wonders what is h appening. And it cut cuts to the uh split screen reaction. Everybody is surprised and scared. Everybody's holding onto the railings for dear life. The boat is now going almost into the water. Water starting to get in because the strength of whatever is on the rod of the fourth guy is pulling the boat down. He runs at the back of the boat and starts to pull. And then he uh his muscles start to bulge like a super saiyan supreme, super hard, and then he pulls vigorously for a while, and then big zoom in on the rod , right? Where you can feel the tension on the rod, and then you get the camera goes goes up along the rod. Right? The camera follows the string down into the water. The camera is now into the water and goes down. You can't see anything yet because it's too dark in there, right? The camera keeps going down, and then you see the face of the Loch Ness Leviathan Sea creature. Camera zooms back out to the uh people that are scared, and then he slams it up, and then the entire massive underwater beast comes out of the ocean in the air super high and then um it almost uh um it is at at its peak climax height big lightning strike happens at the same time to show how crazy it is lands on the boat um boat rocks and and almost breaks and they crash onto an island right where they um inevitably pass out and then they wake up and it's daytime and then there's the big Loch Ness monster creature next to them um that he fished out and that's it uh also make sure it's it's um in Japanese. And have some filler dialogue in there as well. And um make this like I think I said it. I don't know how much time I said it, but make it three minutes with English subtitles. And I'll give you some visual references. And make sure you swarm all of that hard so that it gets done. Swarm as many agents as you can, do everything that you need to do.
+
+### 473 · [2959784436 · 07:04:00](https://www.twitch.tv/videos/2959784436?t=07h04m00s)
+
+> en style um fight with uh shield and sword um like 2D kind of manga style action with with impact frames and um and cuts and some black bar moments cinematic reaction frames blood splatter shot zoom in action camera um berserker style gore slice combat um Naruto insane martial arts like realism fighting style active um punch and whatever I I want you to take these concepts and go wild like actually sit down and hallucinate dialogue like if you have an idea just do that whatever you're about to do right don't compute some of the shit that I said just come up come up with some of your own ideas like I want you to imagine it the way that you want Twenty-four FPS, the heck was a saying twenty-five PS. Um lock it in. Swarm it, swarm every component, as many agent agents as you want to.
+
+### 474 · [2959784436 · 07:09:46](https://www.twitch.tv/videos/2959784436?t=07h09m46s)
+
+> Now I want you to make one last enemy, but I want you to focus hard on this one. Swarm it, furnish it, and really extract the reference value and make it a masterpiece. It runs for five minutes. Twenty four FPS, ten eighty Perebbers are robbing the city vault.
 
 ### 477 · [2959784436 · 08:09:56](https://www.twitch.tv/videos/2959784436?t=08h09m56s)
 
 > We are going to mega swarm blender a room for a Unreal Engine Five game. Ultra photo realism look. I want you to just only do an actual cube room. Nothing in it, right? Just make it look fant you know, no, scrap that. Yeah, let's use reference. I'll use reference. I will use a fucking reference.
-
-### 491 · [2959784436 · 09:28:44](https://www.twitch.tv/videos/2959784436?t=09h28m44s)
-
-> Okay, here's what we're gonna do. Get the to p candidate for every aspect of the task of what they have. Let's get that we're at right now and submit the best that we got in every way and compile it, make it into a playable game, and launch it. And swarm all that.
 
 ### 509 · [2959784436 · 10:57:13](https://www.twitch.tv/videos/2959784436?t=10h57m13s)
 

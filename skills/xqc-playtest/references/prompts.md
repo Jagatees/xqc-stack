@@ -1,14 +1,16 @@
-# xqc-playtest · 83 spoken excerpts
+# xqc-playtest · 59 spoken excerpts
 
 Unedited speech recognition. Times are approximate. Some excerpts join selected segments. Treat quotes as examples only.
 
-### 110 · [2956082200 · 06:05:45](https://www.twitch.tv/videos/2956082200?t=06h05m45s)
+Check the [audio review](../../../docs/prompt-review.md) before relying on 145, 185, 243, 496.
 
-> Can you lower the notification volume? It's so loud I can't hear anything.
+### 016 · [2955176565 · 06:14:36](https://www.twitch.tv/videos/2955176565?t=06h14m36s)
 
-### 111 · [2956082200 · 06:06:06](https://www.twitch.tv/videos/2956082200?t=06h06m06s)
+> I know this is early work, but I'm looking at some of your work on the cars, and there's a lot of like uh overlap slop um with the cars and then the crates. Make sure always that the crate spot is intact.
 
-> What I need you to do. If I okay, and turn on the goddamn notification sound. It's so high. I can't think. Lower it.
+### 093 · [2956082200 · 05:41:22](https://www.twitch.tv/videos/2956082200?t=05h41m22s)
+
+> Um Claude, I need your helper. Um I know the other guys might not agree over on the astral side, right? Because they're like, oh my god, we we we did all this and you're removing it. I don't give a shit. Um the arena needs to be removed. It's making a server lag it. Um the bet the dudes that are in the arena with all the effects, remove those. Um yeah. Yeah. Yeah, remove those because it's starting to laggy. It's not like bad. And swarm it.
 
 ### 112 · [2956082200 · 06:11:29](https://www.twitch.tv/videos/2956082200?t=06h11m29s)
 
@@ -22,41 +24,9 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Yeah, g uh give me another one.
 
-### 115 · [2956082200 · 06:13:03](https://www.twitch.tv/videos/2956082200?t=06h13m03s)
-
-> Let's just uh let's just mute the notification tally, just remove the notification. Let's just work um let's just work with no with no notification sound.
-
-### 116 · [2956082200 · 06:13:55](https://www.twitch.tv/videos/2956082200?t=06h13m55s)
-
-> Like I said, mute the notifications.
-
-### 117 · [2956082200 · 06:14:41](https://www.twitch.tv/videos/2956082200?t=06h14m41s)
-
-> Um can you multitask and start doing some of the Claude uh handover? Uh he was talking about some upload bullshit. Maybe talk with him about it.
-
-### 118 · [2956082200 · 06:16:43](https://www.twitch.tv/videos/2956082200?t=06h16m43s)
-
-> Can you slide back uh the chat GPT window back to my main monitor and continue what we're doing, please?
-
-### 119 · [2956082200 · 06:17:09](https://www.twitch.tv/videos/2956082200?t=06h17m09s)
-
-> No, no, no, stop, stop, stop. Can you let me take over?
-
 ### 120 · [2956082200 · 06:17:32](https://www.twitch.tv/videos/2956082200?t=06h17m32s)
 
 > Okay, now push one. Now push one, push one, push one.
-
-### 122 · [2956082200 · 06:20:06](https://www.twitch.tv/videos/2956082200?t=06h20m06s)
-
-> Okay, just let me use the mouse for a second here.
-
-### 123 · [2956082200 · 06:20:55](https://www.twitch.tv/videos/2956082200?t=06h20m55s)
-
-> Record yourself saying boop. Put the MP3 f ile on my desktop, right? Then I will drag that as the custom notification sound, and your boop will become the default notification. How about that?
-
-### 144 · [2956082200 · 07:10:12](https://www.twitch.tv/videos/2956082200?t=07h10m12s)
-
-> Okay, let's start doing working on medium. Um the the XR is it's just too hard. I don't think you can think this fast. It's just bad. Uh reverse fix. Okay. Um fix the fucking uh thing about the boxes and send it to life servers so I can use it right now. Like, swarm the fuck out of this . Swarm all of it. Everything swarmed. At this point, I've been live long enough, I don't give a fuck. If it crashes my PC, so be it then. Swarm everything to the maximum capacity. Swarm it until there's no more fucking water in the local pond.
 
 ### 145 · [2956082200 · 07:11:10](https://www.twitch.tv/videos/2956082200?t=07h11m10s)
 
@@ -66,14 +36,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Also reset save data because by now the bug is uh is other yeah. Um collisions are fixed, handovers is not fixed still, I don't know why.
 
-### 147 · [2956082200 · 07:23:22](https://www.twitch.tv/videos/2956082200?t=07h23m22s)
-
-> Now when is this gonna be when are these gonna be in the game?
-
-### 148 · [2956082200 · 07:23:33](https://www.twitch.tv/videos/2956082200?t=07h23m33s)
-
-> Everybody that's currently swarmed and swarmed even more. Push the updates that they're finished on. Push it up. Push it to live servers. Get the updates out there so we can start working on the other shit that where's all the things I've been asking for? All the things that I asked Claude. I thought that the handoff was over. Swarm everything, launch everything, patch main servers with all the fixes. I want to see the game. Like I want to see the work.
-
 ### 149 · [2956082200 · 07:28:55](https://www.twitch.tv/videos/2956082200?t=07h28m55s)
 
 > Um I don't have any car sounds currently uh on my little cart. I'm using the basic carts. Uh maybe it's an old build. Uh maybe patch the the my build with all the most recent updates with audio with whatever everything I think Claude has all of them so work with Claude.
@@ -82,21 +44,9 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Um I can I can see my friend is he is not getting hit by the robots. Um they're just swinging endlessly. It's really stupid. Um it it seems as if the uh PvP components are working and collisions are still shit.
 
-### 151 · [2956082200 · 08:18:51](https://www.twitch.tv/videos/2956082200?t=08h18m51s)
-
-> Make it easier to um to get good items up the rarity. Uh we can barely get shared right now. Um also um put the titans in the game.
-
 ### 152 · [2956082200 · 08:20:36](https://www.twitch.tv/videos/2956082200?t=08h20m36s)
 
 > Um also there's also old robots that haven't been fixed yet uh that should be out of the game. Like the old old old models with the first iterations. Very basic like robots, like they're like squares. Take the shit out. Uh the guards are bugged. Uh push to fix the live server. Uh all the new stuff that you can be working on to put all that shit in the main servers and the stuff that yeah, that we're gonna yeah. And swarm the fuck out of it. Swar m at Mega Swarm.
-
-### 153 · [2956082200 · 08:22:35](https://www.twitch.tv/videos/2956082200?t=08h22m35s)
-
-> Also, I don't know if you worked on the uh the the math yet, but the math is complete garbage in the whole game. All the math is so bad. Like the increments, the the everything is shit. A fucking dune kit.
-
-### 154 · [2956082200 · 08:25:34](https://www.twitch.tv/videos/2956082200?t=08h25m34s)
-
-> 's Remove the prompts to upgrade the car and stuff for the other bases. Yeah, yeah, make sure it's a private publish. Like a demo, you know what I mean? Yeah, add a a weighed orange system for the crates and a pity system so it forces high rarity thing every while if there are bad drop cycles. Yeah, that's good, I think. Like it'll spawn the one good ones away on the map then. Like that makes sense.
 
 ### 175 · [2954257006 · 04:36:16](https://www.twitch.tv/videos/2954257006?t=04h36m16s)
 
@@ -106,29 +56,9 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Okay, island guys. We have a problem. When I said about variety of trees, okay, I meant not overall variety. Variety per biome. If I'm in the um early forest biome, like I wanna have like some normal trees. When it's getting darker, I wanna have a like conifer, like tree, like Chris's tree, like trees, right? Um, and and maybe a couple other ones, right? Right now it's it's too fully mixed. We don't want that. The variety of trees is to be per biome, and so does the things around it, like the bushes, the the grass, make it so that every biome makes sense for what type of biome that it is. Also, the trees have all the roots that come from the ground, like um like the uh baobab looking trees or whatever, or the mangrove trees, those roots are bugging out the gameplay. And the other guys in functionality, they're not they're not liking this, and they're applauding a revolt. So don't make them go mad. So don't do that with the roots and shit. Make sure the roots are inside of the ground or find new trees and swan it, of course. Swarm
 
-### 177 · [2954257006 · 04:40:53](https://www.twitch.tv/videos/2954257006?t=04h40m53s)
-
-> Also, island guys. I want the trees, most of them, to be able to be able to walk under them. Like it'd be cool that, like by the end, it's like big trunks, right? Big trunks. And they go really high, right? And the and the leaves start really high up, but there's so many of them that it makes a fully a full shadow. Because you there's no more light. Like you can't even see the light of the sun anymore because they're so deep into the forest, right? Um but yeah, make sure you don't hit your head on on the leaves. So that you're you like a like a like a trichonope, like a trickinopey. Also, try to leave some space, space it out a little bit more. More size in between stuff, right? Um, and we want to start adding some trails. Add some trails that can work with the biome because people are gonna want to have to drive in and out. So pathways of trails that lead to the middle and lead back home, right? That makes sense. But make it the pathway of those trails match the biome that it's in. Let's say you're in a rock biome. It's a more um like rock, like puzzle, like Roman road, you know what I mean? From the Roman Empire. Maybe um if it's a grassland, it's like a nice little mud trail. Maybe it's in deep inside of the forest. It's this weird, like dark, compacted mud uh trail. Maybe sometimes the trails go off the main road, and even though they're still going out to the middle, they're a little bit more rough. Uh but yeah, uh also I wanna get um more sort of terrain, mountains, heights, um, cliffs with bridges. Um I wanna have I wanna have caves underwater under the ground, kind of cave systems that lead back to main uh rivers, like that, but make it make sense in its own biome. Tailor the experience for what biome you're in, because you want the player to be like, yeah , I'm in a mountainous area. Maybe there's gonna be this weird cave path or a cliff, right? Um, yeah.
-
-### 178 · [2954257006 · 04:44:23](https://www.twitch.tv/videos/2954257006?t=04h44m23s)
-
-> Okay, listen, main guys. We have a big problem. We have a big problem. We have a bunch of functionality, and we have a bunch of terrain from the island guys that's supposed to work per biome, but they didn't put the biomes in. I need you to do the fucking biomes. Biomes as in a plane, a prairie, right? And of course, the terrain is gonna work with its vegetation and its rocks, and it'll be cohesive, but then it's gonna be um the tundra biome, the forest biome, enchanted forest biome, the the weird high mountain top biome, The mountainous autumn biome. Like, come up with some stuff they would say even in World of Warcraft, you know what I mean? Snowy biome, there's a bomb with cactus, with rocks, with with with with with vultures. Like, you need to think about how does a player feel when getting into this area. They want to feel like I'm here. Not like oh, I'm in some AI bullshit. Like, you know what I mean?
-
-### 179 · [2954257006 · 04:47:09](https://www.twitch.tv/videos/2954257006?t=04h47m09s)
-
-> You're done with the bikes. I need you guys to start working on something and be useful. Okay. You guys are gonna work on the functionality. Um of the car and how to put um the plants in the car, right? And the upgrades are gonna work with the functionality, guys, right? And also, um, how you can reskin the cars with different upgrades. Maybe maybe some roads are too hard to get in a car. The mud makes you slip. You need to have better tires. So work on new bottles of tires, upgraded tires, different sort of shaders and paint finishes for the car. Maybe they want to make it look cool. Um, yeah, do all that
-
 ### 180 · [2954257006 · 04:54:56](https://www.twitch.tv/videos/2954257006?t=04h54m56s)
 
 > Okay, functionality, guys. You need to keep the other guys in check. There's a big problem with the other guys. The game isn't really playable. Like, you need to start envisioning how is it like when I'm walking or driving as a player? Is the road too thin? Is the bridge too thin? A lot of things are too thin and too tight. Give it some space. Air it out. I I feel claustrophobic. There's so many trees, I can't see nothing. If you want to have the effect of the dark forest, build a canopy where where the fucking leaf line is higher the leaf lines is too low it's above my head make it higher or make it less trees it I I feel like I'm stuck I it makes me stressed out air it out man
-
-### 181 · [2954257006 · 05:01:51](https://www.twitch.tv/videos/2954257006?t=05h01m51s)
-
-> Can you guys give me some some clouds? I want some nice some nice clouds and some spots. Whatever, maybe maybe some bombs have some clouds. I don't know, make it fun.
-
-### 182 · [2954257006 · 05:03:52](https://www.twitch.tv/videos/2954257006?t=05h03m52s)
-
-> Um can you start working on different types of birds that will work in each forest? Let's say you're in the dark forest, there's some crows. Maybe you're in the savannah. You're gonna get some vultures. Maybe you're gonna be in the jungle. I don't know. Just make some cool birds. They're not gonna do much. They just add a layer of complexity to the depth of the game. Makes it feel more immersive. Snow owls for the fucking snow biome. Stuff like that.
 
 ### 183 · [2954257006 · 05:10:12](https://www.twitch.tv/videos/2954257006?t=05h10m12s)
 
@@ -146,21 +76,9 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > These are the monsters there were very highly scaled. The math looks decent. But the math on the one that are earlier wasn't as good. Um start the character at lower HP, like I said earlier. Sorry with this with these uh uh uh feedbacks, but maybe distribute to all other chats. We want to swarm the fuck out of it, a lot of agents, and we want um work on their own problems. Now I want some solutions in the next coming hours or minutes. Come on, get the work now. Send each chat its fixed list.
 
-### 187 · [2954257006 · 05:34:21](https://www.twitch.tv/videos/2954257006?t=05h34m21s)
-
-> Also, make sure that all the chats and everybody is always mass swarming everything . I wanna see some resumes of the other guys that are working by themselves. I I don't care. Like get everybody in the kitchen and start cooking. I'm tired of seeing these slow prompts. Like get in there. Like uh buddy. Like swarm it.
-
 ### 188 · [2954257006 · 05:35:08](https://www.twitch.tv/videos/2954257006?t=05h35m08s)
 
 > We need to need to also do rework the shops and all that. Like these are table shops. Also, the these are again jagged edges. I already gave his feedback. I told him. Stop with the jagged fucking edges, man.
-
-### 189 · [2954257006 · 06:02:00](https://www.twitch.tv/videos/2954257006?t=06h02m00s)
-
-> Can you can you do a test instance?
-
-### 190 · [2954257006 · 06:02:12](https://www.twitch.tv/videos/2954257006?t=06h02m12s)
-
-> A heckler in my chat just told me I should be running the tests in an under instance of the game. While uh people work on the stuff. Um is that possible? If so, should we open the more instances? If so, uh then do that.
 
 ### 215 · [2957890644 · 00:33:00](https://www.twitch.tv/videos/2957890644?t=00h33m00s)
 
@@ -186,9 +104,9 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Walkthrough alert. Um, we're gonna do another walkthrough of um of feedback, okay? Ready for this? So the whole premise, okay, is that the rats , right? They're guided by the walls, right? So the box itself should cover the entirety of the chess board square, right? Where if if you put them around, right? The rats can't go in between the crates, right? Because it's stuck. Like we want it. It has to be that the rats have no choice but to use that. And I really love what you did with the preview of arrows. Make that a little bit clearer. The preview of arrows where the rats are gonna go. I like that. Okay. Um make the guy at least twice as tall, right? So that it's gonna be easier to see the board from top down and be able to see the models and the rats. Um, yeah, let's make sure the guy's twice as tall as he is currently as well. Also, um , the towers will be able to be built on top of the crates. That's the whole point. The whole point is gonna be that on top of those walls, the towers will be gonna. It's a little bit like balloons, but you make your own map in the map. You know what I mean? We're gonna know that.
 
-### 247 · [2957890644 · 02:45:23](https://www.twitch.tv/videos/2957890644?t=02h45m23s)
+### 243 · [2957890644 · 02:31:08](https://www.twitch.tv/videos/2957890644?t=02h31m08s)
 
-> I want the guy to be able um to see through the boxes. So not see through, but make an outline for the mobs so that I can see through the boxes without seeing through them, that makes sense, right? Like I I I you know I mean. Uh also this and the model of the guy is ugly as shit. Okay. I want to be a guy at home. Like it's like what does he have a backpack? Why is he camping? He's not he's not a camper, he's a resident. So make it more scruffy, like I'm wearing a t-shirt, like like like I I'm at home, man.
+> Um make rates full size tile. I I I I already said that. I already said the CVAC has already been sent in.
 
 ### 269 · [2957890644 · 03:58:24](https://www.twitch.tv/videos/2957890644?t=03h58m24s)
 
@@ -226,45 +144,33 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > I'll give you feedback on what I think should happen in this game and what the problems with it. Okay. Um one, the models are shit. That's gotta be rehauled. Okay. Um the textures are shit. Um there should be like obstacles, not like too many, but let's say like a broken car over here, like you have to go the other way around. It shouldn't be just like a like an open only thing, you know what I mean? Um things should kind of be in spots where they would naturally be in. Like let's say a locker could have like uh a a shirt in, right? We need more variety of props because all the props are gonna do something different in the game, right? Uh maybe the garage is a little bit bigger, right? But there's stuff the stuff that's like hard to access. Uh maybe there's like a little jump puzzle they could do. Uh two jumps, not too crazy, right? For items at the top. Maybe there's always a special like special items on the rooftops of these rooms, okay? Um also the U at the bottom is still pretty bad. I I don't like the way it looks. It it's too obvious, it's too corporate. Like your hands are free. Like we we don't want that. Um it has to be more natural, like just four squares, right? Just four squares uh organized in a square, and when you pick something, it just fills it up with the icon. That's it. Like make it natural and cool.
 
-### 339 · [2957890644 · 07:57:28](https://www.twitch.tv/videos/2957890644?t=07h57m28s)
+### 324 · [2957890644 · 07:20:31](https://www.twitch.tv/videos/2957890644?t=07h20m31s)
 
-> Okay, you cooked heavy. Uh on the last round of changes. Now I have come up with what you need to give us the game of the year uh stage. Okay. One. We're gonna make the combat a little bit slower. You can't spam, you can't do all this, right? Um I want the physics to be more real. It the the the weapon is heavy. Um real life like collisions. Stamina, less stamina. You should be able to spam heavy attacks. Like every move has its own stamina usage, right? A big overhead, there's a lot of damage, but it's risky. Because if you if you uh do one of that and you go out of stamina, you can't block anymore, right? And then you get clapped . It's a little bit like Dark Souls Live Combat. Okay? Now then we're gonna make the stages just a little bit like Sled Aspire, okay? It's there's gonna be a path. A choice of path from the beginning. You don't already start at round one in a fight. You start uh at round one, and there's three choices, okay. I'll give you a reference. I'll give you a I'll give you a reference of what the member working with. Um like this. Like that .
-
-### 356 · [2957890644 · 08:45:37](https://www.twitch.tv/videos/2957890644?t=08h45m37s)
-
-> This is me. I will be the attacker in the game. Now I'm gonna do a motion and I want him to do it. When I'm in the game and I do shift key, I want him to roll. Okay? Like this. Ready? So I'm fighting and I go this.
-
-### 357 · [2957890644 · 08:46:44](https://www.twitch.tv/videos/2957890644?t=08h46m44s)
-
-> Listen. Okay, the last prompt focus only on the video I've sent you and the role. Okay, all effort on the role. Sub task, sub agent, swarm, only the role. Put into the game and launch a test. I want to see the role in the game. If it's good, if what you're about to do is good , we are going to change the world.
-
-### 362 · [2957890644 · 08:55:08](https://www.twitch.tv/videos/2957890644?t=08h55m08s)
-
-> The role is perfect. The way that you interpreted the actions and put them into the game was exactly what I wanted. I'm gonna go record a bunch of motions, and you're gonna replace and implement every action that I do into the game. Everything I'm going to do, you're going to put it into the game and make the character mimic or do what I do, like we're doing a mo cap studio shit. Swarm all of it when you're finished. Uh, no, no. Swarm all of it regardless.
+> Um also items should be behind openable lockers and openable drawers and uh the fridge. Like these should be openable . I think. Forget about this. No, don't do that. No openable things. I think it's too much. It's too much. You want to that's not that's not what the what the thing is. Uh items should be randomized, and also there should be a gun. Gun and ammo. Um gun ammo. Also, um, the items should be kind of highlighted, I think. Like, yeah, I don't know. Fuck. There should be a map. Map. Um the textures are very unin this game's uninspiring. The textures are shit. Uh yeah. Do all that and and come up uh then come up with a uh a deep power support and swarm all that.
 
 ### 366 · [2957890644 · 09:19:31](https://www.twitch.tv/videos/2957890644?t=09h19m31s)
 
 > I enjoyed the rework of the game that you did. I still need you to rescale some of the props that you put in, like the tools, like the whatever, like they have to be they have to make sense in their context in terms of size. Okay, also what I need you to do is I need you to have a a more severe type of sound in 11 uh lab thing for the print run to break in the bang bang bink. These is gotta be more aggressive, more scary. Okay. Um the the what animation is garbage. Um and animate the family. The family is just not moving. And whatever it's uh they're in his arms, they have to be at least wobbling like i they're stiff as a rock, man. Oh yeah, I keep working on the art, you're not wrong. The functionalities are still garbage.
 
+### 376 · [2957890644 · 09:40:16](https://www.twitch.tv/videos/2957890644?t=09h40m16s)
+
+> Um can you run the test in a fully uh working project? No, forget what I just said. Can you run a t a full test that has a whole game in it? So I could go to the shop and buy the uh whirlwind thing so that I could see if the whirlwind works. If so, uh did you need any suggestions on what I should do uh action wise for it to be animated into the game. Like something that are miss ing that were not uh the uh in also um give me a debug panel in the game that has all the things like um acquire s acquire ability or uh spawn enemy and also the enemy should not be idle he he should also try to be um hostile and swan is the audio lettering bad yeah, me it is bad.
+
 ### 379 · [2957890644 · 10:08:26](https://www.twitch.tv/videos/2957890644?t=10h08m26s)
 
 > Okay, I will narrate some of the changes that uh need to happen in the game. Okay. Um the sound of the banging is a slightly too loud. We're talking about 15%. It's all good though. Um, it happens too often where I think it kind of loses its flair and it kind of becomes annoying after a while. If a player resets like 10 times, he's gonna be so tired of it, he's gonna hear this banging in his sle ep. That's bad. Okay. Um should only have to happen a few times. Also, um, the items are still not being picked up in his hand. Looks stupid. The music could be improved with some better rhythm and more suspense and uh better increase in timing by the end, or uh uh best better crescendo in tempo.
-
-### 380 · [2957890644 · 10:09:15](https://www.twitch.tv/videos/2957890644?t=10h09m15s)
-
-> Okay, um the monster, instead of always banging, should also growl like grrrrr. He he he should growl, uh he should uh uh howl, even um, all of this. Okay. Um the items should make a noise when picked up that's a little bit better. And placed also a noise. Okay. Um also the fonts are a little bit too corporate. Every font in the game, from in the terrain in the whatever, get a new font. Make something interesting. Okay. The UI is too corporate. Make it more kind of fan made. Make it like kind of like you actually know how to uh how to make art. Make the font and the UI look like somebody worked on it, not AI. Okay. Um in the cinematic, the golem is awful.
 
 ### 388 · [2957890644 · 10:31:34](https://www.twitch.tv/videos/2957890644?t=10h31m34s)
 
 > Um it seems like the character looks a little bit stuck, like he's a little bit uh almost shy compared to the movements that I was doing. Um he seems a little bit stiff. Can you um try improving that? And if not, uh we could revert to old position uh and swarm the fudge out of it .
 
-### 397 · [2957890644 · 11:19:57](https://www.twitch.tv/videos/2957890644?t=11h19m57s)
-
-> Okay, um I'm about to yap for a while. You need to listen. I'm gonna send you a bunch of stuff to do. You have to do all of it and swarm every single component. Okay, so we're gonna do. I need a at least some of background cutscene for everything. When people go to go to bed, right? Um I wanna see an animation of cinematic where the sun goes to bed, right? And then there's like a a time lapse quick time where time goes by and then the sun rolls back around, right? Like the sun rolls back around until he the sun rises and then it's then it's the daytime. You know what I mean? Uh and vice versa. Also , whenever uh they eat, right, they should have some form of uh audio around eating, right? Everybody gets to eat food and drink and all that um as it's fading in to the um writing parts, right? Also, should be an option for narration where it can read the prompts uh automatically.
-
 ### 407 · [2959784436 · 01:36:21](https://www.twitch.tv/videos/2959784436?t=01h36m21s)
 
 > Okay, the model needs to be reworked for the monster at the opening sequence. Um the font in the garage are pretty uh pretty lame. Fix those. Um the items are pretty pretty small on the shelves. Make them more out there, right? There should not be a limit on how many items you can put in the trunk of the car. Okay. Um the music should be the tense music in the garage while getting the items. It's it's a fast music, right? Because you're stressed out, you're scared. You have to go quickly. Um high pace. And then have it so that it speeds up at 30 second mark and then gets way more intense at the 45 second mark. Um or sorry, uh at 30 and 15 left, right? Um, the shadows of a too dark.
+
+### 409 · [2959784436 · 01:38:38](https://www.twitch.tv/videos/2959784436?t=01h38m38s)
+
+> Um also the items in the back should be more visual uh more visible. I think it'd be cool if it was kind of like there was a box in the in the back trunk that all the items are in, and you can kind of see them moving around when the car wobbles and whatnot. Okay. The animation for drinking and feeding is garbage. The hand is like backwards, he's getting the items in a in a reversed weight. It looks super janky. Also, redo the redo the modeling of the hand in Blender. It looks like shit. Um the animation, the cutscene for when the car pulls over is way too fast, way too quick. Also, uh, there should be a screen that shows who you are going to bring outside at every stop.
 
 ### 410 · [2959784436 · 01:39:29](https://www.twitch.tv/videos/2959784436?t=01h39m29s)
 
@@ -282,17 +188,25 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 
 > Uh the UI is still bad. Uh the hands are still shit. So fix the hands. Uh the UI when feeding, we should still see the four characters in the back. The UI for the feeding should be in the middle bottom. Where you can still see the four characters and their faces. Because remember, their faces will reflect what they're currently going through. Oh, there's too much text. Remove some needless text on the UI. It's so maxed out. It looks like I'm reading a fucking presentation for Microsoft.
 
+### 424 · [2959784436 · 02:11:09](https://www.twitch.tv/videos/2959784436?t=02h11m09s)
+
+> Also, the characters have wrists. Charac ters have a arm and a wrist and fingers and a hand all these components matter all those components need to be fluid but now they're doing this thing again where they're they're drinking weird and and the animations are shit uh do all that
+
 ### 431 · [2959784436 · 02:36:29](https://www.twitch.tv/videos/2959784436?t=02h36m29s)
 
 > Um okay, I will give you a walkthrough of what the problems are with the game, and you can take some notes and fix that shit. Okay. Um one. The arms. No, never mind. I think that the models are being are being fixed right now, so don't worry about that. Okay. But yeah, the arms are just combobulated. The wrists are very weird. Um everything feels weird about the uh the movement. But some of it is good. I wanna I wanna have a debug panel, okay? That that has um a slider for the camera. Okay. Uh for the camera. I wanna try having a camera that's like a bit less less to the side back right, a little bit more behind him, still to the side a little bit though, right? But give me a slider so that I can slide into closer to first person. Debug panel. Also, um I wanna add aiming to the game. Aiming. So I think that what we want. We wanna have a way to see um no no the aiming style should be whether the players aiming uh more forward or more closer to the net more to the side or not to the side um just overall a a overall aiming right um we want the smashes to uh are be even more drastic in in speedball um let's go ahead and kind of simplify the game remove the crowd remove the barrier around the players let's just focus on the center field the table the players the ground. Let' just simplify it while we work on the game's functionalities. And let's give it a ball color. The ball has a a white trail when going normal speed. When going slow, I mean blue trail when going uh fast speed. Um purple for a smash and then like yellow for a super smash with a uh a a different kind of like a ball aura around it. Swarm all of that. Swarm all of that.
 
-### 435 · [2959784436 · 03:04:33](https://www.twitch.tv/videos/2959784436?t=03h04m33s)
+### 450 · [2959784436 · 04:28:27](https://www.twitch.tv/videos/2959784436?t=04h28m27s)
 
-> Buddy, buddy, I I I'm not a pro. Like this is like some some scuffed shit. I'm using like stickers. Like just give me um simplified thing
+> Um whenever the player did the prompt around sleeping, right? Um it should open up at the day event. Because you know whenever you sleep with nobody with the people on guard, there's a cinematic for the night to go to daytime, right? But whenever you do the other prompt, which is um nobody on guard, the negative thing happens, right? But then whenever it's back to the player, it's still nighttime. That's not that's not true. It should be daytime when it's time for food. Food only happens during daytime.
 
-### 446 · [2959784436 · 04:16:24](https://www.twitch.tv/videos/2959784436?t=04h16m24s)
+### 470 · [2959784436 · 06:38:49](https://www.twitch.tv/videos/2959784436?t=06h38m49s)
 
-> A few things are missing. Here's what we're gonna do. We need to make it so that the ball is only hittable from the correct distance. Make the requirements to hit the ball a little bit tighter . Such as if I want to hit the ball on my right, I have to be at least to a certain distance where it makes sense that my hand can reach that ball. If the hit is on my left and I'm right handed, I must use a backhand in order to hit the ball, or move my body to the left and then hit with with my right hand. If that makes sense. Also, make it so if you're doing a curved ball and you're aiming at the far right of the map, right? The ball can go outside of the map because uh there needs to be there needs to be a a punishment for going for a cheese shot if you're gonna go for a big spinner shot to the side there needs to be a risk where it's possible that you miss because of that. Also, there should be a timing for the player to hit the ball, right? The ball should change color for when it is gonna be a perfect hit or a great hit. We're gonna remove the color later, but let's just put it right now just to just to get a visual of it. Okay . A perfect hit goes faster. A good a great hit goes fast. A good hit goes normal. Anything under that, the ball will go slower. It will be easier to hit. And it can give the opponent an easier way to get a smash. Also, every hit from uh good to great should build a meter. When the meter is full, the player can do a special.
+> Uh you need to optimize uh the game and uh make it less precise to hit the ball. Uh the game's awful.
+
+### 471 · [2959784436 · 06:39:12](https://www.twitch.tv/videos/2959784436?t=06h39m12s)
+
+> Let's try first person. Try first person instead. Maybe it'll be easier to see. And make the movement more fluid. Where it's less like left foot, right foot, and more like I'm going there, I'm going there. And I mean more A to B, less like incremental. Gameplay may be a little bit slower. Slower ball. I think that uh I prefer the other the old version. Let's just try with this hyper um swarm this and um do all that.
 
 ### 476 · [2959784436 · 07:36:22](https://www.twitch.tv/videos/2959784436?t=07h36m22s)
 
@@ -313,14 +227,6 @@ Unedited speech recognition. Times are approximate. Some excerpts join selected 
 ### 503 · [2959784436 · 10:28:53](https://www.twitch.tv/videos/2959784436?t=10h28m53s)
 
 > Also, um the flickering is good, but make it faster. Make it faster by and give me a debug panel for it so I can I can tweak it out and give you the the the the the amount that I want. Okay, and also um make an audio flicker of a flickering neon light flickering and the characters too tall by about three inches. Give me a slider for that too, fuck it. Also, give me an option for tot al rooms darkness. I want to have a debug setting where I can turn off the lights in all the rooms at the same time just to see what it looks like and see what kind of potential I got there. And swarm everything.
-
-### 506 · [2959784436 · 10:47:12](https://www.twitch.tv/videos/2959784436?t=10h47m12s)
-
-> Also, the shoes shit is goddamn awful. Like, go to fucking rumbling drum eleven labs and get me better shoes and better surfaces for the goddamn carpet in the rug. I need rug, and I need better shoes on hard surfaces. And s and swab it.
-
-### 511 · [2959784436 · 11:06:46](https://www.twitch.tv/videos/2959784436?t=11h06m46s)
-
-> I want you to look at the hand and tell me what the fuck the problem is. Look at the hand. Buddy, there there are a million hands on the internet you can look at and have a reference with. The thumb is fucked. None of the nails are working, and a gun looks like it's made out of plastic. Go on the internet and look at a hyper realistic photo-realistic Glock model. Glock 19, prefer preferably, but a glock and a hand and a aiming down onto the iron sight of that gun with the hand. And I want you to model that perfectly. I want you to self-audit yourself. I want you to gauntlet loop the process in Blender and to self-audit until you can find the difference between what you made and the reference, which is real life, and swarm everything
 
 ### 513 · [2959784436 · 11:09:16](https://www.twitch.tv/videos/2959784436?t=11h09m16s)
 
