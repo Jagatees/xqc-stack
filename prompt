@@ -12,10 +12,55 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("skill", nargs="?", help="Skill name, with or without xqc-")
 parser.add_argument("number", nargs="?", type=int, help="1-based excerpt number")
 parser.add_argument("--list", action="store_true", help="Show source locations and excerpt numbers")
+parser.add_argument("--all", action="store_true", help="Read the entire library or one skill’s collection")
+parser.add_argument("--id", type=int, help="Print the full excerpt by global ID")
+parser.add_argument("--search", metavar="TEXT", help="Find a phrase in the full library")
 args = parser.parse_args()
 name = re.sub("^xqc-", "", args.skill or "")
 if args.skill and name not in sources:
     parser.error("Choose from " + ", ".join(sorted(sources)))
+if args.all or args.id is not None or args.search is not None:
+    if args.number is not None:
+        parser.error("Use --id for library excerpts and a positional number for highlights")
+    library = json.loads((root / "docs/library.json").read_text())
+    if [row["id"] for row in library] != list(range(1, 516)):
+        parser.error("Expected library IDs 001 through 515")
+    entries = {}
+    for skill in sources:
+        path = root / "skills" / ("xqc-" + skill) / "references/prompts.md"
+        blocks = path.read_text().split("\n### ")[1:]
+        records = [row for row in library if row["skill"] == skill]
+        if not records or len(records) != len(blocks):
+            parser.error(f"Library count mismatch for {skill}")
+        for row, block in zip(records, blocks):
+            number, vod = row["id"], row["vod"]
+            hours, rest = divmod(row["seconds"], 3600)
+            minutes, seconds = divmod(rest, 60)
+            url = f"https://www.twitch.tv/videos/{vod}?t={hours:02}h{minutes:02}m{seconds:02}s"
+            header, _, quote = block.rstrip("\n").partition("\n\n> ")
+            expected = f"{number:03} · [{vod} · {hours:02}:{minutes:02}:{seconds:02}]({url})"
+            if header != expected or hashlib.sha256(quote.encode()).hexdigest() != row["sha256"]:
+                parser.error(f"Check the original source for excerpt {number}")
+            entries[number] = (skill, url, quote)
+    if len(entries) != len(library):
+        parser.error("Library contains an unknown skill")
+    found = False
+    for number, (skill, url, quote) in sorted(entries.items()):
+        if name and name != skill or args.id is not None and args.id != number:
+            continue
+        if args.search is not None and args.search.casefold() not in quote.casefold():
+            continue
+        found = True
+        if args.list:
+            print(f"{number:03} {skill} {url} {quote[:55]}")
+        elif args.id is not None:
+            print(quote)
+        else:
+            print(f"[{number:03}] xqc-{skill} · {url}\n{quote}\n")
+    if not found:
+        parser.error("No matching library excerpts")
+    raise SystemExit(0)
+
 if not name and not args.list:
     parser.print_help()
     raise SystemExit(0)

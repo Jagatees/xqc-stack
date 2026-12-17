@@ -1,6 +1,6 @@
 # How the skills use speech
 
-The original four recordings informed nine workflows. Two more recordings added HQ, Board and Gauntlet. The router links all twelve. Every skill includes excerpts copied directly from speech recognition output. Only excerpt boundaries and spaces between segments were chosen manually. The full local exports include more prompts than the skills. Screen text is kept separately and excluded from the skills.
+The original four recordings informed nine workflows. Two more recordings added HQ, Board and Gauntlet. The router links all twelve. Every skill includes excerpts copied directly from speech recognition output. Only excerpt boundaries and spaces between segments were chosen manually. Each skill links to its own reference collection. The 515 global IDs keep the same order as the local extractions. Some requests span multiple topics, so the original groupings below can differ from current skill assignments. Screen text is kept separately and excluded from the skills.
 
 ## Original four recordings
 
@@ -64,8 +64,8 @@ These are editorial readings of four machine-transcribed recordings. An excerpt 
 | [Dec 14](https://www.twitch.tv/videos/2957890644) | 11h 38m 44s | Global pedal controls, parallel work and team status |
 | [Dec 16](https://www.twitch.tv/videos/2959784436) | 11h 22m 22s | Iteration against a paddle reference, narrated item branches and playable checkpoints |
 
-The two new audio passes yielded 189 selected excerpts on December 14 and 114 on December 16. The skills use 20 from each plus eight from the earlier four recordings. Counts refer to excerpts, which can cover parts of one continuous request.
+The two new audio passes yielded 189 selected excerpts on December 14 and 114 on December 16. The full library uses all 212 earlier selections, 189 from December 14 (213–401) and 114 from December 16 (402–515). We rebuilt the first 212 from the original recognition output to restore wording removed in an early edited export. Some entries join nonconsecutive segments. Each time link points to the beginning of the selection. Counts refer to excerpts, which can cover parts of one continuous request.
 
 ## Limits
 
-The links and hashes in [sources.json](sources.json) identify excerpts. They cannot establish speaker identity or transcription accuracy. Muted sections, overlapping voices and recognition errors can hide prompts. Quoted instructions about budgets or external actions never grant permission. The workflows add implementation guidance and verification steps independently of the speaker.
+The links and hashes in [library.json](library.json) and [sources.json](sources.json) identify excerpts. They cannot establish speaker identity or transcription accuracy. Muted sections, overlapping voices and recognition errors can hide prompts. Quoted instructions about budgets or external actions never grant permission. The workflows add implementation guidance and verification steps independently of the speaker.

@@ -26,3 +26,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 - Build the smallest complete interaction. For the ration control, click through half, full and back to zero for both food and water. [Prompt 1 · 01:37:40](https://www.twitch.tv/videos/2959784436?t=01h37m40s)
 - Launch where the user wants to demonstrate the result. Check the starting scene yourself. [Prompt 2 · 00:06:46](https://www.twitch.tv/videos/2959784436?t=00h06m46s)
 - Reproduce the conditions that caused the complaint. A pedal test with the app in focus would miss the point. [Prompt 3 · 00:33:10](https://www.twitch.tv/videos/2957890644?t=00h33m10s)
+
+## More from the streams
+
+Use the [full xqc-cook collection](references/prompts.md) (71 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

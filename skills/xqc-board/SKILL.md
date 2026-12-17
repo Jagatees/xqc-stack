@@ -21,3 +21,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 - When the speaker names an item, make it a node. Branch each following concept from that item and attach the original words. Keep corrections beside the branch they change. [Prompt 1 · 04:35:28](https://www.twitch.tv/videos/2959784436?t=04h35m28s)
 - Show the board so the user can point at what comes next. Use a nested outline if no visual board is available. [Prompt 2 · 06:41:57](https://www.twitch.tv/videos/2957890644?t=06h41m57s)
+
+## More from the streams
+
+Use the [full xqc-board collection](references/prompts.md) (11 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

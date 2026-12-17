@@ -34,3 +34,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 - Use a single project view for related chats. Keep unrelated projects out. [Prompt 1 · 02:31:35](https://www.twitch.tv/videos/2959784436?t=02h31m35s)
 - Show what each team is working on, its latest visible result and where work has stalled. Mark work you cannot see as unknown. [Prompt 5 · 02:12:25](https://www.twitch.tv/videos/2957890644?t=02h12m25s)
 - Report how many workers are actually active. Keep the overview current when the user wants ongoing updates. [Prompt 2 · 08:23:17](https://www.twitch.tv/videos/2957890644?t=08h23m17s)
+
+## More from the streams
+
+Use the [full xqc-hq collection](references/prompts.md) (16 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

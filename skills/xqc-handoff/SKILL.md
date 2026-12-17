@@ -25,3 +25,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 - Identify who takes over, what the previous coordinator was doing and which tasks still need owners. Confirm what you can see before claiming the transfer worked. [Prompt 2 · 06:18:36](https://www.twitch.tv/videos/2956082200?t=06h18m36s)
 - Carry the final correction into the handoff. In this example the user wants to see the integrated build and handles publication personally. [Prompt 3 · 02:49:39](https://www.twitch.tv/videos/2957890644?t=02h49m39s)
+
+## More from the streams
+
+Use the [full xqc-handoff collection](references/prompts.md) (23 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

@@ -30,3 +30,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 - Capture the whole idea, then identify the first thing the user wants to see. For the ping pong game that was the room and table. [Prompt 1 · 01:49:01](https://www.twitch.tv/videos/2959784436?t=01h49m01s)
 - Keep concrete details that define the look. A grid of straight streets would miss the request for curves and alleyways. [Prompt 3 · 04:21:26](https://www.twitch.tv/videos/2953199074?t=04h21m26s)
 - Turn each control into a test with the app in the background. Check the press, release, send and cancel actions separately. [Prompt 4 · 01:11:43](https://www.twitch.tv/videos/2957890644?t=01h11m43s)
+
+## More from the streams
+
+Use the [full xqc-brief collection](references/prompts.md) (46 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

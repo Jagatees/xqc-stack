@@ -29,3 +29,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 - Name the feature to match and compare each attempt to the reference from the same angle. [Prompt 1 · 02:01:09](https://www.twitch.tv/videos/2959784436?t=02h01m09s)
 - When asked for several versions, keep them separately visible. Compare the differences the user cares about. Stop at the requested limit or when another pass stops improving the result. [Prompt 3 · 10:59:27](https://www.twitch.tv/videos/2957890644?t=10h59m27s)
+
+## More from the streams
+
+Use the [full xqc-gauntlet collection](references/prompts.md) (19 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

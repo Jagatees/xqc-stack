@@ -29,3 +29,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 - Give the user the requested number of playable options. Keep the same round and scenario across them. [Prompt 4 · 06:05:01](https://www.twitch.tv/videos/2957890644?t=06h05m01s)
 - Keep version numbers stable. Preserve the chosen main and occasional variant, and change only the take the user singled out. [Prompt 3 · 10:17:57](https://www.twitch.tv/videos/2957890644?t=10h17m57s)
+
+## More from the streams
+
+Use the [full xqc-lineup collection](references/prompts.md) (34 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

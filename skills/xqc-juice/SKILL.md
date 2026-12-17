@@ -30,3 +30,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 - Keep the exact sound words. Compare two takes of the same hit and listen for what the user wants more or less of. [Prompt 1 · 02:25:44](https://www.twitch.tv/videos/2959784436?t=02h25m44s)
 - Map each visual cue to a game state. Apply the spoken correction about speed, then check normal, fast, smash and super smash in play. [Prompt 2 · 02:38:31](https://www.twitch.tv/videos/2959784436?t=02h38m31s)
 - Try the sound with its action. The gulp, falling pellets and moving water should be easy to tell apart. [Prompt 3 · 06:28:01](https://www.twitch.tv/videos/2957890644?t=06h28m01s)
+
+## More from the streams
+
+Use the [full xqc-juice collection](references/prompts.md) (49 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

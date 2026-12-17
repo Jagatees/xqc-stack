@@ -38,6 +38,7 @@ class StackTests(unittest.TestCase):
             self.assertEqual({(router / p).resolve() for p in links},
                              {v / "SKILL.md" for k, v in SKILLS.items() if k != "xqc-stack"})
             for name in SKILLS:
+                self.assertTrue((dest / name / "references/prompts.md").is_file())
                 self.assertIn(f"\nname: {name}\n", (dest / name / "SKILL.md").read_text())
         self.setup_command("--uninstall", host="claude")
         self.assertTrue((self.home / "codex/skills/xqc-stack").is_dir())
@@ -78,6 +79,33 @@ class StackTests(unittest.TestCase):
             bad = subprocess.run([ROOT / "prompt", "hq", number], capture_output=True)
             self.assertNotEqual(bad.returncode, 0)
             self.assertFalse(bad.stdout)
+
+    def test_full_library(self):
+        output = subprocess.check_output([ROOT / "prompt", "--all", "--list"], text=True)
+        entries = [line.split() for line in output.splitlines()]
+        self.assertEqual([int(row[0]) for row in entries], list(range(1, 516)))
+        self.assertEqual({"xqc-" + row[1] for row in entries}, set(SKILLS))
+        self.assertEqual(len({row[2] for row in entries}), 515)
+        excerpt = subprocess.check_output([ROOT / "prompt", "--id", "230"], text=True)
+        self.assertIn("when I say when I say", excerpt)
+        matches = subprocess.check_output(
+            [ROOT / "prompt", "swarm", "--search", "ZERG", "--list"], text=True)
+        self.assertIn("230 swarm ", matches)
+        self.assertTrue(all(line.split()[1] == "swarm" for line in matches.splitlines()))
+        for name, folder in SKILLS.items():
+            self.assertIn("](references/prompts.md)", (folder / "SKILL.md").read_text())
+
+    def test_library_tampering(self):
+        import shutil
+        for part in ["docs", "skills"]:
+            shutil.copytree(ROOT / part, self.home / part)
+        shutil.copy2(ROOT / "prompt", self.home)
+        path = self.home / "skills/xqc-swarm/references/prompts.md"
+        path.write_text(path.read_text().replace("when I say when I say", "when I say"))
+        result = subprocess.run([self.home / "prompt", "--all"], capture_output=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse(result.stdout)
+        self.assertIn(b"excerpt 230", result.stderr)
 
     def test_lesson_sources(self):
         for name in SKILLS:

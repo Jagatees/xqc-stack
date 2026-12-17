@@ -34,3 +34,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 - Gather the latest usable work from each department into one running build. Tell the user which parts made it in and which are still pending. [Prompt 1 · 06:34:30](https://www.twitch.tv/videos/2955176565?t=06h34m30s)
 - When the user wants progress along the way, show an actual preview even if the whole project is unfinished. [Prompt 4 · 04:47:07](https://www.twitch.tv/videos/2957890644?t=04h47m07s)
 - For a play request, open the build when available and give the user a place to start. [Prompt 5 · 09:53:46](https://www.twitch.tv/videos/2959784436?t=09h53m46s)
+
+## More from the streams
+
+Use the [full xqc-checkpoint collection](references/prompts.md) (67 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

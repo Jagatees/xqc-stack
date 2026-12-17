@@ -30,3 +30,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 - Capture issues in walkthrough order. Record the moment each one appears and replay that moment after the fix. [Prompt 1 · 02:36:29](https://www.twitch.tv/videos/2959784436?t=02h36m29s)
 - Keep the reason behind a change. In the feeding screen, the test is whether all four faces remain visible while the player chooses food. [Prompt 2 · 02:10:27](https://www.twitch.tv/videos/2959784436?t=02h10m27s)
 - When the user wants to tune the game directly, expose the controls they named and let them try the changes in play. [Prompt 3 · 05:49:49](https://www.twitch.tv/videos/2957890644?t=05h49m49s)
+
+## More from the streams
+
+Use the [full xqc-playtest collection](references/prompts.md) (83 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

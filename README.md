@@ -1,24 +1,47 @@
 # xqc-stack
 
-A fan project for making things the way xQc prompts on stream. The 13 skills for Codex and Claude Code include 48 spoken excerpts from six Twitch recordings.
+A fan project for making things the way xQc prompts on stream. The 13 skills for Codex and Claude Code use 515 spoken excerpts from six Twitch recordings.
 
 Each skill opens with unedited machine transcripts. Our short notes link back to the exact prompts behind them. The stack borrows its layout from pstack and gstack. The examples and lessons come from the streams.
 
 ## Read the original prompts
 
+All 515 excerpts are available inside the 13 skills. Each has one primary skill and a global ID. The 48 highlights at the top of the skill files are shorter selections from this collection. If a prompt covers several tasks, search across skills.
+
 Run these from the checkout with Python 3. No installation needed.
 
 ```sh
-./prompt --list
-./prompt swarm 3
-./prompt gauntlet
+./prompt --all --list             # Browse IDs 001–515
+./prompt --id 230                 # Print only the original excerpt
+./prompt swarm --all              # Read the full swarm collection
+./prompt --search "zerg" --list   # Find a phrase across skills
+./prompt --list                   # Browse the 48 highlights
+./prompt swarm 3                  # Third swarm highlight
 ```
 
-The first command lists timestamps and short previews. The second prints one excerpt. The third prints all excerpts for that skill. For example, `./prompt gauntlet 1` prints
+For example, `./prompt gauntlet 1` prints
 
 > Okay, in another chat, um, I want you to work on a uh the tennis uh paddles themselves. One red, one blue. Gauntlet loop uh until as close to reference model as possible in blender.
 
-We keep repetitions, profanity, false starts and recognition errors. Timestamps are approximate. Use the audio to check uncertain words. The [source manifest](docs/sources.json) records each excerpt’s timestamp and SHA-256 digest so the command can detect accidental edits.
+We keep repetitions, profanity, false starts and recognition errors. Timestamps are approximate. Use the audio to check uncertain words. The [library index](docs/library.json) and [highlight index](docs/sources.json) record each excerpt’s timestamp and SHA-256 digest so the command can detect accidental edits.
+
+## Browse all 515 excerpts
+
+| Skill | Excerpts |
+| --- | ---: |
+| [xqc-balance](skills/xqc-balance/references/prompts.md) | 19 |
+| [xqc-board](skills/xqc-board/references/prompts.md) | 11 |
+| [xqc-brief](skills/xqc-brief/references/prompts.md) | 46 |
+| [xqc-checkpoint](skills/xqc-checkpoint/references/prompts.md) | 67 |
+| [xqc-cook](skills/xqc-cook/references/prompts.md) | 71 |
+| [xqc-gauntlet](skills/xqc-gauntlet/references/prompts.md) | 19 |
+| [xqc-handoff](skills/xqc-handoff/references/prompts.md) | 23 |
+| [xqc-hq](skills/xqc-hq/references/prompts.md) | 16 |
+| [xqc-juice](skills/xqc-juice/references/prompts.md) | 49 |
+| [xqc-lineup](skills/xqc-lineup/references/prompts.md) | 34 |
+| [xqc-playtest](skills/xqc-playtest/references/prompts.md) | 83 |
+| [xqc-stack](skills/xqc-stack/references/prompts.md) | 7 |
+| [xqc-swarm](skills/xqc-swarm/references/prompts.md) | 70 |
 
 ## Install from this checkout
 

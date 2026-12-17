@@ -34,3 +34,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 - Split independent work across available workers. If working alone, say so and handle the tasks in sequence. [Prompt 1 · 05:19:22](https://www.twitch.tv/videos/2955176565?t=05h19m22s)
 - Treat zerging as a request to increase effort. Keep within the current task’s worker and cost limits. [Prompt 4 · 01:59:10](https://www.twitch.tv/videos/2957890644?t=01h59m10s)
 - When the user cuts the team in half, reduce concurrent work, keep finished results and report the actual count. [Prompt 3 · 09:36:47](https://www.twitch.tv/videos/2957890644?t=09h36m47s)
+
+## More from the streams
+
+Use the [full xqc-swarm collection](references/prompts.md) (70 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.

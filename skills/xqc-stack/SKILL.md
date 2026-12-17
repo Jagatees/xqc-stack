@@ -47,3 +47,8 @@ Read the matching sibling SKILL.md relative to this skill. For a mixed request, 
 | Transfer ownership without losing work. | [Handoff](../xqc-handoff/SKILL.md) |
 
 Use the live request to decide scope, permissions and budget. Keep examples intact when quoting. Never claim a worker ran or a test passed without evidence.
+
+## More from the streams
+
+Use the [full xqc-stack collection](references/prompts.md) (7 excerpts) when applying this skill. Search by the user’s action or subject and read the matching examples before choosing an approach. Keep any quoted wording intact and cite the excerpt ID. Follow the current request if it differs from an example.
+For requests spanning skills, search the relevant sibling collections. Each excerpt has one primary home. The 48 examples in the skill introductions are selections from the 515.
