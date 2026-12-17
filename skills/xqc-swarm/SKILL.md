@@ -29,17 +29,8 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > Also, you need to mega swarm this. If you need to work with 20 sub agents, if you need to work with Elpus, with Claude, I don't care who you have to work with. Whatever you're gonna do, make it work. Swarm it. Uh um Zerg it mass distribute it. It it has to just work.
 
-## How to use these prompts
+## How to use it · our notes from the VODs
 
-If the user asks who is doing what, account for existing workers before dispatching more. Give the actual active count and the bottleneck. Use the HQ workflow for cross-team coordination.
-
-
-Own the integration. First find the shared state, the files that define it and the runnable test. A single contested file usually needs one editor.
-
-## Dispatch
-
-- Split by independent outputs. Reserve shared contracts and the final merge for one owner. State what each worker can change and what must stay stable.
-- Use actual host delegation only when available and allowed. Respect explicit worker counts and provider choices. If unavailable, execute the same work in sequence and say so. Avoid nested fan-out.
-- Give each worker the goal, current assumptions, exclusive write scope, example input and expected output, and the check to return. Ask for the changed paths, evidence and unresolved dependency.
-- Start with the independent critical work. If resource pressure rises or a user lowers the limit, stop expanding, reduce concurrency and preserve completed outputs. Avoid duplicate editors, servers or paid jobs.
-- Resolve incompatible assumptions before joining changes. Test one real flow that crosses the boundary. Report what actually ran.
+- Split independent work across available workers. If working alone, say so and handle the tasks in sequence. [Prompt 1 · 05:19:22](https://www.twitch.tv/videos/2955176565?t=05h19m22s)
+- Treat zerging as a request to increase effort. Keep within the current task’s worker and cost limits. [Prompt 4 · 01:59:10](https://www.twitch.tv/videos/2957890644?t=01h59m10s)
+- When the user cuts the team in half, reduce concurrent work, keep finished results and report the actual count. [Prompt 3 · 09:36:47](https://www.twitch.tv/videos/2957890644?t=09h36m47s)

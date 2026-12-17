@@ -1,6 +1,8 @@
 # xqc-stack
 
-13 local skills with 48 spoken excerpts for Codex and Claude Code built around xQc’s spoken AI prompts from six Twitch recordings. Each skill starts with unedited speech recognition excerpts and links to the recording. The workflow instructions below the quotes are our own.
+A fan project for making things the way xQc prompts on stream. The 13 skills for Codex and Claude Code include 48 spoken excerpts from six Twitch recordings.
+
+Each skill opens with unedited machine transcripts. Our short notes link back to the exact prompts behind them. The stack borrows its layout from pstack and gstack. The examples and lessons come from the streams.
 
 ## Read the original prompts
 

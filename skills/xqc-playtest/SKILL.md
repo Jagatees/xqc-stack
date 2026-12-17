@@ -25,14 +25,8 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > Bring me down when I'm gonna open the microphone and I'm going to do a walkthrough and I'm going to narrate the problems as I see and you're going to distribute the problems and the tasks to the other agents you're gonna swarm the absolute fuck ton of it and you're gonna come back with some solutions and you're gonna fix the problems
 
-## How to use these prompts
+## How to use it · our notes from the VODs
 
-Preserve the order of a live critique. A retraction such as “never mind” takes that issue off the immediate fix list. Keep the rest, including why a seemingly cosmetic change matters.
-
-
-Use the speaker's route as a test script. Anchor each comment to the last known location, input, camera or account state. Keep the speaker's observation separate from your explanation.
-
-1. For each issue, capture the trigger, observed result and expected behavior. Carry forward praise as a constraint. “I like the dark forest” matters even when the user cannot see the path.
-2. Replay the route with the same starting conditions. Check whether the problem exists in a clean session, a repeated visit or both. Mark anything you cannot reproduce.
-3. If fixes are requested, address blockers before polish. Group reports by shared cause. Assign independent fixes only where allowed and keep one owner for the final replay.
-4. Repeat the exact route, then try one nearby edge case. Report the first failing step if the route still breaks. For a review request, return findings without editing.
+- Capture issues in walkthrough order. Record the moment each one appears and replay that moment after the fix. [Prompt 1 · 02:36:29](https://www.twitch.tv/videos/2959784436?t=02h36m29s)
+- Keep the reason behind a change. In the feeding screen, the test is whether all four faces remain visible while the player chooses food. [Prompt 2 · 02:10:27](https://www.twitch.tv/videos/2959784436?t=02h10m27s)
+- When the user wants to tune the game directly, expose the controls they named and let them try the changes in play. [Prompt 3 · 05:49:49](https://www.twitch.tv/videos/2957890644?t=05h49m49s)

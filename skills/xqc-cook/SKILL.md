@@ -21,15 +21,8 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > Um the pedal, I don't I don't even want to bring the window forward. I want the pedal to record um what I say, and when I release it, you know what the task is. It's not working. Like just fix it. Like, I don't want to bring the window the window in it has to be done by itself. Like, gosh darn it.
 
-## How to use these prompts
+## How to use it · our notes from the VODs
 
-For a cycling control, test each click including the wrap to zero. A preview must open where the user asked to start, with the required state already loaded.
-
-
-Find the quickest route from an input to a visible consequence. Inspect the actual entry point and run the baseline if possible.
-
-- Write down one attempt in verbs. Choose one representative item, route or user. Keep the real state transition and make temporary assets easy to swap.
-- Implement the path end to end. If the user only asked for terrain, the path might simply be walking between landmarks. Respect that boundary.
-- Give the user one obvious next action. Let context decide what a shared button does. Keep a touch or keyboard route when that input is supported.
-- Try a successful run, a blocked attempt and a second run. Check for duplicated rewards, stale state and traps that require a restart.
-- Show exactly where to start, what to press and what changes. Identify any mock behavior or untested platform.
+- Build the smallest complete interaction. For the ration control, click through half, full and back to zero for both food and water. [Prompt 1 · 01:37:40](https://www.twitch.tv/videos/2959784436?t=01h37m40s)
+- Launch where the user wants to demonstrate the result. Check the starting scene yourself. [Prompt 2 · 00:06:46](https://www.twitch.tv/videos/2959784436?t=00h06m46s)
+- Reproduce the conditions that caused the complaint. A pedal test with the app in focus would miss the point. [Prompt 3 · 00:33:10](https://www.twitch.tv/videos/2957890644?t=00h33m10s)

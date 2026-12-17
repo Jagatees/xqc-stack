@@ -25,14 +25,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > Give me two prototypes. For now, let's just focus on round one. A few fish. Um some predators will come in here and there, right? Do that.
 
-## How to use these prompts
+## How to use it · our notes from the VODs
 
-When a user asks to choose, give them the actual candidates or accessible file paths. A list of generation jobs alone leaves the choice unresolved.
-
-
-Build or gather candidates within the requested scope. Give each a stable short ID that survives the next round. Keep the current version as the baseline.
-
-1. Choose the variable under review. Hold everything else steady. For models use the same lens, light, scale marker and back view. For sounds use the same trigger, matched listening level and a quiet preview. For flows use the same data.
-2. Present candidates together in the user's available test surface. Keep them away from production content. If you cannot render or play them, provide the reproducible preview steps and mark the perceptual judgment pending.
-3. Evaluate the moment of use. Can the player read the silhouette at normal distance? Can a listener distinguish success from warning without looking?
-4. Record keep, cut and revise by ID. Carry the winner's fixed traits into the next pass. Change only the disputed trait. Preserve rejected work until disposal is authorized.
+- Give the user the requested number of playable options. Keep the same round and scenario across them. [Prompt 4 · 06:05:01](https://www.twitch.tv/videos/2957890644?t=06h05m01s)
+- Keep version numbers stable. Preserve the chosen main and occasional variant, and change only the take the user singled out. [Prompt 3 · 10:17:57](https://www.twitch.tv/videos/2957890644?t=10h17m57s)

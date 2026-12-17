@@ -25,14 +25,8 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > I want you to make a script that operates globally, which means anywhere I'm at, it'll work, right? Whether I'm tabbed in, I'm tabbed out, whether I'm saying a YouTube video, I'm playing a game, it doesn't matter. When I press the middle button of my pedal, which is I think F19, right? You, you, Codex, uh GPT, you will now be recording my voice with this prompt, right? The dictation, right? And when I let go of the pedal, when I depress the pedal, right, it stops recording. Correct. And then when I press the right pedal, which is F20 of my pedal USB, it sends a message that I wrote with dictation dictation into your system. If I press F18, the one that's on the left side, right, it will delete whatever I prompted initially with the D pre with the press depress of the pedal.
 
-## How to use these prompts
+## How to use it · our notes from the VODs
 
-When the speaker gives a long-term vision and then says what comes first, use that last boundary to decide what to build now. Keep corrections to units and countdown direction explicit.
-
-
-Listen for the action verbs. Trace the experience in time order, even if the speaker jumps between the ending and the first screen.
-
-1. Identify who arrives, what they have, what they do, what pushes back, what changes, and why they return. Leave missing steps open if the task does not need them.
-2. Separate firm choices, proposed experiments and dropped ideas. “Actually, scrap that” cancels the specific idea it follows. Check existing files before treating a name that sounds wrong as a new dependency.
-3. Preserve spatial directions, quantities, comparisons and explicit exclusions. Translate a reference into the quality the user called out. Keep the design original.
-4. Give the shortest test that would show the idea works. If implementation was requested, start that slice. Ask only about decisions that block it.
+- Capture the whole idea, then identify the first thing the user wants to see. For the ping pong game that was the room and table. [Prompt 1 · 01:49:01](https://www.twitch.tv/videos/2959784436?t=01h49m01s)
+- Keep concrete details that define the look. A grid of straight streets would miss the request for curves and alleyways. [Prompt 3 · 04:21:26](https://www.twitch.tv/videos/2953199074?t=04h21m26s)
+- Turn each control into a test with the app in the background. Check the press, release, send and cancel actions separately. [Prompt 4 · 01:11:43](https://www.twitch.tv/videos/2957890644?t=01h11m43s)

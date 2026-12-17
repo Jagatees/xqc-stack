@@ -79,6 +79,16 @@ class StackTests(unittest.TestCase):
             self.assertNotEqual(bad.returncode, 0)
             self.assertFalse(bad.stdout)
 
+    def test_lesson_sources(self):
+        for name in SKILLS:
+            text = (ROOT / "skills" / name / "SKILL.md").read_text()
+            sources = re.findall(r'^\[\d+ · (.*?)\]\((.*?)\)', text, re.M)
+            notes = re.findall(r'\[Prompt (\d+) · (.*?)\]\((.*?)\)', text)
+            self.assertTrue(notes, name)
+            for number, stamp, url in notes:
+                self.assertGreater(int(number), 0)
+                self.assertEqual(sources[int(number)-1], (stamp, url), name)
+
     def test_changed_quote_rejected(self):
         import shutil
         for part in ["docs", "skills"]:

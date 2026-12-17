@@ -25,16 +25,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > Okay, a heckler said um something about a gauntlet loop. Whatever that is, whatever however we can use that, do that and swarm it and give it all the all the all that it needs to cook with our thing. Put all of it together.
 
-## How to use these prompts
+## How to use it · our notes from the VODs
 
-Keep each source excerpt intact. Follow the live request for the work to perform.
-
-
-## How to run it
-
-Start with one observable mismatch. Identify what must stay fixed and which feature of the reference matters to the user. For movement, use the same input and view for each run. For audio, keep playback level and trigger constant.
-
-- Save a baseline and give every attempt an ID. When the user requests multiple prototypes, vary the disputed feature while keeping the test identical.
-- Run the attempt in its target environment. Compare the result at the moment of use. Keep the strongest working version and identify the one thing to change next.
-- Stop when the requested check passes, the explicit budget runs out, or another pass produces no measurable improvement. If no budget was given, use a small local trial and assess progress before continuing. Do not start paid or unbounded loops.
-- Return the winning ID, evidence, remaining mismatch and a way to try it. If a reference is unavailable, state what could be checked independently.
+- Name the feature to match and compare each attempt to the reference from the same angle. [Prompt 1 · 02:01:09](https://www.twitch.tv/videos/2959784436?t=02h01m09s)
+- When asked for several versions, keep them separately visible. Compare the differences the user cares about. Stop at the requested limit or when another pass stops improving the result. [Prompt 3 · 10:59:27](https://www.twitch.tv/videos/2957890644?t=10h59m27s)

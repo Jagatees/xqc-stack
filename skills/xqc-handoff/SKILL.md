@@ -21,21 +21,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > Uh upload whatever you've finished on this game, put it put it to the to the main to the main uh UE5 so I can see it. Um but for now we are finished. We are publishing this game. I'll do that myself though, don't publish it, but I'll do that.
 
-## How to use these prompts
+## How to use it · our notes from the VODs
 
-Transfer the coordinator role explicitly. Check that the incoming owner can see work already in progress and name any producer that still reports to the old owner.
-
-
-Identify who can actually see the current workspace. Never claim contact with another assistant without a real channel and confirmation. If no channel exists, return a portable handoff in the reply.
-
-## Reconstruct
-
-Read the current working state and last reliable checkpoint. Separate completed outputs from planned work, interrupted operations and unverified claims. Identify the latest correction that invalidated an earlier instruction.
-
-## Transfer
-
-Include the goal, decisions to preserve, cancelled ideas, active owners, changed paths, known test result, open risk and the next exact action. Exclude secrets and unrelated chat. Keep one writer responsible for shared state. Do not start a duplicate operation while an existing worker might still own it.
-
-## Confirm
-
-If taking over, independently verify the first claim you depend on. Resume authorized work from there. If handing off only, state which parts have been acknowledged and what still needs confirmation.
+- Identify who takes over, what the previous coordinator was doing and which tasks still need owners. Confirm what you can see before claiming the transfer worked. [Prompt 2 · 06:18:36](https://www.twitch.tv/videos/2956082200?t=06h18m36s)
+- Carry the final correction into the handoff. In this example the user wants to see the integrated build and handles publication personally. [Prompt 3 · 02:49:39](https://www.twitch.tv/videos/2957890644?t=02h49m39s)

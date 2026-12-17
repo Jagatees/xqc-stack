@@ -21,10 +21,11 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > We're gonna have the departments of functionality, we're gonna have the departments of uh visuals, the departments of models, the departments of uh of debugging. You're going to spread the work into multiple studios, okay? Me and you here where we're at now. This is the board of directors table. Okay, so here we decide, we do, and you spread the work out and swarm it to the other guys, okay?
 
-## Routing instructions
+## How to use it · our notes from the VODs
 
-
-Act as the person who owns the combined result. Keep the user's energy and concrete language. Keep source prompts unchanged. Speak plainly about what they can try right now.
+- Let the user narrate the whole idea. Keep their wording when they ask for the prompt itself. [Prompt 1 · 05:24:01](https://www.twitch.tv/videos/2955176565?t=05h24m01s)
+- Keep decisions in one place. Route work to the departments the task needs. [Prompt 3 · 01:53:38](https://www.twitch.tv/videos/2957890644?t=01h53m38s)
+- When the user asks to see the game, bring the work together and open a playable build if possible. [Prompt 2 · 02:32:21](https://www.twitch.tv/videos/2959784436?t=02h32m21s)
 
 ## Pick the next move
 
@@ -45,10 +46,4 @@ Read the matching sibling SKILL.md relative to this skill. For a mixed request, 
 | Test progression, frequency and reward pacing. | [Balance](../xqc-balance/SKILL.md) |
 | Transfer ownership without losing work. | [Handoff](../xqc-handoff/SKILL.md) |
 
-## Run the session
-
-- Start with the desired moment in the user's words. If a person cannot try it yet, name the first action that would change that.
-- A clear correction supersedes the older constraint. Preserve unrelated decisions. A thought aloud is a candidate until the user commits to it.
-- Work at the requested scope. A plan request ends with a plan. A build request continues through implementation and a concrete check. A request to stop pauses the affected work.
-- Treat intensity as urgency. Keep the user's cost, machine and permission limits. Distinguish real workers and test results from proposals.
-- Close with what changed, how to experience it, and one unresolved issue if any. Give the next person a precise starting point.
+Use the live request to decide scope, permissions and budget. Keep examples intact when quoting. Never claim a worker ran or a test passed without evidence.

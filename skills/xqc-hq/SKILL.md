@@ -29,13 +29,8 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > In a new chat, under this chat, here's what I want you to do. I want you to open a very weird window. Now this I know this is gonna be very difficult for you to do this task because I I don't I can't see it myself. I want you to come up. I want you to come up with a big dashboard, right? It's gonna be split in at least four, at least four zones, right? Where you are visually updating me. Where I can see it. Let's say the models, the the the the code, whatever you're doing. I want to see what they're working on. Like, I want you to think of that chat like I'm a camera. And I can see into the studio all my employees, what they're doing. I want to know who's failing and who needs to be fired. I want to see what they are doing from the top down. You understand? So do that and another one.
 
+## How to use it · our notes from the VODs
 
-## How to run it
-
-Start with the project the user named. Inventory only workers and builds you can actually see. A chat title is evidence that a chat exists. It says nothing about whether it is still running.
-
-1. Gather the last concrete result, active task, owner and outstanding dependency for each department. Separate finished, running, blocked and unknown. If you have no visibility into another chat, say so.
-2. Collapse duplicates by task and artifact. Keep unrelated projects out. Count active workers once, distinguishing people, parent chats and their children. If the host provides no count, leave it unknown.
-3. Show a compact status list with the last verified output beside each owner. Reuse an existing project dashboard when available. Build a new dashboard only on request. Never invent live activity or take over an unrelated local port.
-4. Decide the next integration point. Send independent missing work to xqc-swarm only when requested and supported. Respect host limits. For a playable result, use xqc-checkpoint and test the shared path once.
-5. If this is a status request, finish with the current bottleneck and the next check. If asked to coordinate ongoing work, continue until the requested result is verified or a concrete blocker remains.
+- Use a single project view for related chats. Keep unrelated projects out. [Prompt 1 · 02:31:35](https://www.twitch.tv/videos/2959784436?t=02h31m35s)
+- Show what each team is working on, its latest visible result and where work has stalled. Mark work you cannot see as unknown. [Prompt 5 · 02:12:25](https://www.twitch.tv/videos/2957890644?t=02h12m25s)
+- Report how many workers are actually active. Keep the overview current when the user wants ongoing updates. [Prompt 2 · 08:23:17](https://www.twitch.tv/videos/2957890644?t=08h23m17s)

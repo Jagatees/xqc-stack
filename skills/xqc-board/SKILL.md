@@ -17,16 +17,7 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > What I want you to do is open me up a storyboard. I don't know what that is, but I want to have a big storyboard thing so that I can uh visualize what I want to do. Like up next is to do that. Open that up so that I can work on that.
 
-## How to use these prompts
+## How to use it · our notes from the VODs
 
-Keep each source excerpt intact. Follow the live request for the work to perform.
-
-
-## How to run it
-
-Keep the original dictation with each node, including unfinished thoughts. Use short labels for navigation and keep any interpretation separate.
-
-1. Treat the named item as the parent. Link each following concept to it until a new subject starts. Attach a correction to the affected node and mark the old behavior superseded.
-2. Record the trigger, prerequisites, outcome and consequence of lacking the item. Unknown branches stay open. Never make up a percentage for a spoken chance.
-3. Cross-link the same resource when it appears in another event. Trace a path with it and a path without it. Surface impossible outcomes and missing transitions.
-4. Return a readable board in the requested medium, or a nested Markdown outline by default. A board request alone does not authorize implementation.
+- When the speaker names an item, make it a node. Branch each following concept from that item and attach the original words. Keep corrections beside the branch they change. [Prompt 1 · 04:35:28](https://www.twitch.tv/videos/2959784436?t=04h35m28s)
+- Show the board so the user can point at what comes next. Use a nested outline if no visual board is available. [Prompt 2 · 06:41:57](https://www.twitch.tv/videos/2957890644?t=06h41m57s)

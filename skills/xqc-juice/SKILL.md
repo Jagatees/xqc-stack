@@ -25,15 +25,8 @@ Unedited machine transcript excerpts. The time links open the source. Use these 
 
 > A gunshot as it would sound in an office. High reverb, high powered, loud ass bang.
 
-## How to use these prompts
+## How to use it · our notes from the VODs
 
-Preserve the user’s sound words in the brief. Try one audible change per take, such as reducing the low thump and sharpening the initial hit. Compare alongside the original at a matched listening level.
-
-
-Name the instant the user should notice. Preserve the underlying outcome while changing how it reads.
-
-- Watch the action at normal speed and normal viewing size. Identify which cue arrives too early, masks another cue or lingers.
-- Give anticipation, contact and release different jobs. Let the strongest motion or sound coincide with confirmation. Never imply success before the underlying operation succeeds.
-- Remove labels the scene already explains. Keep actionable instructions, accessibility names and information that changes a decision. Preserve reduced-motion and muted paths.
-- Make one change at a time against a baseline. Scale exceptional events by silhouette, timing or emphasis while leaving common events quick. Check repeated use, small screens and interruptions.
-- Show the before and after in context when possible. Explain which signal should now be easier to read.
+- Keep the exact sound words. Compare two takes of the same hit and listen for what the user wants more or less of. [Prompt 1 · 02:25:44](https://www.twitch.tv/videos/2959784436?t=02h25m44s)
+- Map each visual cue to a game state. Apply the spoken correction about speed, then check normal, fast, smash and super smash in play. [Prompt 2 · 02:38:31](https://www.twitch.tv/videos/2959784436?t=02h38m31s)
+- Try the sound with its action. The gulp, falling pellets and moving water should be easy to tell apart. [Prompt 3 · 06:28:01](https://www.twitch.tv/videos/2957890644?t=06h28m01s)
