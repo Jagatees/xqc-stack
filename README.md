@@ -4,6 +4,22 @@ A fan project for making things the way xQc prompts on stream. The 13 skills for
 
 Each skill opens with unedited machine transcripts. Our short notes link back to the exact prompts behind them. The stack borrows its layout from pstack and gstack. The examples and lessons come from the streams.
 
+## Source VODs
+
+We built xqc-stack from these six xQc streams. Each link opens the full VOD on Twitch. For a specific prompt, follow the timestamp in the [skill collections](#browse-all-515-excerpts).
+
+| Twitch VOD | Excerpt IDs | Spoken excerpts |
+| --- | --- | ---: |
+| [xQc · 2955176565](https://www.twitch.tv/videos/2955176565) | 001–025 | 25 |
+| [xQc · 2956082200](https://www.twitch.tv/videos/2956082200) | 026–154 | 129 |
+| [xQc · 2954257006](https://www.twitch.tv/videos/2954257006) | 155–190 | 36 |
+| [xQc · 2953199074](https://www.twitch.tv/videos/2953199074) | 191–212 | 22 |
+| [xQc · 2957890644](https://www.twitch.tv/videos/2957890644) | 213–401 | 189 |
+| [xQc · 2959784436](https://www.twitch.tv/videos/2959784436) | 402–515 | 114 |
+| **Total** | | **515** |
+
+Twitch recordings can expire. The VOD IDs and timestamps remain in the [library index](docs/library.json).
+
 ## Read the original prompts
 
 All 515 excerpts are available inside the 13 skills. Each has one primary skill and a global ID. The 48 highlights at the top of the skill files are shorter selections from this collection. If a prompt covers several tasks, search across skills.
