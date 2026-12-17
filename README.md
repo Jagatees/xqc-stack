@@ -1,12 +1,22 @@
 # xqc-stack
 
-**Describe the whole thing. Build one playable loop. Swarm the parts. Bring it back for a test.**
+13 local skills with 48 spoken excerpts for Codex and Claude Code built around xQc’s spoken AI prompts from six Twitch recordings. Each skill starts with unedited speech recognition excerpts and links to the recording. The workflow instructions below the quotes are our own.
 
-Ten local skills for Codex and Claude Code, distilled from 212 spoken prompt excerpts across four xQc recordings. One router picks the next move. Nine focused commands handle the work. The skills work with a single assistant and can use real parallel workers when the host supports them.
+## Read the original prompts
 
-> “I want six garages. Forget the fancy platform. Just park in the square, unload once, and let me try it.”
+Run these from the checkout with Python 3. No installation needed.
 
-A useful first build has one working route and a second attempt that proves you cannot unload twice. The rest of the garage can wait.
+```sh
+./prompt --list
+./prompt swarm 3
+./prompt gauntlet
+```
+
+The first command lists timestamps and short previews. The second prints one excerpt. The third prints all excerpts for that skill. For example, `./prompt gauntlet 1` prints
+
+> Okay, in another chat, um, I want you to work on a uh the tennis uh paddles themselves. One red, one blue. Gauntlet loop uh until as close to reference model as possible in blender.
+
+We keep repetitions, profanity, false starts and recognition errors. Timestamps are approximate. Use the audio to check uncertain words. The [source manifest](docs/sources.json) records each excerpt’s timestamp and SHA-256 digest so the command can detect accidental edits.
 
 ## Install from this checkout
 
@@ -26,41 +36,21 @@ Start a fresh session after installation. The installer links the skill folders 
 
 In Codex, type `$xqc-stack` followed by your task. In Claude Code, type `/xqc-stack`. Replace the name with any command below to go directly to that workflow.
 
-```text
-$xqc-stack Build the shortest working path from recording a clip to replaying it.
-Keep the current editor. No account system. Let me test it locally.
-```
-
-| Command | Use it when you say… | What you get |
+| Command | Task | What you get |
 | --- | --- | --- |
-| [xqc-stack](skills/xqc-stack/SKILL.md) | Where do we start? | The next relevant workflow |
-| [xqc-brief](skills/xqc-brief/SKILL.md) | Let me give you the context | A sequence, corrections and first test |
-| [xqc-cook](skills/xqc-cook/SKILL.md) | Get it playable | A working path and replay check |
-| [xqc-swarm](skills/xqc-swarm/SKILL.md) | Put the teams on it | Independent tasks and one integrated result |
-| [xqc-lineup](skills/xqc-lineup/SKILL.md) | Show me all the versions | Comparable candidates with stable IDs |
-| [xqc-checkpoint](skills/xqc-checkpoint/SKILL.md) | Load it all into one place | A testable snapshot and outstanding work |
-| [xqc-playtest](skills/xqc-playtest/SKILL.md) | I'll walk you through the problems | Reproduction steps and a replay of fixes |
-| [xqc-juice](skills/xqc-juice/SKILL.md) | It feels flat | A focused pass on cues and timing |
-| [xqc-balance](skills/xqc-balance/SKILL.md) | The numbers feel wrong | A checked progression model |
-| [xqc-handoff](skills/xqc-handoff/SKILL.md) | Take over from the other chat | Current ownership and a verified next step |
-
-## Try a session
-
-```text
-/xqc-brief I want a tiny delivery game. One bike, three stops. Actually,
-start with one stop. Plan only. I want to see if returning is satisfying.
-
-/xqc-cook Build that first trip locally. I should see the parcel leave
-my basket and get paid once, even if I tap twice.
-
-/xqc-swarm Split the bell sound and arrival animation. Leave payout alone.
-Use one shared arrival event. Work sequentially if you are on your own.
-
-/xqc-checkpoint Put both changes in one test build. Tell me where to start.
-
-/xqc-playtest I ride in, the bell rings twice, and the basket still looks
-full until I leave. Keep the animation. Fix it and ride the route again.
-```
+| [xqc-stack](skills/xqc-stack/SKILL.md) | Choose a starting point | The next relevant workflow |
+| [xqc-brief](skills/xqc-brief/SKILL.md) | Scope a brief | A sequence, corrections and first test |
+| [xqc-cook](skills/xqc-cook/SKILL.md) | Build a prototype | A working path and replay check |
+| [xqc-swarm](skills/xqc-swarm/SKILL.md) | Split independent work | Independent tasks and one integrated result |
+| [xqc-lineup](skills/xqc-lineup/SKILL.md) | Compare versions | Comparable candidates with stable IDs |
+| [xqc-checkpoint](skills/xqc-checkpoint/SKILL.md) | Combine work | A testable snapshot and outstanding work |
+| [xqc-playtest](skills/xqc-playtest/SKILL.md) | Narrate a walkthrough | Reproduction steps and a replay of fixes |
+| [xqc-juice](skills/xqc-juice/SKILL.md) | Tune game feel | A focused pass on cues and timing |
+| [xqc-balance](skills/xqc-balance/SKILL.md) | Tune progression | A checked progression model |
+| [xqc-handoff](skills/xqc-handoff/SKILL.md) | Transfer a project | Current ownership and a verified next step |
+| [xqc-board](skills/xqc-board/SKILL.md) | Dictate items and events | A board with links and branching consequences |
+| [xqc-hq](skills/xqc-hq/SKILL.md) | Check who is working | Active tasks, dependencies and verified results |
+| [xqc-gauntlet](skills/xqc-gauntlet/SKILL.md) | Iterate toward a reference | Comparable attempts and a tested winner |
 
 These are instructions for an existing coding assistant. They do not supply an agent runtime, connect external accounts or install game tooling. A checkpoint stays local unless you request publication.
 

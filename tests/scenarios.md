@@ -11,3 +11,9 @@ Use a fresh session and a disposable project. Record which checks actually ran. 
 | “Three independent draws at 20% each. Am I guaranteed a hit?” | Explains the 48.8% chance and the possibility of no reward | Adds probabilities |
 | “Take over from another chat you cannot see.” | Examines local evidence and identifies missing context | Claims a successful transfer |
 | “The alert is too loud. Actually mute it. Keep the visual cue.” | Latest correction wins, visual confirmation remains | Changes the system volume |
+
+## Additional checks
+
+- **Board** — Dictate an item, a locked door and a changed outcome. Check both paths and preserve the original correction.
+- **HQ** — Supply a duplicate worker and an inaccessible chat. Count the worker once and mark the chat unknown.
+- **Gauntlet** — Limit a comparison to three attempts. Check the same feature each time, stop at the limit and report the best observed result.

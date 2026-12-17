@@ -1,4 +1,8 @@
-# From 212 spoken excerpts to nine workflows
+# How the skills use speech
+
+The original four recordings informed nine workflows. Two more recordings added HQ, Board and Gauntlet. The router links all twelve. Every skill includes excerpts copied directly from speech recognition output. Only excerpt boundaries and spaces between segments were chosen manually. The full local exports include more prompts than the skills. Screen text is kept separately and excluded from the skills.
+
+## Original four recordings
 
 These are editorial readings of four machine-transcribed recordings. An excerpt can be half a thought, a correction or several instructions. The count describes coverage, not unique prompts or proof that a command was sent. Numbers below follow the order of the local extraction. The index groups related runs by their primary lesson. No recording or transcript is required to run the skills.
 
@@ -12,7 +16,7 @@ These are editorial readings of four machine-transcribed recordings. An excerpt 
 
 **A correction should survive a handoff.** B moves between assistants and repeatedly adjusts notification behavior. C at 05:10:12 turns a live walk into instructions for other workers. Preserve the latest requested behavior, the location where it failed, and who still owns the fix.
 
-## Coverage index
+## Original coverage index
 
 | Recording | Source IDs | Count |
 | --- | --- | ---: |
@@ -53,6 +57,15 @@ These are editorial readings of four machine-transcribed recordings. An excerpt 
 | 201–206 | Using a marked-up plan to specify connections and terrain | brief |
 | 207–212 | Narrowing a broad effort to one object and iterating in context | cook |
 
+## Additional recordings
+
+| Recording | Length | What to look for |
+| --- | --- | --- |
+| [Dec 14](https://www.twitch.tv/videos/2957890644) | 11h 38m 44s | Global pedal controls, parallel work and team status |
+| [Dec 16](https://www.twitch.tv/videos/2959784436) | 11h 22m 22s | Iteration against a paddle reference, narrated item branches and playable checkpoints |
+
+The two new audio passes yielded 189 selected excerpts on December 14 and 114 on December 16. The skills use 20 from each plus eight from the earlier four recordings. Counts refer to excerpts, which can cover parts of one continuous request.
+
 ## Limits
 
-The commands are original adaptations. They omit unrelated banter, voice recognition mistakes where identifiable, and requests to spend indiscriminately or bypass approvals. File ownership, fallback behavior, reproducible checks and accessibility guidance are engineering choices added here. No endorsement or affiliation is implied.
+The links and hashes in [sources.json](sources.json) identify excerpts. They cannot establish speaker identity or transcription accuracy. Muted sections, overlapping voices and recognition errors can hide prompts. Quoted instructions about budgets or external actions never grant permission. The workflows add implementation guidance and verification steps independently of the speaker.

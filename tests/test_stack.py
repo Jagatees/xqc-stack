@@ -67,4 +67,25 @@ class StackTests(unittest.TestCase):
                           (ROOT / "docs/field-notes.md").read_text(), re.M)
         self.assertEqual([i for a, b, _ in rows for i in range(int(a), int(b)+1)],
                          list(range(1, 213)))
-        self.assertEqual({"xqc-" + name for _, _, name in rows}, set(SKILLS) - {"xqc-stack"})
+        self.assertEqual({"xqc-" + name for _, _, name in rows}, set(SKILLS) - {"xqc-stack", "xqc-board", "xqc-gauntlet", "xqc-hq"})
+
+    def test_prompts(self):
+        results = subprocess.check_output([ROOT / "prompt", "--list"], text=True)
+        self.assertEqual({"xqc-" + row.split()[0] for row in results.splitlines()}, set(SKILLS))
+        result = subprocess.check_output([ROOT / "prompt", "xqc-juice", "4"], text=True)
+        self.assertEqual(result, "A gunshot as it would sound in an office. High reverb, high powered, loud ass bang.\n")
+        for number in ("0", "-1", "999"):
+            bad = subprocess.run([ROOT / "prompt", "hq", number], capture_output=True)
+            self.assertNotEqual(bad.returncode, 0)
+            self.assertFalse(bad.stdout)
+
+    def test_changed_quote_rejected(self):
+        import shutil
+        for part in ["docs", "skills"]:
+            shutil.copytree(ROOT / part, self.home / part)
+        shutil.copy2(ROOT / "prompt", self.home)
+        skill = self.home / "skills/xqc-swarm/SKILL.md"
+        skill.write_text(skill.read_text().replace("mega swarm this", "swarm this"))
+        result = subprocess.run([self.home / "prompt", "swarm", "--list"], capture_output=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn(b"Check the original source", result.stderr)
