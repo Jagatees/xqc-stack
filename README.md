@@ -4,6 +4,9 @@ A fan project for making things the way xQc prompts on stream. The 13 skills for
 
 Each skill opens with unedited machine transcripts. Our short notes link back to the exact prompts behind them. The stack borrows its layout from pstack and gstack. The examples and lessons come from the streams.
 
+> [!WARNING]
+> **Swarm at your own risk.** If you tell 20 agents to cook and they burn through your entire token budget, that’s between you and the swarm. I’m not responsible for what happens when you use these skills. Back up your work, set spending limits, and review changes before you run them.
+
 ## Source VODs
 
 We built xqc-stack from these six xQc streams. Each link opens the full VOD on Twitch. For a specific prompt, follow the timestamp in the [skill collections](#browse-all-515-excerpts).
